@@ -3007,6 +3007,35 @@ body #ownLens62,body #portfolioMap62,body #pilotCenter62,body #pieceWalk62,body 
  body #ownLens62 .owCloudFine62>summary{font-size:14px}
 }
 
+</style><style>
+#pinBack62[hidden]{display:none!important}
+body .dock #pinBack62{display:inline-flex;align-items:center;justify-content:center;min-width:90px;min-height:42px;gap:6px;padding:7px 11px;color:#903124;background:#fbefe6;border:1px solid #c79985;border-radius:5px;white-space:nowrap;font:600 15px/1.4 var(--edSans);cursor:pointer}
+body .dock #pinBack62 svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7;width:17px;height:17px}
+body .dock.canBack62>div{display:grid;align-items:center;grid-template-columns:max-content max-content minmax(0,1fr) max-content;gap:12px}
+body .dock.canBack62 #back{grid-column:2}
+body .dock.canBack62 #navOpen2{grid-column:3;display:flex;justify-content:center}
+body .dock.canBack62 #next{grid-column:4}
+body .dock.canBack62 #pinBack62{grid-column:1;grid-row:1}
+body .dock.canBack62 #back[style*="hidden"]{display:none!important}
+body .dock.canBack62 #back[style*="hidden"]+#navOpen2{grid-column:2/4}
+body .dock.canBack62 #back,body .dock.canBack62 #navOpen2,body .dock.canBack62 #next{grid-row:1}
+body .dock.canBack62 #pinBack62:focus-visible{outline:2px solid #a14a31;outline-offset:2px}
+@media(max-width:760px){
+ body .dock.canBack62>div{width:93%;grid-template-columns:80px 47px minmax(0,1fr) 61px;gap:5px}
+ body .dock.canBack62 #pinBack62{min-width:0;padding:7px 3px;gap:2px;min-height:39px;font-size:13px;letter-spacing:0}
+ body .dock.canBack62 #pinBack62 svg{width:14px;height:14px}
+ body .dock.canBack62 #navOpen2{flex-direction:column;gap:1px;margin:0;line-height:1;min-width:0}
+ body .dock.canBack62 #here{font-size:13px;white-space:nowrap;max-width:100%;line-height:1.35}
+ body .dock.canBack62 #current{font-size:12px}
+ body .dock.canBack62 #back,body .dock.canBack62 #next{min-width:0}
+ body .dock.canBack62 #navOpen2::after{display:none}
+}
+@media(max-width:355px){
+ body .dock.canBack62>div{width:96%;grid-template-columns:69px 40px minmax(0,1fr) 51px;gap:3px}
+ body .dock.canBack62 #pinBack62 svg{display:none}
+ body .dock.canBack62 #here,body .dock.canBack62 #back,body .dock.canBack62 #next[data-brief]::after{font-size:12px}
+}
+
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -3730,7 +3759,7 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 </div></section>
 </main>
 <footer><div class="inner"><div class="brand"><svg viewBox="0 0 42 42" fill="none" aria-hidden="true"><rect x="2" y="2" width="38" height="38" rx="4.7" fill="#a03224"/><path d="M8 17V8h9m8 0h9v9m0 8v9h-9m-8 0H8v-9M6.5 21 21 6.5 35.5 21 21 35.5Zm5 0 9.5-9.5 9.5 9.5-9.5 9.5Z" stroke="#fff4dc" stroke-width="1.35" stroke-linejoin="round"/><circle cx="21" cy="21" r="3.3" fill="#ffe9bf"/></svg>钻汇<i>×</i>蔚然</div><div class="act"><button id="saveFront">保存离线版</button></div></div></footer>
-<nav class="dock" aria-label="章节切换"><div><a id="back" href="#home" aria-label="上一章节">上章</a><button id="navOpen2"><span id="current">01 / 15</span><strong id="here">合作愿景</strong></button><a id="next" href="#why">下一章</a></div></nav>
+<nav class="dock" aria-label="章节切换"><div><button id="pinBack62" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4 3 8l4.5 4M4 8h8.4a4.2 4.2 0 0 1 0 8.4H10"/></svg>返回原位</button><a id="back" href="#home" aria-label="上一章节">上章</a><button id="navOpen2"><span id="current">01 / 15</span><strong id="here">合作愿景</strong></button><a id="next" href="#why">下一章</a></div></nav>
 <dialog id="menu"><div class="dialog-top"><b>提案目录</b><button data-close="menu" aria-label="关闭目录">关闭 ×</button></div><button id="fromMenu62" type="button">董事长全屏演示</button><div class="tour"><button id="quick">董事长汇报 · 9 项</button><button id="all">完整经营 · 15 章</button></div><div class="cnLinks"><a href="#drama54">短剧与手办</a><a href="#city60">园区经营</a><a href="#direction62">短中长期</a><a href="#group57">六大能力</a><a href="#zhValue">钻汇收益</a><a href="#results">五年测算</a></div><div id="chairList62"></div><div id="menuItems"></div></dialog>
 <dialog id="slip46"><div class="dialog-top"><b>元衡工作单 · 模拟</b><button data-close="slip46">关闭 ×</button></div><div id="paper46"></div><a id="useTask46" class="finish" href="#agree">把待办带入纪要</a></dialog><dialog id="notes"><div class="dialog-top"><b>经营纪要 · 讨论稿</b><button data-close="notes">关闭 ×</button></div><pre id="memoText"></pre><div class="act"><button class="btn" id="copy">复制文字</button><button id="saveNote2" class="btn blank">保存文本</button></div></dialog>
 <dialog id="offDialog" aria-labelledby="offTitle">
@@ -4275,7 +4304,7 @@ const pearlView=tab('pearlTabs',pearlScenes,([n,h,t,receipt,key,title],i)=>{
 
 $('pearlProof').onclick=e=>{
  const b=e.target.closest('[data-stage]')
- if(b){pearlView(+b.dataset.stage);$('pearlTabs').scrollIntoView?.({block:'nearest'})}
+ if(b){pearlView(+b.dataset.stage)}
  const a=e.target.closest('[data-pearl-target]')
  if(a){
   const dest=$(a.dataset.pearlTarget)
@@ -4707,7 +4736,7 @@ function view46(){
  txt('then46',issue46<3?'看'+cases46[issue46+1][0]:'看园区招商')
  write('ruling46',`<div class="diodes46">${r.readiness.map((ok,i)=>`<button data-checkpoint="${i}" data-ready="${ok}">${cases46[i][0].slice(-2)} ${ok?'✓':'待核'}</button>`).join('')}</div><div><b>新增业务评估　${r.verdict}</b><p>${r.next}</p></div>`)
 }
-function locate46(){if($('job46').getBoundingClientRect().top<40)$('job46').scrollIntoView?.({block:'start'})}
+function locate46(){}
 const jumpJob46=tab('job46',cases46,([n,t],i)=>{
  issue46=i
  tab('switch46',t.map(a=>[a]),(_,v)=>{test46[i]=v;view46()},test46[i])
@@ -7135,7 +7164,7 @@ const category58=i=>range58.findLastIndex?range58.findLastIndex(n=>i>=n):range58
 let page58=0,card58=12,store58=0,book58=0,left58=1,right58=0,options58=baseOpt58(),last58=0
 const showOptions58=(key,list,idx)=>{write(key,list.map(([j,n])=>'<option value="'+j+'">'+n+'</option>').join(''));$(key).value=idx}
 const explain58=idx=>{let t=refs58[idx];return mline('实务依据',t[1])+mline('落到沙湾',t[2])+mline('何时收手',t[3])+'<a class="link58" href="#offSource" data-offref="'+esc(t[4])+'">'+t[0]+' · '+t[5]+'</a>'}
-const hop58=(p,i)=>{page58=p;if(i!==undefined){card58=i;if(i>=12&&i<15)store58=i-12}show();$('joint57').scrollIntoView?.({block:'start'})}
+const hop58=(p,i)=>{page58=p;if(i!==undefined){card58=i;if(i>=12&&i<15)store58=i-12}show();window.jumpSpot62?.('joint57')}
 const by58=i=>{let z=cards58[i][1];return z.map(v=>D58[v-1]).join(' · ')}
 const locate58=()=>({franchise58:1,capitalPlan58:2,cases58:3})[window.location?.hash?.slice(1)]
 page58=locate58()??0
@@ -7367,14 +7396,14 @@ click54('cat58',i=>card58=range58[i])
 click54('shops58',i=>{store58=i;card58=i+12})
 click54('join58',i=>{if(i){card58=store58+12;page58=0}else options58.on^=1<<(12+store58)})
 click54('action58',i=>{if(i)page58=2;else if(card58<12)options58.on^=1<<card58;else if(card58<15){store58=card58-12;page58=1}else{page58=3;book58=books58[card58]}})
-click54('links58',i=>{card58=matches58(left58,right58)[i];$('joint57').scrollIntoView?.()})
+click54('links58',i=>{card58=matches58(left58,right58)[i];window.jumpSpot62?.('joint57')})
 click54('permit58',i=>options58.proof=i)
 click54('ref58',i=>book58=[0,4,12,18,24][i])
 click54('money58',i=>options58.fund=[5000,5600,7000,7100,9000][i])
 click54('sc58',i=>options58.kind=i)
 click54('shock58',i=>options58.rate=i?.8:1)
-click54('cross58',i=>{card58=i;page58=0;$('joint57').scrollIntoView?.()})
-for(let id of ['top58','financeBar58'])click54(id,i=>{page58=i;$('joint57').scrollIntoView?.()})
+click54('cross58',i=>{card58=i;page58=0;window.jumpSpot62?.('joint57')})
+for(let id of ['top58','financeBar58'])click54(id,i=>{page58=i;window.jumpSpot62?.('joint57')})
 for(let [id,fn]of [['pick58',i=>card58=i],['book58',i=>book58=i],['left58',i=>{left58=i;right58=0}],['right58',i=>right58=i]])$(id).onchange=e=>{fn(+e.target.value);show()}
 
 
@@ -7396,7 +7425,7 @@ function paint57(x){
  write('strategy57',`<b>${skill53[j]}</b>${f.role}<br><small>${f.projects.length} 项业务方向　·　点击查看</small>`)
  nav53('projs57',f.projects.map(s=>s[0]),sub57)
  write('project57','<div class="prjTitle62"><h4>'+P[0]+'</h4><a href="#direction62">返回项目索引　↑</a></div>'+mline('主攻阶段',['短期 · 沙湾起盘','中期 · 全国复制','长期 · 全球经营'][stageIndex62[off58[j]+sub57]]+'　/　'+['品牌负责人','内容负责人','供应链负责人','商业运营负责人','元衡产品负责人','投资负责人'][j]+'牵头')+mline(j===5?'投资对象':'客户需求',P[1])+mline('如何启动',P[2])+mline('元衡协作',yhProjectActions[j][sub57])+mline('续做条件',P[3])+mline(gate59(phaseDir59[off58[j]+sub57][0]),phaseDir59[off58[j]+sub57][1])+mline('联合开发',links57[j][sub57][1])+'<div class="read46"><a href="#joint57" id="link57">查看相关项目 · '+cards58[matches58(off58[j]+sub57+1)[0]][0]+'　↘</a></div>')
- $('link57').onclick=()=>{deal57=links57[biz57][sub57][0];paint57(x);$("joint57").scrollIntoView?.()}
+ $('link57').onclick=()=>{deal57=links57[biz57][sub57][0];paint57(x);window.jumpSpot62?.('joint57')}
  let debt='蔚然选定运营额度 '+wan(options58.fund)+' 万元，含 500 万元安全垫。所选情景第 '+x.opM+' 月峰值 '+wan(x.op)+' 万元。'+(x.late>options58.fund?'尾款晚收 15 天，预计第 '+x.rights.pp[1][1]+' 月缺 '+wan(x.late-options58.fund)+' 万元。先锁客户预付、核供应商账期，再定备货与扩柜。':'尾款晚收 15 天，预计峰值 '+wan(x.late)+' 万元。')
  write('contract57',mline('资金条件',debt)+mline('首季核验','先看达播净成交、自播平日实收、园区自主获客、到园实付和私域复购。可补款另核买手复订、工厂交期和银行到账。达标业务按项扩场。'))
  note57='审批范围　第 '+options58.phase+' 批及以前。新增项目先验回款，未达条件不自动扩张。\n拟议方向　'+skill53[j]+' · '+P[0]+'。'+P[1]+'\n园区经营　选配台承接未购客，离园按款回访。商户以补单筛选联名款，招商以实销争取场外合同。按净销、复订、盈利和回款决定扩区。'+'\n园区测算　首年到园 '+wan(x.cross58.park.years[0].att)+' 人次，去重成交 '+num59(x.cross58.park.years[0].gm)+' 万元，全链税后 '+num59(x.cross58.park.years[0].profit)+' 万元。其中蔚然园区运营端税后 '+num59(x.cross58.park.years[0].opProfit)+' 万元，经营现金流 '+num59(x.cross58.park.years[0].opCash)+' 万元。定制与采购预收 '+Math.round(cfg.dInv*100)+'%，代工尾款 '+cfg.dPay+' 天，均待核。\n资金复核　'+debt+'\n连锁条件　独立加盟店期末 '+wan(x.cross58.all.partner)+' 家，外部开店及首铺累计 '+wan(x.cross58.all.capital)+' 万元。店铺资金、商圈和签约条件逐家核实。'
@@ -7434,7 +7463,7 @@ $('portfolio62').onclick=e=>{
  let row=0
  while(row<5&&off58[row+1]<=p)row++
  biz57=row;sub57=p-off58[row];deal57=links57[biz57][sub57][0]
- show();$('project57').scrollIntoView?.({block:'start'})
+ show();window.jumpSpot62?.('project57')
 }
 click54('business57',i=>{biz57=i;deal57=links57[i][0][0];sub57=0})
 click54('projs57',i=>{sub57=i;deal57=links57[biz57][i][0]})
@@ -8108,7 +8137,7 @@ function composeSW(x,tag,mode,status,tname,itm){
  write('benefitSW','<span>'+tag+'　/　蔚然操盘</span><h4>项目公司结算 '+C(w.project.s)+'，税后 '+C(w.project.n)+'</h4><p>同期统筹全产业对外成交 '+C(w.whole.s)+'，全链税后 '+C(w.whole.n)+'。钻汇系三家对外成交 '+C(w.group.s)+'，税后 '+C(w.group.n)+'。</p>')
  write('spillHelpSW','<p>园区本期预计接待 '+ptsSW(w.q.att)+'，按开放日期和场次测算的理论接待上限为 '+ptsSW(w.capacity)+'。期末公共区 '+wan(w.q.sqm)+' ㎡。平日可用余量约 '+ptsSW(Math.max(0,w.q.days[0].capacity-w.q.days[0].att))+'，应优先排买手选款、团体定制与企业专场。</p><p>净新增商户按统一社会信用代码核对。剔除期初客户、同主体多店和只有注册无交易的商户，期末另核仍有实付的主体。新增租约、加盟经营人和平台客户可能重合，分别列示。</p><p>商户自行续单、工厂转介绍、园区续租、钻汇云续费和数美二次开发，须取得外部合同、到账和退款资料。剔除历史自然增长、渠道迁移及项目已计订单后，才可确认合同外增量。现阶段不计入预计利润。</p>')
  inspectSW(w,tag)
- $('anglesSW').onclick=e=>{const b=e.target.closest('[data-si]');if(b){angleSW=+b.dataset.si;inspectSW(w,tag);if(innerWidthSafeSW())$('insightSW').scrollIntoView?.({block:'nearest',behavior:'smooth'})}}
+ $('anglesSW').onclick=e=>{const b=e.target.closest('[data-si]');if(b){angleSW=+b.dataset.si;inspectSW(w,tag);if(innerWidthSafeSW()&&($('insightSW').getBoundingClientRect().top>innerHeight-145))window.jumpSpot62?.('insightSW')}}
 }
 function innerWidthSafeSW(){return typeof innerWidth==='number'&&innerWidth<760}
 $('scopeSW').onclick=e=>{const b=e.target.closest('[data-i52]');if(b){activeSW=+b.dataset.i52;show()}}
@@ -8799,10 +8828,150 @@ function bindPilot62(){
   let p=a.parentElement
   while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}
  }
+
+ // Return to the same control and viewport line, even when data above it has reflowed.
+ const pinButton=$('pinBack62'),bar62=document.querySelector('.dock')
+ const book62=[],prefix62='v62-'+Date.now().toString(36)+'-'
+ let head62=0,run62=0,origin62=null,menuSpot62=null,menuAge62=0,skipHash62=false
+ let hist62=false
+ try{
+   history.scrollRestoration='manual'
+   history.replaceState({...history.state,reading62:prefix62+'0'},'')
+   hist62=true
+ }catch(_){}
+ function anchor62(el){
+  if(!el||!el.getBoundingClientRect)return null
+  let root=el,route=[]
+  while(root&&!root.id&&root.parentElement){
+    route.unshift(Array.prototype.indexOf.call(root.parentElement.children,root))
+    root=root.parentElement
+  }
+  if(!root?.id)return null
+  return {id:root.id,route,top:el.getBoundingClientRect().top,tag:el.tagName,rootTop:root.getBoundingClientRect().top}
+ }
+ function findAnchor62(ref){
+  const p=ref&&$(ref.id)
+  if(!p||!p.getClientRects().length)return null
+  let a=p
+  for(const n of ref.route)a=a?.children?.[n]
+  if(a&&a.tagName===ref.tag&&a.getClientRects().length)return [a,ref.top]
+  return[p,ref.rootTop]
+ }
+ function readSpot62(el){
+  const chapter=active?slides[getPos()]:sections[Math.max(0,current)]
+  const reserved=!el||el.closest?.('#header,.dock,dialog,footer')
+  if(reserved){
+    const line=Math.min(innerHeight*.37,$('header').offsetHeight+100)
+    el=document.elementFromPoint(innerWidth*.47,line)
+    if(el?.closest('dialog,footer,#header,.dock'))el=null
+  }
+  const part=el?.closest?.('main [id],#reportDeck62 [id]')
+  return {a:anchor62(el),b:anchor62(part),c:anchor62(chapter),y:scrollY,x:scrollX,active,section:chapter?.id||'home',back:returnTo,last:lastAnchor,
+    label:chapter?.dataset?.item||chapter?.dataset?.name||'阅读位置',url:location.href}
+ }
+ function paintPin62(){
+   const can=head62>0
+   pinButton.hidden=!can
+   bar62.classList.toggle('canBack62',can)
+   if(can)pinButton.title='回到'+(book62[head62-1]?.label||'上一处')+'的点击位置'
+ }
+ function settle62(pin,back,token){
+   const fit=()=>{
+    if(token!==run62||pin.active!==active)return
+    const mark=findAnchor62(pin.a)||findAnchor62(pin.b)||(back&&findAnchor62(pin.c))
+    const y=mark?scrollY+mark[0].getBoundingClientRect().top-mark[1]:pin.y
+    if(Math.abs(y-scrollY)>.55)window.scrollTo({top:y,left:pin.x,behavior:'instant'})
+    if(back)showNav()
+   }
+   if(back)fit()
+   requestAnimationFrame(()=>{fit();requestAnimationFrame(fit)})
+   if(back){[110,310,660,1150].forEach(t=>setTimeout(fit,t));document.fonts?.ready?.then(fit)}
+ }
+ function cancelPin62(){run62++;origin62=null}
+ ;['pointerdown','touchstart','wheel','keydown'].forEach(evt=>window.addEventListener(evt,cancelPin62,{capture:true,passive:true}))
+ function see62(e){
+   if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
+   const el=e.target.closest?.('a,summary,button,select,textarea,input,[role=button],[data-portfolio],[data-stage],label')
+   if(!el||el===pinButton||el.closest('#pinBack62')||el.hasAttribute('data-offref'))return
+   if(!e.isTrusted&&origin62)return
+   const id=el.id||'',isMenu=!!el.closest('#menu')
+   if(el.closest('dialog')&&!isMenu)return
+   const point=isMenu&&menuSpot62?menuSpot62:readSpot62(el)
+   if(id==='navOpen'||id==='navOpen2'){menuSpot62=point;return}
+   const token=++run62
+   origin62=point
+   setTimeout(()=>{if(token===run62)origin62=null},0)
+   if(!el.closest('#header,dialog,.dock,footer')&&!el.matches('a,textarea,input[type=text],input[type=number]')&&id!=='stageOn62'){
+     settle62(point,false,token)
+   }
+ }
+ document.addEventListener('click',see62,true)
+ document.addEventListener('change',e=>{if(e.target.matches('select,input[type=range]'))see62(e)},true)
+ // The position stack stays in the page. No form contents or figures go into the URL.
+ function addSpot62(id){
+   const p=origin62||readSpot62()
+   origin62=null;run62++
+   if($('menu').open)$('menu').close()
+   book62[head62]=p
+   book62.splice(head62+1)
+   head62++
+   const hash='#'+id
+   try{history.pushState({reading62:prefix62+head62},'',hash)}
+   catch(_){hist62=false}
+   paintPin62()
+ }
+ function restore62(where){
+   const p=book62[where];if(!p)return false
+   if($('menu').open)$('menu').close()
+   cancelPin62()
+   head62=where
+   if(p.active&&onStage)useStage62(Math.max(0,slides.findIndex(s=>s.id===p.section)))
+   display(p.active)
+   returnTo=p.back;lastAnchor=p.last;boardY=null
+   if(p.a?.id)revealTargetPosition62(p.a.id)
+   paintPin62();swapLabel()
+   settle62(p,true,run62)
+   return true
+ }
+ function revealTargetPosition62(id){
+  let el=$(id)?.parentElement
+  while(el){if(el.tagName==='DETAILS')el.open=true;el=el.parentElement}
+ }
+ function backTo62(where){
+   if(where<0||where>=head62||!book62[where])return false
+   const now=head62
+   const dest=book62[where]
+   book62[now]=readSpot62()
+   restore62(where)
+   if(hist62&&history.state?.reading62===prefix62+now){
+     try{history.go(where-now);return true}catch(_){}
+   }
+   try{history.replaceState({reading62:prefix62+where},'',dest.url)}catch(_){}
+   return true
+ }
+ function resumeReport62(){
+   for(let i=head62-1;i>=0;--i)if(book62[i].active)return backTo62(i)
+   return false
+ }
+ pinButton.onclick=()=>backTo62(head62-1)
+ window.addEventListener('popstate',e=>{
+   const state=e.state?.reading62
+   if(typeof state!=='string'||!state.startsWith(prefix62))return
+   const num=Number(state.slice(prefix62.length))
+   if(num<0||!book62[num])return
+   skipHash62=true;setTimeout(()=>skipHash62=false,75)
+   if(head62!==num)book62[head62]=readSpot62()
+   restore62(num)
+ })
+ window.jumpSpot62=id=>go(id,true)
+ paintPin62()
+
+
  function go(id,user=false){
   id=id||'home'
   const want=isSlide(id)
   if(!want&&!inFull(id)&&!['reportAtlas62','reportViz62'].includes(id))return
+  if(user)addSpot62(id)
   if(active&&!want)returnTo=slides[getPos()].id
   if(active&&!want)boardY=Math.min(0,slides[getPos()].getBoundingClientRect().top-($('header').offsetHeight+8))
   const restoreBoard=(!active&&want&&id===returnTo&&boardY!=null&&stageMark===onStage)?boardY:null
@@ -8814,27 +8983,25 @@ function bindPilot62(){
   display(want)
   if(want&&onStage)useStage62(slides.findIndex(a=>a.id===id))
   revealTarget(id)
-  if(user){
-   if($('menu').open)$('menu').close()
-   if(location.hash!=='#'+id){try{history.pushState(null,'','#'+id)}catch(_){location.hash=id}}
-  }
+
   const dest=id==='v58b'||id==='money58'?$('tab58'):$(id)
-  function place(){if(dest){if(restoreBoard!=null)window.scrollTo({top:scrollY+dest.getBoundingClientRect().top-($('header').offsetHeight+8)-restoreBoard,behavior:'instant'});else dest.scrollIntoView({block:'start',behavior:change||!user?'instant':'auto'});showNav()}}
+  function place(){if(dest){if(restoreBoard!=null)window.scrollTo({top:scrollY+dest.getBoundingClientRect().top-($('header').offsetHeight+8)-restoreBoard,behavior:'instant'});else dest.scrollIntoView({block:'start',behavior:'instant'});showNav()}}
   place()
   if(change||!user)requestAnimationFrame(()=>{if((location.hash.slice(1)||'home')===id)place()})
  }
  document.addEventListener('click',e=>{
   if(e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
   const a=e.target.closest('a[href^="#"]')
-  if(!a||a.hasAttribute('download'))return
+  if(!a||a.hasAttribute('download')||a.hasAttribute('data-offref'))return
+  if(a===top&&!active&&returnTo&&resumeReport62()){e.preventDefault();return}
   const id=a.hash.slice(1)
-  if(isSlide(id)||active&&inFull(id)||a===top||(!active&&a.closest("#portfolioMap62,#ownLens62,#pilotCenter62,#pieceWalk62")&&inFull(id))){
+  if(isSlide(id)||inFull(id)||a===top){
    e.preventDefault();go(id,true)
   }
  },true)
- $('quick').onclick=()=>go(active?'chair':(returnTo||'chair'),true)
+ $('quick').onclick=()=>{if(!active&&returnTo&&resumeReport62())return;go(active?'chair':(returnTo||'chair'),true)}
  $('all').onclick=()=>{if(!active){$('menu').close();return};go(lastAnchor||'home',true);returnTo='';swapLabel()}
- window.addEventListener('hashchange',()=>go(location.hash.slice(1)))
+ window.addEventListener('hashchange',()=>{if(!skipHash62)go(location.hash.slice(1))})
  if(!location.hash&&/(?:^|[?&])mode=chair(?:&|$)/.test(location.search))go('chair')
  else if(isSlide(location.hash.slice(1)))go(location.hash.slice(1))
  else{swapLabel();if(location.hash&&inFull(location.hash.slice(1)))revealTarget(location.hash.slice(1))}
