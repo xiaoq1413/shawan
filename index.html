@@ -3581,13 +3581,49 @@ body #orgTree62 .axLeft #orgBiz62 button,body #liveLaunch62 :is(#orgLines62,#org
  body #orgTree62 .axRight:before{transform:rotate(90deg);top:-11px}
 }
 
+</style><style>
+/* 原位返回。手机保留模式切换、分享和目录。 */
+body #header .inner #returnTop62,body :is(main,#reportDeck62) details .detailReturn62>button{
+ display:inline-flex;align-items:center;justify-content:center;gap:4px;cursor:pointer;white-space:nowrap;
+ font:600 14px/1.35 var(--edSans);background:#943426;color:#fffefa;border:1px solid #863124;
+ border-radius:5px;letter-spacing:0;min-height:38px;padding:6px 12px;flex:0 0 auto;box-sizing:border-box
+}
+body #header .inner #returnTop62[hidden]{display:none!important}
+body #header #returnTop62 svg,body :is(main,#reportDeck62) details .detailReturn62 svg{display:block;flex:none;width:16px;height:16px;stroke:currentColor;stroke-width:2.1;fill:none;stroke-linecap:round;stroke-linejoin:round}
+body :is(main,#reportDeck62) details .detailReturn62{display:flex;justify-content:flex-end;padding:10px 0 3px;gap:4px;width:100%;max-width:100%;grid-column:1/-1;border:0;margin:0;box-sizing:border-box}
+body :is(main,#reportDeck62) details .detailReturn62>button{background:#fff8f0;color:#8e3022;border-color:#c9957f;min-width:110px;min-height:42px;margin:0}
+body :is(main,#reportDeck62) details .detailReturn62>button::after,body #header #returnTop62::after{content:none}
+body #header #returnTop62:focus-visible,body details .detailReturn62 button:focus-visible{outline:2px solid #9b4327;outline-offset:2px}
+@media(max-width:1220px){
+ body #header.hasReturn62 .inner .wide{gap:10px}
+ body #header.hasReturn62 .inner{gap:10px}
+}
+@media(max-width:1100px){
+ body #header.hasReturn62 .inner .wide{display:none!important}
+ body #header.hasReturn62 .inner #swapRead62{margin-left:auto}
+}
+@media(max-width:760px){
+ body #header.hasReturn62 .inner{gap:7px;width:94%}
+ body #header .inner #returnTop62{min-height:37px;padding:5px 8px 5px 6px;gap:2px;font-size:14px}
+ body #header .inner #returnTop62 svg{width:15px;height:15px}
+ body #header .inner #returnTop62 span{display:none}
+ body :is(main,#reportDeck62) details .detailReturn62>button{width:100%;min-height:44px}
+ body #header.hasReturn62 .inner .brand{gap:4px;font-size:16px}
+ body #header.hasReturn62 .inner #navOpen,body #header.hasReturn62 .inner #openOff{padding-inline:1px}
+ body #header.hasReturn62 .inner #swapRead62{padding:5px 6px;font-size:13px}
+}
+@media(max-width:415px){body #header.hasReturn62 .inner .brand svg{display:none}body #header.hasReturn62 .inner{gap:5px}}
+@media(max-width:374px){body #header.hasReturn62 .inner #navOpen span{display:none}body #header.hasReturn62 .inner .brand{font-size:15px;gap:3px}body #header.hasReturn62 .inner #swapRead62{font-size:12px;padding:5px 4px}}
+@media(max-width:339px){body #header.hasReturn62 .inner .brand{font-size:0;gap:0}body #header.hasReturn62 .inner .brand i{display:none}body #header.hasReturn62 .inner .brand svg{display:block;width:23px;height:23px}}
+@media print{body #returnTop62,body :is(main,#reportDeck62) details .detailReturn62{display:none!important}}
+
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <g id="petal"><path d="M24 20C19 15 17 10 24 2C31 10 29 15 24 20ZM24 20V8"/></g>
 <symbol id="seal" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.5"><use href="#petal"/><use href="#petal" transform="rotate(45 24 24)"/><use href="#petal" transform="rotate(90 24 24)"/><use href="#petal" transform="rotate(135 24 24)"/><use href="#petal" transform="rotate(180 24 24)"/><use href="#petal" transform="rotate(225 24 24)"/><use href="#petal" transform="rotate(270 24 24)"/><use href="#petal" transform="rotate(315 24 24)"/><circle cx="24" cy="24" r="5"/></g></symbol>
 </defs></svg>
-<header id="header"><div class="inner"><a class="brand" href="#home"><svg viewBox="0 0 42 42" fill="none" aria-hidden="true"><rect x="2" y="2" width="38" height="38" rx="4.7" fill="#a03224"/><path d="M8 17V8h9m8 0h9v9m0 8v9h-9m-8 0H8v-9M6.5 21 21 6.5 35.5 21 21 35.5Zm5 0 9.5-9.5 9.5 9.5-9.5 9.5Z" stroke="#fff4dc" stroke-width="1.35" stroke-linejoin="round"/><circle cx="21" cy="21" r="3.3" fill="#ffe9bf"/></svg>钻汇<i>×</i>蔚然</a><span class="edition">沙湾联合经营提案</span><div class="wide" id="wide"></div><div id="boardWide62" class="wide"></div><a href="#chair" id="swapRead62">董事长汇报</a><button type="button" id="stageLeave62" hidden>退出演示</button><button id="openOff" type="button" aria-label="分享链接或保存离线文件" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></svg>分享</button><button id="navOpen"  aria-label="打开章节目录" aria-haspopup="dialog"><span></span>目录</button></div><div id="progress"></div></header>
+<header id="header"><div class="inner"><button id="returnTop62" type="button" data-return62="top" aria-label="返回上一处" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M9 4l-6 6 6 6M3 10h14"/></svg>返回<span>原位</span></button><a class="brand" href="#home"><svg viewBox="0 0 42 42" fill="none" aria-hidden="true"><rect x="2" y="2" width="38" height="38" rx="4.7" fill="#a03224"/><path d="M8 17V8h9m8 0h9v9m0 8v9h-9m-8 0H8v-9M6.5 21 21 6.5 35.5 21 21 35.5Zm5 0 9.5-9.5 9.5 9.5-9.5 9.5Z" stroke="#fff4dc" stroke-width="1.35" stroke-linejoin="round"/><circle cx="21" cy="21" r="3.3" fill="#ffe9bf"/></svg>钻汇<i>×</i>蔚然</a><span class="edition">沙湾联合经营提案</span><div class="wide" id="wide"></div><div id="boardWide62" class="wide"></div><a href="#chair" id="swapRead62">董事长汇报</a><button type="button" id="stageLeave62" hidden>退出演示</button><button id="openOff" type="button" aria-label="分享链接或保存离线文件" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></svg>分享</button><button id="navOpen"  aria-label="打开章节目录" aria-haspopup="dialog"><span></span>目录</button></div><div id="progress"></div></header>
 <div id="reportDeck62" role="main" aria-label="董事长汇报" hidden>
 <article id="chair" class="brief62" data-item="合作提案" data-full="home" data-ask="本次提请决定什么">
 <div class="dcap62">董事长汇报　/　01　合作提案 <button id="stageOn62" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></svg>全屏演示</button><a href="#decision62">提请审议</a></div>
@@ -9187,7 +9223,7 @@ $('batchSW').onclick=e=>{const b=e.target.closest('[data-i52]');if(b){options58.
  const labelsOff=['沙湾全产业联合经营方案','园区经营','经营试算']
  let offKind=0
 let publicRoot=(typeof location!=='undefined'&&location.protocol.indexOf('http')===0)?location.origin+location.pathname:''
-const boardPublic62=publicRoot?publicRoot+'?view=shawan62h':''
+const boardPublic62=publicRoot?publicRoot+'?view=shawan62i':''
  window.duoShare62=want=>{publicRoot=boardPublic62+(want?'&mode=chair#chair':'');if($('wxAddress'))$('wxAddress').value=publicRoot;if($('wxCopy'))txt('wxCopy',want?'复制董事长汇报链接':'复制完整方案链接')}
  window.duoShare62(false)
  window.setReadingLink62=(k,id,chair,name)=>{
@@ -9219,7 +9255,7 @@ if(cleanShare)cleanShare.onclick=async()=>{
 let wxTemplate=null,wxPending=null
 function getTemplateWX(){
  if(wxTemplate)return Promise.resolve(wxTemplate)
- if(!wxPending)wxPending=fetch('./v62-offline.html?view=shawan62h',{credentials:'same-origin'}).then(res=>{if(!res.ok)throw new Error();return res.text()}).then(v=>{
+ if(!wxPending)wxPending=fetch('./v62-offline.html?view=shawan62i',{credentials:'same-origin'}).then(res=>{if(!res.ok)throw new Error();return res.text()}).then(v=>{
   if(!v.includes('<meta name="weiran-copy" content="">')||!v.includes('data:image/webp;base64,'))throw new Error()
   wxTemplate=v;return v
  }).finally(()=>{wxPending=null})
@@ -9924,7 +9960,76 @@ function bindPilot62(){
   return {ax:ax62.capture(),a:anchor62(el),b:anchor62(part),c:anchor62(chapter),y:scrollY,x:scrollX,active,pane:pane62(),section:chapter?.id||'home',back:returnTo,last:lastAnchor,
     label:chapter?.dataset?.item||chapter?.dataset?.name||'阅读位置',url:location.href}
  }
+ // 一次站内跳转只回退一步。只展开详情时可回到刚点过的标题。
+ const topRet62=$('returnTop62'),topBar62=$('header')
+ const openMarks62=new WeakMap(),manual62=[]
+ function visibleReturn62(){
+   const can=head62>0||scrollY>36||onStage&&stageIndex>0
+   if(topRet62.hidden===can)topRet62.hidden=!can
+   topBar62.classList.toggle('hasReturn62',can)
+ }
+ const retIcon62=topRet62.querySelector('svg').outerHTML
+ function installReturn62(node){
+   if(!node.open||!node.closest('main,#reportDeck62')||node.closest('dialog')||node.querySelector(':scope > .detailReturn62'))return
+   const row=document.createElement('div')
+   row.className='detailReturn62'
+   row.innerHTML='<button type="button" data-return62="detail">'+retIcon62+'返回原位</button>'
+   node.appendChild(row)
+ }
+ function markOpen62(el,point){
+   const detail=el.parentElement
+   if(detail?.tagName!=='DETAILS')return
+   if(detail.open){openMarks62.delete(detail);return}
+   openMarks62.set(detail,{point,depth:head62,stamp:historyStamp62()})
+   manual62[head62]=detail
+ }
+ function historyStamp62(){return head62?book62[head62-1]:null}
+ function nearOpen62(){
+   const d=manual62[head62]
+   if(!d?.isConnected||!d.open||!openMarks62.has(d))return null
+   const r=d.getBoundingClientRect()
+   return r.height&&r.top<innerHeight-55&&r.bottom>topBar62.offsetHeight?d:null
+ }
+ function ret62(detail){
+   const el=detail||nearOpen62()
+   const m=el&&openMarks62.get(el)
+   const local=m&&m.depth===head62&&m.point.active===active&&m.stamp===historyStamp62()
+   if(!local&&head62>0&&backTo62(head62-1))return
+   cancelPin62()
+   if(el?.open){
+      const summary=el.querySelector('summary')
+      el.open=false;openMarks62.delete(el)
+      manual62[head62]=el.parentElement?.closest('details[open]')||null
+      if(local)settle62(m.point,true,run62)
+      else if(summary){
+        const y=scrollY+summary.getBoundingClientRect().top-topBar62.offsetHeight-12
+        window.scrollTo({top:Math.max(0,y),behavior:'instant'})
+      }
+      if(summary)try{summary.focus({preventScroll:true})}catch(_){}
+      visibleReturn62();return
+   }
+   const section=active?slides[getPos()]:sections[Math.max(0,current)]
+   const jump=section&&section.getBoundingClientRect().top<topBar62.offsetHeight-24?section.id:(active?'chair':'home')
+   go(jump)
+   try{history.replaceState(history.state,'','#'+jump)}catch(_){}
+   visibleReturn62()
+ }
+ document.addEventListener('toggle',e=>{
+   if(e.target?.tagName!=='DETAILS')return
+   if(e.target.open)installReturn62(e.target)
+   else openMarks62.delete(e.target)
+ },true)
+ document.querySelectorAll('main details[open],#reportDeck62 details[open]').forEach(installReturn62)
+ document.addEventListener('click',e=>{
+   const target=e.target.closest?.('[data-return62]')
+   if(!target)return
+   e.preventDefault();e.stopPropagation()
+   ret62(target.closest('details'))
+ },true)
+ window.addEventListener('scroll',visibleReturn62,{passive:true})
+
  function paintPin62(){
+   visibleReturn62()
    const can=head62>0
    pinButton.hidden=!can
    bar62.classList.toggle('canBack62',can)
@@ -9948,12 +10053,13 @@ function bindPilot62(){
    if(routing62)return
    if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
    const el=e.target.closest?.('a,summary,button,select,textarea,input,[role=button],[data-portfolio],[data-stage],label')
-   if(!el||el===pinButton||el.closest('#pinBack62')||el.hasAttribute('data-offref'))return
+   if(!el||el===pinButton||el.closest('[data-return62],#pinBack62')||el.hasAttribute('data-offref'))return
    if(!e.isTrusted&&origin62)return
    const id=el.id||'',isMenu=!!el.closest('#menu')
    if(el.closest('dialog')&&!isMenu)return
    const point=isMenu&&menuSpot62?menuSpot62:readSpot62(el)
    if(id==='navOpen'||id==='navOpen2'){menuSpot62=point;return}
+   if(el.tagName==='SUMMARY')markOpen62(el,point)
    const token=++run62
    origin62=point
    setTimeout(()=>{if(token===run62)origin62=null},0)
@@ -10011,7 +10117,7 @@ function bindPilot62(){
    for(let i=head62-1;i>=0;--i)if(book62[i].active)return backTo62(i)
    return false
  }
- pinButton.onclick=()=>backTo62(head62-1)
+ pinButton.onclick=()=>ret62()
  window.addEventListener('popstate',e=>{
    const state=e.state?.reading62
    if(typeof state!=='string'||!state.startsWith(prefix62))return
@@ -10153,7 +10259,7 @@ function bindPilot62(){
    const big=dest.matches('section,article.brief62')
    const y=id==='home'||id==='chair'?0:scrollY+dest.getBoundingClientRect().top-Math.max(edge,0)-(big?1:12)
    window.scrollTo({top:Math.max(0,y),behavior:'instant'})
-   showNav()
+   showNav();visibleReturn62()
   }
   place()
   requestAnimationFrame(()=>{place();if(token===run62)spotlight62(atTarget62(id))})
