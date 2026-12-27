@@ -3036,6 +3036,159 @@ body .dock.canBack62 #pinBack62:focus-visible{outline:2px solid #a14a31;outline-
  body .dock.canBack62 #here,body .dock.canBack62 #back,body .dock.canBack62 #next[data-brief]::after{font-size:12px}
 }
 
+</style><style>/* V62 · 交互入口。沿用朱砂、米白与原来的数字排版。 */
+@media screen{
+  /* 所有章节均采用原生折叠控件。整行可按，提示不占用标题文字。 */
+  html body details>summary{
+    --cue62w:95px;
+    position:relative!important;cursor:pointer!important;
+    min-height:50px;box-sizing:border-box;list-style:none;
+    padding-inline-end:calc(var(--cue62w) + 14px)!important;
+    border-radius:4px;line-height:1.65;overflow-wrap:anywhere;
+    -webkit-tap-highlight-color:#99342618;
+  }
+  html body details>summary::-webkit-details-marker{display:none}
+  html body details>summary::marker{content:""}
+  html body details>summary::after{
+    content:"展开详情"!important;display:flex!important;align-items:center!important;justify-content:flex-start!important;
+    box-sizing:border-box!important;position:absolute!important;top:50%!important;right:0!important;bottom:auto!important;left:auto!important;
+    width:var(--cue62w)!important;height:32px!important;padding:0 0 0 10px!important;margin:0!important;float:none!important;
+    font:550 14px/1.25 var(--edSans)!important;white-space:nowrap!important;letter-spacing:0!important;text-indent:0!important;
+    transform:translateY(-50%)!important;border:1px solid #d9ae98!important;border-radius:5px!important;
+    background:#fcf3eb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 20 20'%3E%3Cpath d='m4 7 6 6 6-6' fill='none' stroke='%23902f20' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 8px center!important;
+    color:#8c3124!important;pointer-events:none!important;transition:background-color .15s,border-color .15s
+  }
+  html body details[open]>summary::after{
+    content:"收起详情"!important;
+    background:#fffdf9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 20 20'%3E%3Cpath d='m4 13 6-6 6 6' fill='none' stroke='%23902f20' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 8px center!important;
+    color:#8c3124!important;border-color:#ce9983!important
+  }
+  html body details>summary:focus-visible{outline:2px solid #963423;outline-offset:3px}
+  body #why #direction62 .readTerms62>summary{padding-right:calc(var(--cue62w) + 28px)!important}
+  body #why #direction62 .readTerms62>summary:after{right:9px!important}
+  body #rank60 .rankItem summary b{flex-shrink:0;white-space:nowrap}
+  #portfolioMap62 .pmBox62>summary>span{flex-shrink:0}
+  /* 用三种明确标签区分情景、期间与资金条件。 */
+  body #why #city60 #scene61 .cueLabel62{
+    display:flex;align-items:center;justify-content:space-between;gap:6px;line-height:1.55;
+    font:650 15px/1.5 var(--edSans);color:#3f2c21!important;margin:16px 0 7px;
+  }
+  body #why #city60 #scene61 .cueLabel62 em,body .hintRow62{
+    display:flex;align-items:center;gap:5px;letter-spacing:0;color:#88523c!important;
+    font:450 13px/1.55 var(--edSans);margin:0
+  }
+  body #why #city60 #scene61 .cueLabel62 em::before,body .hintRow62::before{
+    content:"";display:inline-block;flex:none;width:15px;height:15px;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 20 20'%3E%3Cpath d='M2 6h15l-4-4m5 12H3l4 4' fill='none' stroke='%23953421' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat
+  }
+  body .hintRow62{margin:8px 0}
+  /* 给原来只靠字色区分的选项补上轮廓，禁止生成第二套交互。 */
+  body :is(#why #city60,#why #priority59,#why #joint57,#why #structure62,#why #drama54,#results #zhValue,#results #scope51,#pace62,#ownLens62,#reportViz62)
+  :is(.nav59,#tab58,#cat58,#spines62,#series62,#switch55,#yhClock62,#zhPeriod,#periodSW,.owChoices62,.rvTabs){
+    gap:7px!important;border-bottom:0!important;box-shadow:none!important;
+  }
+  body :is(#why #city60,#why #priority59,#why #joint57,#why #structure62,#why #drama54,#results #zhValue,#results #scope51,#pace62,#ownLens62,#reportViz62)
+  :is(.nav59,#tab58,#cat58,#spines62,#series62,#switch55,#yhClock62,#zhPeriod,#periodSW,.owChoices62,.rvTabs)>button{
+    cursor:pointer;box-sizing:border-box;min-width:0;min-height:44px;margin:0;
+    background:#fffefa!important;color:#48382d!important;border:1px solid #d7c7b6!important;
+    border-radius:5px!important;box-shadow:0 1px 1px rgba(102,60,33,.03)!important;
+    transition:background-color .14s,border-color .14s,color .14s;
+  }
+  body :is(#why #city60,#why #priority59,#why #joint57,#why #structure62,#why #drama54,#results #zhValue,#results #scope51,#pace62,#ownLens62,#reportViz62)
+  :is(.nav59,#tab58,#cat58,#spines62,#series62,#switch55,#yhClock62,#zhPeriod,#periodSW,.owChoices62,.rvTabs)>button[aria-pressed=true]{
+    color:#8e3020!important;background:#fbeee6!important;border-color:#b6745e!important;box-shadow:inset 0 -2px #ad4833!important;font-weight:650;
+  }
+  body #why #city60 #scene61 :is(#level61,#horizon61,#plan61){margin:0 0 13px}
+  body #why #city60 #scene61 #level61>button[aria-pressed=true]{color:#fffefa!important;background:#983524!important;border-color:#983524!important;box-shadow:none!important}
+  body #why #city60 #scene61 #level61>button[aria-pressed=true]::before{
+    content:"";display:inline-block;vertical-align:3px;margin-right:8px;width:10px;height:5px;
+    border:solid currentColor;border-width:0 0 2px 2px;transform:rotate(-45deg)
+  }
+  body #why #city60 #scene61 #plan61>button small{display:block;font:500 14px/1.45 var(--edSans);margin-top:3px;color:inherit!important}
+  body #why #city60 #scene61 #plan61>button{padding:8px 2px 10px}
+  body #why .inner #joint57 #tab58 button[aria-pressed=true]::after{display:none}
+  body #yearsFine62 button>span:first-child{display:flex;align-items:center;justify-content:center;border:1px solid #d8c7b7;background:#fffefa;color:#533928;border-radius:4px;width:90%;max-width:120px;line-height:21px}
+  body #yearsFine62 button[aria-pressed=true]>span:first-child{border-color:#b6745e;background:#faede3;color:#8f3022}
+  body #results #scope51 :is(#years51,#rows51) button.zrow{cursor:pointer;min-height:44px}
+  body #results #scope51 :is(#years51,#rows51) button.zrow[aria-pressed=true]{background:#fbf1e9!important;box-shadow:inset 3px 0 #a03a28}
+  body #results #scope51 :is(#years51,#rows51) button.zrow>span:first-child{padding-left:7px;color:#873625}
+  body #results #scope51 :is(#years51,#rows51) button.zrow>span:first-child::after{content:"›";font:500 17px/1 var(--edSans);color:#9b3827;margin-left:5px}
+  @media(hover:hover) {
+   body details>summary:hover::after{background-color:#f8e7da!important;border-color:#b7725d!important}
+   body :is(#why #city60,#why #priority59,#why #joint57,#why #structure62,#why #drama54,#results #zhValue,#results #scope51,#pace62,#ownLens62,#reportViz62)
+   :is(.nav59,#tab58,#cat58,#spines62,#series62,#switch55,#yhClock62,#zhPeriod,#periodSW,.owChoices62,.rvTabs)>button:not([aria-pressed=true]):hover{background:#fff8f0!important;border-color:#b67257!important;color:#8d3524!important}
+  }
+  @media(max-width:760px){
+   html body details>summary{--cue62w:61px;min-height:47px;padding-inline-end:calc(var(--cue62w) + 9px)!important}
+   html body details>summary::after{content:"展开"!important;height:29px!important;padding-left:7px!important;font-size:13px!important;background-position:right 5px center!important}
+   html body details[open]>summary::after{content:"收起"!important;background-position:right 5px center!important}
+   body #why #city60 #scene61 .cueLabel62{font-size:14px;margin:12px 0 6px}
+   body #why #city60 #scene61 .cueLabel62 em,body .hintRow62{font-size:12px}
+   body #why #city60 #scene61 #level61>button[aria-pressed=true]::before{display:none}
+   body #why #city60 #scene61 #plan61>button small{font-size:13px}
+   body :is(#why #city60,#why #priority59,#why #joint57,#why #structure62,#why #drama54,#results #zhValue,#results #scope51,#pace62,#ownLens62,#reportViz62)
+   :is(.nav59,#tab58,#cat58,#spines62,#series62,#switch55,#yhClock62,#zhPeriod,#periodSW,.owChoices62,.rvTabs){gap:5px!important}
+   body #why #city60 #scene61 .nav59 button{font-size:13px;letter-spacing:0;padding-inline:1px}
+   body #rank60 .rankItem summary{gap:5px}
+   body #portfolioMap62 .pmBox62>summary{display:grid;gap:2px}
+   body #why #direction62 .termRow62>summary{padding-right:0!important}
+   body #why #direction62 .termRow62>summary::after{top:28px!important}
+   body #why #direction62 .termRow62>summary b{padding-right:58px}
+   body #results #scope51 :is(#years51,#rows51) button.zrow>span:first-child::after{display:none}
+  }
+  @media(max-width:374px){
+    body #why #city60 #scene61 .cueLabel62 em::before{display:none}
+    body #why #city60 #scene61 #plan61>button small{font-size:12px}
+    body #why #structure62 #spines62{grid-template-columns:repeat(2,minmax(0,1fr))}
+    body #why #city60 #scene61 .cueLabel62{flex-wrap:wrap}
+  }
+}
+@media screen {
+  body #ownLens62 .owChoices62 button{text-align:center!important;justify-items:center}
+  body #why .inner #joint57 #cat58{background:transparent;box-shadow:none;padding:0}
+  body #why .inner #joint57 :is(#tab58,#cat58,#projects62)>button{
+    color:#49392e!important;border-radius:5px!important;border:1px solid #d7c7b6!important;background:#fffefa!important;
+  }
+  body #why .inner #joint57 #projects62{gap:6px}
+  body #why .inner #joint57 #projects62 button{padding:6px 11px;min-height:40px}
+  body #why .inner #joint57 :is(#tab58,#cat58,#projects62)>button[aria-pressed=true]{
+    color:#8e3020!important;border-color:#b6745e!important;background:#fbeee6!important;box-shadow:inset 0 -2px #ad4833!important;
+  }
+  body .inner nav.vPaths{display:grid;grid-template-columns:auto repeat(6,minmax(0,1fr));gap:7px;padding:12px 0;align-items:center}
+  body .inner nav.vPaths .vPathTitle{padding-right:10px}
+  body .inner nav.vPaths a{
+    gap:6px;min-height:43px;padding:4px 0;border:1px solid #dfcdbd;border-radius:5px;background:#fdf9f4;
+    color:#853826;font:550 15px/1.4 var(--edSans);letter-spacing:0;white-space:nowrap
+  }
+  body .inner nav.vPaths a+a::before{display:none}
+  body .inner nav.vPaths a::after{
+    content:"";width:13px;height:13px;flex:none;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='13' viewBox='0 0 18 18'%3E%3Cpath d='m4 14 10-10M5 4h9v9' fill='none' stroke='%23953B24' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.8'/%3E%3C/svg%3E") center/contain no-repeat
+  }
+  body #rank60 .rankItem summary{justify-content:flex-start;gap:12px}
+  body #rank60 .rankItem summary b{width:57px;text-align:left;margin:0}
+  @media(hover:hover){
+    body .inner nav.vPaths a:hover,body #why .inner #joint57 :is(#tab58,#cat58,#projects62) button:not([aria-pressed=true]):hover{
+      border-color:#bc8067!important;background:#fdf1e8!important;text-decoration:none
+    }
+  }
+  @media(max-width:940px){
+    body .inner nav.vPaths{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+    body .inner nav.vPaths .vPathTitle{display:none}
+    body .inner nav.vPaths a{font-size:14px;gap:4px}
+  }
+  @media(max-width:414px){
+    body .inner nav.vPaths a{font-size:13px;gap:3px}
+    body .inner nav.vPaths a::after{width:12px;height:12px}
+    body #rank60 .rankItem summary{gap:7px}
+    body #rank60 .rankItem summary b{width:48px;font-size:14px}
+    body #why .inner #joint57 #tab58 button{font-size:13px}
+  }
+  @media(max-width:355px){
+    body .inner nav.vPaths{grid-template-columns:repeat(2,minmax(0,1fr))}
+    body #why .inner #joint57 #tab58{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -3214,10 +3367,10 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 </details>
 <div class="blue59" id="scene61">
 <div class="topline59"><span>园区经营　/　全盘联动</span><a href="#results">全盘结果　↘</a></div>
-<div class="nav59" id="level61" aria-label="建设与资源强度"></div>
-<div class="nav59" id="horizon61" aria-label="选择累计期间"></div>
+<div class="cueLabel62">经营方案<em>点击切换，比较经营结果</em></div><div class="nav59" id="level61" aria-label="建设与资源强度"></div>
+<div class="cueLabel62">测算期间</div><div class="nav59" id="horizon61" aria-label="选择累计期间"></div>
 <div id="out61" aria-live="polite"><noscript><div class="fig59"><div>到园 / 万人次<b>22.51</b></div><div>园区成交 / 万<b>5,944</b></div><div>全链税后 / 万<b>795</b></div></div><div class="net61">首年预计自主获客 <b>16.01 万人次</b>，八处引荐 <b>6.51 万人次</b>。园区新增业务预计带来五账经营现金流 <b>156.01 万元</b>。</div><small>全盘同一期间预计成交 8.52 亿元，全链税后 0.65 亿元，已包含园区业务。以上均为条件测算。</small></noscript></div>
-<div class="nav59" id="plan61" aria-label="比较运营资金与采购条件"></div>
+<div class="cueLabel62">资金与采购条件<em>切换查看资金缺口</em></div><div class="nav59" id="plan61" aria-label="比较运营资金与采购条件"></div>
 <div id="showCash61" aria-live="polite"></div>
 <details><summary>查看园区成交构成与去重口径</summary><div id="mix61"></div></details>
 <details><summary>查看经营现金与全盘净影响</summary><div id="delta61"></div></details>
@@ -3626,7 +3779,7 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 <div id="drivers52" class="basis52"><noscript><p class="zsmall">全产业对外成交按最终交付扣退。税后含商户、工厂、加盟商等。现金只汇总项目公司、蔚然独立业务及钻汇系三家。</p></noscript></div>
 <div id="vizHome62"><div id="reportViz62"></div></div><div id="traceHomeFine62"><details class="boxFine62" id="drill62"><summary>从经营结果查回原业务与测算依据</summary><div class="drillFineBody62"><div id="drillTabs62" role="group" aria-label="按经营结果反查"></div><h4 id="drillTitle62"></h4><p id="drillNote62"></p><div id="sourceList62"></div></div></details></div>
 <div class="row51"><div class="zbar" id="basis51" role="group" aria-label="统计口径"></div><span id="tableUnitSW">单位　亿元</span></div>
-<div id="years51"><noscript><div class="zrow zh"><span>累计</span><span>对外成交</span><span>全链税后</span><span>五账现金</span></div><button type="button" class="zrow rbar51" data-i52="0" aria-pressed="false"><span>首年</span><span>8.52</span><span>0.65</span><span>0.07</span><i aria-hidden="true" style="width:5.883480865051338%"></i></button><button type="button" class="zrow rbar51" data-i52="1" aria-pressed="false"><span>前二年</span><span>27.04</span><span>2.36</span><span>0.81</span><i aria-hidden="true" style="width:18.677322075227885%"></i></button><button type="button" class="zrow rbar51" data-i52="2" aria-pressed="false"><span>前三年</span><span>55.72</span><span>5.19</span><span>2.11</span><i aria-hidden="true" style="width:38.483436484215346%"></i></button><button type="button" class="zrow rbar51" data-i52="3" aria-pressed="false"><span>前四年</span><span>94.19</span><span>9.24</span><span>4.41</span><i aria-hidden="true" style="width:65.05006155383835%"></i></button><button type="button" class="zrow rbar51" data-i52="4" aria-pressed="true"><span>前五年</span><span>141.90</span><span>14.48</span><span>7.64</span><i aria-hidden="true" style="width:97.99999999999999%"></i></button></noscript></div>
+<div class="hintRow62">点选年份，查看当期明细</div><div id="years51"><noscript><div class="zrow zh"><span>累计</span><span>对外成交</span><span>全链税后</span><span>五账现金</span></div><button type="button" class="zrow rbar51" data-i52="0" aria-pressed="false"><span>首年</span><span>8.52</span><span>0.65</span><span>0.07</span><i aria-hidden="true" style="width:5.883480865051338%"></i></button><button type="button" class="zrow rbar51" data-i52="1" aria-pressed="false"><span>前二年</span><span>27.04</span><span>2.36</span><span>0.81</span><i aria-hidden="true" style="width:18.677322075227885%"></i></button><button type="button" class="zrow rbar51" data-i52="2" aria-pressed="false"><span>前三年</span><span>55.72</span><span>5.19</span><span>2.11</span><i aria-hidden="true" style="width:38.483436484215346%"></i></button><button type="button" class="zrow rbar51" data-i52="3" aria-pressed="false"><span>前四年</span><span>94.19</span><span>9.24</span><span>4.41</span><i aria-hidden="true" style="width:65.05006155383835%"></i></button><button type="button" class="zrow rbar51" data-i52="4" aria-pressed="true"><span>前五年</span><span>141.90</span><span>14.48</span><span>7.64</span><i aria-hidden="true" style="width:97.99999999999999%"></i></button></noscript></div>
 <details id="opLedgerSW"><summary>项目公司七项结算与全链利润核对</summary><div id="opDetailSW"><noscript><p>前五年累计　·　万元</p><div class="zrow zh"><span>业务</span><span>结算流水</span><span>税后</span><span>经营现金</span></div><div class="zrow"><span>原有经营项目</span><span>183,574.2</span><span>21,381</span><span>20,109.5</span></div><div class="zrow"><span>商品与专项服务拓展</span><span>71,365.7</span><span>11,869.3</span><span>11,449.4</span></div><div class="zrow"><span>渠道运营与品牌孵化</span><span>22,571.1</span><span>5,368.7</span><span>2,959.6</span></div><div class="zrow"><span>品类经营与跨业开发</span><span>82,553.7</span><span>6,129.6</span><span>4,426.4</span></div><div class="zrow"><span>漫剧、品牌及其订单</span><span>106,101.8</span><span>10,112.5</span><span>6,678.8</span></div><div class="zrow"><span>联合经营与直营业务</span><span>65,549.3</span><span>12,987.1</span><span>9,383.4</span></div><div class="zrow"><span>园区运营专项</span><span>49,637.8</span><span>3,591.2</span><span>3,554.7</span></div><div class="zrow"><span>项目公司</span><span>581,353.7</span><span>71,439.4</span><span>58,561.8</span></div><p>原有业务沿用主体账。新增运营合同拟由项目公司承接，合作货主与加盟商的利润单列。结算流水含按合同取得的服务款及内部履约结算，不能与对外成交相加，也不等同于到账金额。最终营业收入须按合同及实际履约确认。</p><div class="fold51"><span>项目公司税后</span><b>7.14 亿元</b></div><div class="fold51"><span>钻汇系三家税后</span><b>6,004.7 万元</b></div><div class="fold51"><span>蔚然独立业务税后</span><b>1.20 亿元</b></div><div class="fold51"><span>商户、工厂及其他参与方税后</span><b>5.53 亿元</b></div><div class="fold51"><span>合计 · 全链税后</span><b>14.48 亿元</b></div><p>经营现金按主体余额变化加回各自设备及押金支出。项目公司 5.86 亿元、钻汇系三家 6,741.2 万元、蔚然独立业务 1.11 亿元。五账合计 7.64 亿元。上游独立企业未纳入五账现金。</p></noscript></div></details>
 <div id="ownerHomeFine62"><div id="ownLens62"></div></div><article id="zhValue">
 <div class="cnBuyer"><img src="media/9ad0ca5e157e78.jpg" loading="lazy" alt="买手洽谈 · 场景示意"></div><div class="zuGold">钻汇视角　/　经营与资产</div>
@@ -3698,7 +3851,7 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 </details>
 <details class="zdet"><summary>七类商品的经营任务</summary>
 <div class="zbar yrs51" id="switch51" role="group" aria-label="年度"></div>
-<div id="rows51"></div><div id="line51" class="zstory"></div></details>
+<div class="hintRow62">点选品类，查看成交构成</div><div id="rows51"></div><div id="line51" class="zstory"></div></details>
 <details class="zdet" id="challenge52"><summary>采购、渠道或回款未达计划</summary>
 <div id="stress51"></div><div class="zbar" id="risk52" role="group" aria-label="经营条件复核"></div>
 <div id="riskResult52" aria-live="polite"><noscript><div class="zlabel51">当前情景 · 用款条件</div><div class="fold51"><span>正常回款</span><b>6,198 万元 · 第 8 月</b></div><div class="fold51"><span>晚 15 天</span><b>7,428 万元 · 第 17 月</b></div><div class="fold51"><span>晚 30 天</span><b>9,719 万元 · 第 44 月</b></div><div class="fold51"><span>五账同月峰值</span><b>7,163 万元</b></div><div class="fold51"><span>常规货盘库存需求</span><b>3,420 万元</b></div><div class="fold51"><span>常规货主周转需求</span><b>1,908 万元</b></div><p class="zsmall">后两项为常规货盘独立条件。漫剧新增供货按先付与次月结算，供应商可承接额度另核。优先核对可用库存和供货账期。收款延迟时先保已收订金的合同。</p></noscript></div></details>
@@ -8289,7 +8442,7 @@ $('batchSW').onclick=e=>{const b=e.target.closest('[data-i52]');if(b){options58.
  const labelsOff=['沙湾全产业联合经营方案','园区经营','经营试算']
  let offKind=0
 let publicRoot=(typeof location!=='undefined'&&location.protocol.indexOf('http')===0)?location.origin+location.pathname:''
-const boardPublic62=publicRoot?publicRoot+'?view=shawan62c':''
+const boardPublic62=publicRoot?publicRoot+'?view=shawan62d':''
  window.duoShare62=want=>{publicRoot=boardPublic62+(want?'&mode=chair#chair':'');if($('wxAddress'))$('wxAddress').value=publicRoot;if($('wxCopy'))txt('wxCopy',want?'复制董事长汇报链接':'复制完整方案链接')}
  window.duoShare62(false)
  const cleanShare=$('wxCopy')
@@ -8310,7 +8463,7 @@ if(cleanShare)cleanShare.onclick=async()=>{
 let wxTemplate=null,wxPending=null
 function getTemplateWX(){
  if(wxTemplate)return Promise.resolve(wxTemplate)
- if(!wxPending)wxPending=fetch('./v62-offline.html?view=shawan62c',{credentials:'same-origin'}).then(res=>{if(!res.ok)throw new Error();return res.text()}).then(v=>{
+ if(!wxPending)wxPending=fetch('./v62-offline.html?view=shawan62d',{credentials:'same-origin'}).then(res=>{if(!res.ok)throw new Error();return res.text()}).then(v=>{
   if(!v.includes('<meta name="weiran-copy" content="">')||!v.includes('data:image/webp;base64,'))throw new Error()
   wxTemplate=v;return v
  }).finally(()=>{wxPending=null})
