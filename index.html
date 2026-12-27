@@ -2310,7 +2310,31 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 <div class="offFoot"><button id="offCsv">导出当前五年测算表（CSV）</button><p>三种副本均保留完整提案和试算功能，均不含会议纪要。纪要请在「提请审议」单独保存。</p></div>
 </div></dialog>
 <dialog id="offSource" aria-labelledby="offSrcTitle"><div class="dialog-top"><b id="offSrcTitle">资料出处</b><button data-close="offSource">关闭 ×</button></div><div class="offBody"><strong id="offSrcLabel"></strong><p id="offSrcHint">下方为原文地址，可长按复制，联网后查阅。当前方案已包含相关说明。</p><div id="offURL" dir="ltr"></div></div></dialog>
-<div id="msg" role="status" hidden></div><script>
+<div id="msg" role="status" hidden></div><script>/* 仅在图片加载中断时重试，不影响已显示的图片与用户切换后的内容 */
+(function () {
+  if(!document.addEventListener || typeof WeakMap==='undefined')return;
+  const attempts=new WeakMap();
+  function retry(el) {
+    if(!el || el.tagName!=='IMG')return;
+    const src=el.getAttribute('src')||'';
+    if(!/^media\/[a-z0-9]+\.(webp|jpg)$/.test(src))return;
+    const old=attempts.get(el);
+    const n=old&&old.src===src?old.n:0;
+    if(n>=2||old?.waiting&&old.src===src)return;
+    const state={src,n:n+1,waiting:true};
+    attempts.set(el,state);
+    setTimeout(function () {
+      state.waiting=false;
+      if(!el.isConnected||el.getAttribute('src')!==src||el.naturalWidth||attempts.get(el)!==state)return;
+      el.setAttribute('src',src);
+    },n===0?630:1900)
+  }
+  document.addEventListener('error',function (ev){retry(ev.target)},true);
+  document.addEventListener('load',function (ev){if(ev.target?.tagName==='IMG')attempts.delete(ev.target)},true);
+  if(document.images)Array.from(document.images).filter(im=>im.complete&&!im.naturalWidth).forEach(retry)
+})();
+
+
 const img={"p0": "media/bb7c6e0612836f.webp", "p10": "media/bea17ce4a88c08.webp", "p11": "media/a109fe340f121c.webp", "p12": "media/68df73b2bbee8b.webp", "p13": "media/ab70a2aac21d4d.webp", "p14": "media/58792b7cc4ed13.webp", "p15": "media/91dab726c6d313.webp", "p2": "media/1e72c676d9da2b.webp", "p3": "media/b8369b1b16761c.webp", "p4": "media/1aea5a4b3d3ba4.webp", "p5": "media/f67ae07cf0db4d.webp", "p9": "media/532107c7f3a8b8.webp", "z01": "media/bdb2c230fab45d.webp", "z04": "media/b375fb6743697f.webp", "z08": "media/a0a12e1bd43d7a.webp", "z13": "media/b699c5fa753046.webp", "z14": "media/2169e7eb877ff2.webp", "z16": "media/18d57efb4ec27e.webp", "z17": "media/58792b7cc4ed13.webp", "z18": "media/c375a3a7aa97c1.webp"};
 const roles=[
 ['钻汇园区','p13','采购团队按季驻园','蔚然拟向服装、酒店和箱包品牌征集采购清单。园区优先安排现有商户供货，再按材料、工艺和交期缺口招商。','先借用现有选品厅和空档。需求稳定后，再谈驻园样品间、季度订货会和采购办公室。','看采购方返园、平日场地使用和商户补货。已有租约、自然客流单列。'],
