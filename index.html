@@ -3761,7 +3761,11 @@ body .focusTalk62 p{font:inherit;margin:3px 0}
 @media(max-width:400px){body a.leanLink62{padding:11px 9px}body a.leanLink62 .yearPrime62 span{font-size:12px}body a.leanLink62 .yearPrime62 strong{font-size:17px}}
 </style><style>
 #slim62 .lightHead62{font:600 15px/1.6 var(--sans);color:#573829;margin:14px 0 5px}
-#slim62 #assetSwitch62{grid-template-columns:repeat(4,minmax(0,1fr))}
+#slim62 #assetSwitch62,#slim62 #trafficSwitch62{grid-template-columns:repeat(4,minmax(0,1fr))}
+#slim62 #growthSwitch62{grid-template-columns:repeat(3,minmax(0,1fr))}
+#trafficBox62{scroll-margin-top:86px}
+#trafficBox62 .lc4>div{grid-template-columns:1fr repeat(3,minmax(0,1fr));font-variant-numeric:tabular-nums}
+@media(max-width:380px){#slim62 #trafficSwitch62{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #slim62 .leanSwitch62{margin:4px 0 10px}
 #slim62 .leanSwitch62 button{min-height:44px;line-height:1.4}
 #slim62 .lightVerdict62{font:15px/1.78 var(--sans);margin:12px 0 4px;color:#39261e}
@@ -3801,7 +3805,136 @@ details.studioLedger62{padding:4px 12px;background:transparent}
 #studioBox62 #studioError62,.fDebt62{color:#992918}
 @media(max-width:670px){#studioBox62{padding:14px 10px}.studioFields62{grid-template-columns:repeat(2,minmax(0,1fr))}.studioBtns62 button{font-size:13px;padding:3px;letter-spacing:0}.filmTable62{font-size:clamp(11px,3.28vw,14px)}.filmTable62>div{grid-template-columns:1.21fr 1fr 1fr 1fr;gap:2px}#studioMoney62 .filmTable62>div{grid-template-columns:1.6fr 1fr 1fr 1fr}.studioLedger62 summary,#studioBox62 summary{font-size:14px}.studioLedger62 .filmTable62>div{grid-template-columns:.91fr 1.1fr 1fr 1fr}}
 #studioChair62{display:flex;align-items:center;min-height:44px;width:fit-content;color:#913825;font:600 14px/1.5 var(--sans);text-decoration:underline;text-underline-offset:4px}
+#studioPreset62{grid-template-columns:repeat(5,minmax(0,1fr))}
+#studioBox62 .studioFields62{grid-template-columns:1.15fr 1fr 1fr 1fr;gap:10px 6px;align-items:center}
+#studioBox62 .studioFields62 b{font:600 14px/1.5 var(--sans);color:#684a30}
+#studioBox62 .studioFields62 label{font:13px/1.5 var(--sans);color:#725e4a}
+.filmEnd62{display:flex;gap:14px;align-items:end;margin:12px 0}
+.filmEnd62 label{font:14px/1.7 var(--sans)}
+.filmEnd62 input{box-sizing:border-box;font:16px var(--sans);height:44px;padding:6px 9px;display:block;width:120px;border:1px solid #c8b293;border-radius:5px;background:#fffdfa}
+.filmEnd62 #studioCalc62{padding-inline:16px}
+#studioMoney62 .filmTable62>div{grid-template-columns:1.65fr 1fr 1fr 1fr}
+#studioMoney62 .filmTable62>div span:first-child{font-weight:550}
+@media(max-width:670px){#studioPreset62{grid-template-columns:repeat(6,minmax(0,1fr))}#studioPreset62 button{grid-column:span 2}#studioPreset62 button:nth-child(-n+2){grid-column:span 3}#studioBox62 .studioFields62 b{font-size:12px}#studioBox62 .studioFields62 label{font-size:11px}#studioBox62 .studioFields62 input{padding:5px}#studioBox62 .filmTable62, .studioLedger62 .filmTable62{font-size:clamp(12px,3.35vw,14px)}#studioBox62 .filmTable62 span{overflow-wrap:anywhere}#studioBox62 #studioCalc62{padding-inline:9px}}
 #studioBox62 #studioTiming62{color:#8e3122;font:500 14px/1.65 var(--sans);border-left:2px solid #b28c55;padding:4px 10px}
+</style><style id="editionED">/* 沙湾 · 阅读次序 */
+html body{--fireED:#913222;--lightED:#e3d9ca;--paperED:#fffdf9;--inkED:#2c211b;--mutedED:#705b4c;--songED:"Songti SC","Noto Serif CJK SC","STSong",SimSun,serif}
+html body .guardED,html body .retainedED,html body .reviewED,html body .stepsED,html body .introED,html body .elED,html body .foldED{box-sizing:border-box;text-align:left;min-width:0;color:var(--inkED);letter-spacing:normal}
+html body #chair .dlead62{align-items:center!important;gap:30px!important;margin:14px 0 6px!important}
+html body #chair .dlead62>div{display:block!important}
+html body #chair .dlead62 h1{line-height:1.32!important;margin:0 0 12px!important;letter-spacing:.01em}
+html body #chair .dlead62 .visionFine62{font:450 17px/1.8 var(--edSans)!important;color:#514036!important;max-width:32em;margin:0!important}
+html body #chair .dlead62 figure{border-radius:2px!important;max-height:235px!important;overflow:hidden}
+html body #chair .dlead62 figure img{height:225px!important;object-fit:cover!important;object-position:50% 54%!important;display:block}
+html body .reviewED,html body .stepsED,html body .introED,html body #home>.foldED{width:min(1120px,calc(100% - 48px))!important;max-width:100%!important;margin:28px auto 0!important}
+html body #chair>.reviewED,html body #chair>.stepsED,html body #chair>.introED{width:100%!important;margin:22px auto 0!important}
+html body .ekED{display:flex!important;justify-content:space-between!important;align-items:baseline;gap:10px;line-height:1.55;font-size:15px!important;font-family:var(--edSans)!important;color:var(--fireED)!important;margin:0 0 10px!important}
+html body .ekED b,html body .ekED>span{font-size:15px!important;color:var(--fireED)!important;font-weight:650}
+html body .ekED small{font:400 13px/1.45 var(--edSans)!important;color:var(--mutedED)!important;flex:none;letter-spacing:0}
+html body .enED,html body .elED,html body .ebED{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:stretch;gap:8px!important;justify-content:stretch}
+html body .enED{gap:0!important;border-top:1px solid #bf9a70;border-bottom:1px solid var(--lightED);padding:16px 0;background:transparent}
+html body .enED>a{padding:0 0 0 10%!important;text-align:left;line-height:1.3!important;min-width:0!important;display:block!important;border:0!important;border-left:1px solid var(--lightED)!important;color:var(--inkED)!important;text-decoration:none!important}
+html body .enED>a:first-child{border:none!important;padding-left:0!important}
+html body .enED span{display:block!important;font:500 15px/1.45 var(--edSans)!important}
+html body .enED a strong{font:500 clamp(26px,2.6vw,36px)/1.4 Georgia,serif!important;display:inline-block;margin-right:5px;font-variant-numeric:tabular-nums;letter-spacing:-.015em;color:var(--inkED)!important}
+html body .enED a:last-child strong,html body .enED small{color:var(--fireED)!important}
+html body .enED small{font-size:14px!important}
+html body .eyED{display:flex!important;gap:6px!important;align-items:center;justify-content:space-between;min-height:45px;font:400 14px/1.6 var(--edSans)!important;padding:6px 0!important;color:var(--inkED)!important;text-decoration:none!important}
+html body .eyED b,html body .eyED i{color:var(--fireED)!important}
+html body .elED{margin:10px 0 16px!important}
+html body .elED a,html body .ebED button{font:550 15px/1.42 var(--edSans)!important;display:flex!important;align-items:center;justify-content:center;gap:10px;min-height:46px!important;min-width:0!important;padding:6px!important;border:1px solid #d8c8b5!important;color:var(--fireED)!important;border-radius:5px!important;text-decoration:none!important;background:#fffdf9!important}
+html body .elED i,html body .eyED i{font:400 20px/1 Georgia,serif!important}
+html body .ebED button[aria-pressed=true],html body .elED a:hover,html body .ebED button:hover{background:#f9eee5!important;border-color:#b67764!important;box-shadow:inset 0 -2px var(--fireED)}
+html body .ebED{margin-bottom:18px}
+html body .stepnavED,html body .locatorED{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:0!important;border-top:1px solid #c4ac8f;border-bottom:1px solid #c4ac8f}
+html body .stepnavED button,html body .locatorED a{font:600 17px/1.5 var(--songED)!important;border:0!important;border-radius:0!important;min-height:55px!important;min-width:0!important;text-align:center!important;padding:8px 0!important;background:transparent!important;color:#544134!important;text-decoration:none!important}
+html body .stepnavED small{font:400 16px/1.3 Georgia,serif;color:#906030!important;margin-right:10px}
+html body .stepnavED button[aria-pressed=true],html body .locatorED a[aria-current]{box-shadow:inset 0 -2px var(--fireED)!important;background:#faf1e8!important;color:var(--fireED)!important}
+html body .locatorED{margin:0 0 24px!important;border-color:var(--lightED);max-width:720px}
+html body .locatorED a{min-height:42px!important;font:500 14px/1.65 var(--edSans)!important;display:flex;align-items:center;justify-content:center}
+html body .copyED{padding:20px 0 10px!important}
+html body .copyED>b{font:600 23px/1.45 var(--songED)!important;color:var(--inkED)!important}
+html body .copyED p,html body #slim62 .guardED p,html body #retainedED p{font:400 15.5px/1.85 var(--edSans)!important;margin:9px 0 14px!important;color:#554337!important;max-width:55em}
+html body .copyED a{display:inline-block;min-height:36px!important;color:var(--fireED)!important;font-size:15px!important;font-weight:bold}
+html body #slim62,html body #jointValue62,html body #results #scope51{border:none!important;background:transparent!important;padding:0!important;margin:18px 0 0!important;box-shadow:none!important;overflow:visible!important}
+html body #slim62 .guardED,html body #retainedED{padding:16px 0 18px!important}
+html body #slim62 .guardED h3,html body #retainedED h3{font:600 clamp(22px,2.5vw,29px)/1.5 var(--songED)!important;letter-spacing:.015em!important;margin:0 0 14px!important}
+html body #retainedED .etotalED{display:flex;flex-wrap:wrap;gap:8px 15px;align-items:baseline;padding:12px 0 14px!important;border-block:1px solid #bc9f79;color:var(--fireED)}
+html body #retainedED .etotalED b{font:500 30px/1.2 Georgia,serif!important;color:var(--fireED)!important}
+html body #retainedED .etotalED small{margin-left:auto;color:#66513d;font-size:14px!important}
+html body #jointValue62 .etED table{display:table!important;table-layout:auto!important;width:100%!important;min-width:0!important;border-collapse:collapse!important;border:0!important;margin:4px 0 12px!important}
+html body #jointValue62 .etED th,html body #jointValue62 .etED td{font:400 15px/1.55 var(--edSans)!important;color:#382b22!important;padding:11px 3px!important;white-space:nowrap!important;border:0!important;border-bottom:1px solid var(--lightED)!important;text-align:right!important;font-variant-numeric:tabular-nums}
+html body #jointValue62 .etED th{background:#f9f5ee!important;color:#705338!important;font-weight:600!important}
+html body #jointValue62 .etED tr> :first-child{text-align:left!important}
+html body #jointValue62 .etED td:last-child{color:var(--fireED)!important;font-weight:600!important}
+html body #jointValue62 .etED{overflow-x:auto}
+html body .enoteED{padding:16px 18px;border-left:2px solid #ab7642;background:#faf6ef;margin:12px 0 14px}
+html body #jointValue62 .enoteED p:last-child{margin-bottom:0!important}
+html body :is(main,#reportDeck62) details.foldED{display:block!important;overflow:visible!important;border-radius:0!important;padding:0!important;border:0!important;border-top:1px solid var(--lightED)!important;background:transparent!important;margin:0!important;box-shadow:none!important;max-width:100%!important}
+html body #home>details.foldED{margin:0 auto!important}
+html body :is(main,#reportDeck62) details.foldED>summary{display:block!important;position:relative!important;font:600 18px/1.5 var(--songED)!important;letter-spacing:0!important;color:#38251c!important;text-align:left!important;background:transparent!important;border:none!important;min-height:46px!important;padding:18px 106px 18px 0!important}
+html body :is(main,#reportDeck62) details.foldED>summary>span{color:inherit!important;display:block!important;font:inherit!important}
+html body :is(main,#reportDeck62) details.foldED>summary>small{display:block!important;font:400 14px/1.5 var(--edSans)!important;color:#765f4d!important;padding:3px 0 0!important;letter-spacing:0!important}
+html body :is(main,#reportDeck62) details.foldED[open]>summary{color:var(--fireED)!important}
+html body :is(main,#reportDeck62) .paperED{margin:0 0 22px!important;padding:0!important;min-width:0!important;max-width:100%!important}
+html body :is(main,#reportDeck62) details.contextED>summary{padding-block:13px!important;font:500 14px/1.6 var(--edSans)!important}
+html body :is(main,#reportDeck62) details.contextED{margin-top:14px!important}
+html body #why .head,html body #results .hall50,html body #results>.inner{padding-bottom:0!important;margin-bottom:0!important}
+html body #why>.inner,html body #results .hall50{max-width:1000px!important}
+html body #reportDeck62>.brief62:not([hidden]){padding-block:42px!important}
+html body #reportDeck62>#chair{padding-top:20px!important}
+html body #chair .dlinks62{margin-top:22px!important}
+@media(max-width:750px){
+ html body #chair .dlead62{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:14px!important;margin:14px 0!important}
+ html body #chair .dlead62>div{order:0!important}
+ html body #chair .dlead62 h1{font-size:clamp(24px,7.15vw,31px)!important;line-height:1.35!important}
+ html body #chair .dlead62 .visionFine62{font:400 15px/1.75 var(--edSans)!important}
+ html body #chair .dlead62 figure{width:100%!important;order:1!important;height:clamp(100px,32vw,178px)!important;margin:0!important}
+ html body #chair .dlead62 figure img{height:100%!important;width:100%!important}
+ html body #reportDeck62>.brief62:not([hidden]){padding-block:28px!important}
+ html body #reportDeck62>#chair{padding-top:14px!important}
+ html body .reviewED,html body .stepsED,html body .introED,html body #home>.foldED{width:calc(100% - 32px)!important;margin-top:20px!important}
+ html body #chair>.reviewED,html body #chair>.stepsED,html body #chair>.introED{margin-top:18px!important}
+ html body .ekED b,html body .ekED>span{font-size:14px!important}
+ html body .ekED small{font-size:12px!important}
+ html body .enED{padding-block:12px}
+ html body .enED a{padding:0 0 0 8px!important}
+ html body .enED span{font-size:clamp(12px,3.58vw,15px)!important}
+ html body .enED a strong{font-size:clamp(17px,5.3vw,24px)!important;letter-spacing:-.045em!important;margin-right:2px}
+ html body .enED small{font-size:11px!important}
+ html body .elED a,html body .ebED button{font-size:14px!important;gap:4px!important;padding:4px 1px!important}
+ html body .stepnavED small{display:block;font-size:13px!important;margin:0 0 3px}
+ html body .stepnavED button{font-size:15px!important}
+ html body .copyED>b{font-size:20px!important}
+ html body .locatorED a{font-size:clamp(12px,3.5vw,15px)!important}
+ html body .locatorED{margin:0 0 18px!important}
+ html body #jointValue62 .etED th,html body #jointValue62 .etED td{font-size:clamp(11px,3.5vw,15px)!important;letter-spacing:-.015em!important;padding:10px 2px!important}
+ html body #retainedED .etotalED b{font-size:23px!important}
+ html body #retainedED .etotalED small{font-size:12px!important}
+ html body :is(main,#reportDeck62) details.foldED>summary{font-size:17px!important;padding:15px 89px 15px 0!important;--cue62w:78px!important}
+ html body :is(main,#reportDeck62) details.foldED>summary>small{font-size:13px!important}
+ html body :is(main,#reportDeck62) details.foldED>summary:after{font-size:12px!important;padding-left:7px!important}
+}
+html body :is(#reportDeck62,#results) #jointValue62 #slim62 #guardED .ebED button[aria-pressed="true"],html body :is(#reportDeck62,#home) .stepsED .stepnavED button[aria-pressed="true"]{color:#8f3122!important;-webkit-text-fill-color:#8f3122!important;background:#faeee4!important;box-shadow:inset 0 -2px #963323!important}
+html body :is(#reportDeck62,#home) .reviewED .enED a strong{display:block!important;margin:3px 0 0!important;line-height:1.2!important}
+html body :is(#reportDeck62,#home) .reviewED .enED a strong:after{content:" ›";font:400 16px/1 Georgia;color:#a76842}
+html body #results .hall50>.cap{margin-top:0!important}
+html body #returns62>h2{max-width:none!important;text-wrap:balance}
+html body #why .chapterLineED,html body #results .chapterLineED,html body #reportDeck62 .chapterLineED{display:flex!important;align-items:center;gap:13px;margin:24px 0 12px!important;color:var(--fireED)!important;font:600 14px/1.5 var(--edSans)!important}
+html body .chapterLineED:after{content:"";flex:1;height:1px;background:#cfb591}
+html body :is(main,#reportDeck62) details.foldED>summary{overflow-wrap:break-word!important}
+@media(max-width:750px){
+ html body :is(#reportDeck62,#home) .reviewED .enED span{font-size:clamp(11px,3.35vw,14px)!important;white-space:nowrap!important}
+ html body :is(#reportDeck62,#home) .reviewED .enED a strong{font-size:clamp(17px,5.5vw,22px)!important}
+ html body :is(#reportDeck62,#home) .reviewED .enED a strong:after{font-size:14px!important}
+ html body .eyED{font-size:13px!important}
+ html body #reportDeck62 #returns62>h2{font-size:23px!important;line-height:1.55!important}
+ html body #slim62 #guardED h3{font-size:21px!important;line-height:1.5!important;margin-bottom:10px!important}
+}
+@media(max-width:354px){
+ html body :is(#reportDeck62,#home) .reviewED .enED a strong:after{display:none}
+ html body :is(#reportDeck62,#home) .reviewED .enED span{font-size:10.5px!important}
+}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -3816,7 +3949,7 @@ details.studioLedger62{padding:4px 12px;background:transparent}
 <nav class="wrTags wrFirst" aria-label="提案直达"><a href="#jointValue62">合作收益</a><a href="#checkGain62">蔚然贡献</a><a href="#liquidity62">资金风险</a><a href="#orgTree62">组织架构</a><a href="#liveLaunch62">达播起盘</a><a href="#growthProof62">品牌孵化</a></nav><p>对钻汇，最有价值的是达人离场后，顾客还认得这个系列，门店还找沙湾补货，品牌愿意把下一季新品交给这里。</p>
 <div class="drule62"><b>本次提请授权首季试营</b>用现货做首发，同步接品牌短剧和授权。第 13 周看退货后利润、门店复订和到账，再决定给哪些款加流量、配团队。<a id="studioChair62" href="#studioBox62">查看品牌短剧测算　›</a></div></div>
 <figure><img id="chairImg62" alt="品牌买手与珠宝团队现场选款的策划示意"><figcaption>沙湾选品会　·　场景示意</figcaption></figure></div>
-<a id="leanChair62" class="leanLink62" href="#slim62" aria-label="查看首年全口径损益与现金流">首年全盘测算　›</a><div class="jbDigest62" id="digestBoard62"></div><details class="jbKpi62"><summary>全链利润与运营资金峰值</summary><div class="dsum62"><div class="dmicro62" id="boardState62"></div><div class="wrSource">点选下方数字，查测算依据</div><div class="ddigits62" id="deckKpi62"></div>
+<div id="reviewchairED" class="reviewED"></div><div id="stepschairED" class="stepsED"></div><a id="leanChair62" class="leanLink62" href="#slim62" aria-label="查看首年全口径损益与现金流">首年全盘测算　›</a><div class="jbDigest62" id="digestBoard62"></div><details class="jbKpi62"><summary>全链利润与运营资金峰值</summary><div class="dsum62"><div class="dmicro62" id="boardState62"></div><div class="wrSource">点选下方数字，查测算依据</div><div class="ddigits62" id="deckKpi62"></div>
 <p id="sumNote62" class="dnote62"></p></div>
 </details><div class="dlinks62"><a href="#mandate62" class="dsolid62">开始汇报　↓</a><a href="#why">完整经营 · 15 章</a><a href="#returns62">查看测算</a></div>
 </article>
@@ -3913,7 +4046,7 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
  <div class="trailIntro62"><span>沙湾新品提案　 /　 云纹银饰</span><h3>一场达播之后，钻汇留下什么？</h3></div>
  <div class="trailTabs62" role="group" aria-label="查看一件首饰的生意"><button type="button" data-storystep="0" aria-pressed="true">流量加注</button><button type="button" data-storystep="1" aria-pressed="false">运营加码</button><button type="button" data-storystep="2" aria-pressed="false">品牌孵化</button></div>
  <div class="trailGrid62"><figure><img loading="lazy" id="shawanStory62Pic" alt="沙湾新品策划示意"><figcaption>策划示意</figcaption></figure><div id="shawanStory62Txt" aria-live="polite"></div></div>
- </div><a id="leanHome62" class="leanLink62" href="#slim62" aria-label="查看首年全口径损益与现金流">首年全盘测算　›</a><div class="jbDigest62" id="digestHome62"></div><div class="opening inner"><a href="#why"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 23Q17 22 24 8Q31 22 46 23 M2 27Q16 27 24 14Q33 27 46 27 M6 23V34M42 23V34M10 27V34M38 27V34M19 31L24 25L29 31"/></svg><b>经营全局</b><span>四类业务</span></a><a href="#orgTree62"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 1L40 10V29L24 37L8 29V10Z M8 10L24 19L40 10 M24 19V37 M24 1V12L30 16V23L24 27L18 23V16L24 12 M8 29L18 23M40 29L30 23"/></svg><b>组织架构</b><span>六大能力与项目</span></a><a href="#direction62"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L24 3L44 12L24 22Z M4 20L24 30L44 20 M4 27L24 37L44 27"/></svg><b>项目分期</b><span>试营到扩张</span></a><a href="#pace62"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 2L41 19L24 36L7 19Z M16 10L33 27M15 27L32 10M3 19L13 9L23 19L13 29Z M25 19L35 9L45 19L35 29Z M24 7L36 19L24 31L12 19Z"/></svg><b>元衡总控</b><span>排期与预警</span></a></div><div class="roofBand62" aria-hidden="true"><svg class="roof62" viewBox="0 0 424 120" fill="none" stroke="currentColor" stroke-width=".8" aria-hidden="true"><defs><pattern id="brick62" width="12" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H12M0 3H12M6 0V3M1 3V6" stroke-width=".42"/></pattern><pattern id="rays62" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V4" stroke-width="1"/></pattern><g id="gables62"><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104 L435 140H-11Z" fill="#f8efe2" stroke="none"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104 L435 140H-11Z" fill="url(#brick62)" opacity=".77" stroke="none"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104 L435 130H-11Z" fill="url(#rays62)" stroke="none" opacity=".35"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 0)" stroke-width="1.8"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 3)" stroke-width="0.75"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 6)" stroke-width="0.8"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 13)" stroke-width="1.35"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 16)" stroke-width="0.75"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 24)" stroke-width="1.6"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 27)" stroke-width="0.75"/><g transform="translate(123,65)"><path d="M-28 42V7H28V42 M-25 42V10H25V42M-16 10V42 M16 10V42 M-5 10V42 M5 10V42 M-25 21H25 M-25 32H25 M-29 4H29" stroke-width="1.15"/></g><g transform="translate(301,65)"><path d="M-28 42V7H28V42 M-25 42V10H25V42M-16 10V42 M16 10V42 M-5 10V42 M5 10V42 M-25 21H25 M-25 32H25 M-29 4H29" stroke-width="1.15"/></g></g></defs><g opacity=".65"><use href="#gables62" transform="translate(-80 40) scale(.53)"/><use href="#gables62" transform="translate(285 32) scale(.60)"/></g><use href="#gables62" transform="translate(29 -2) scale(.87 1.05)"/><g opacity=".93"><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94L431 130H-4Z" fill="#f8efe2"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 0)" stroke-width="2"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 4)" stroke-width="1"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 7)" stroke-width="1"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 14)" stroke-width="1.3"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 17)" stroke-width="0.8"/><path d="M2 102.3 l-2 5 h3 l2 -5" /><path d="M7 103.1 l-2 5 h3 l2 -5" /><path d="M12 103.9 l-2 5 h3 l2 -5" /><path d="M17 104.5 l-2 5 h3 l2 -5" /><path d="M22 105.2 l-2 5 h3 l2 -5" /><path d="M27 105.7 l-2 5 h3 l2 -5" /><path d="M32 106.2 l-2 5 h3 l2 -5" /><path d="M37 106.7 l-2 5 h3 l2 -5" /><path d="M42 107.1 l-2 5 h3 l2 -5" /><path d="M47 107.4 l-2 5 h3 l2 -5" /><path d="M52 107.6 l-2 5 h3 l2 -5" /><path d="M57 107.8 l-2 5 h3 l2 -5" /><path d="M62 108.0 l-2 5 h3 l2 -5" /><path d="M67 108.1 l-2 5 h3 l2 -5" /><path d="M72 108.1 l-2 5 h3 l2 -5" /><path d="M77 108.1 l-2 5 h3 l2 -5" /><path d="M82 108.0 l-2 5 h3 l2 -5" /><path d="M87 107.8 l-2 5 h3 l2 -5" /><path d="M92 107.6 l-2 5 h3 l2 -5" /><path d="M97 107.4 l-2 5 h3 l2 -5" /><path d="M102 107.1 l-2 5 h3 l2 -5" /><path d="M107 106.7 l-2 5 h3 l2 -5" /><path d="M112 106.2 l-2 5 h3 l2 -5" /><path d="M117 105.7 l-2 5 h3 l2 -5" /><path d="M122 105.2 l-2 5 h3 l2 -5" /><path d="M127 104.5 l-2 5 h3 l2 -5" /><path d="M132 103.9 l-2 5 h3 l2 -5" /><path d="M137 103.1 l-2 5 h3 l2 -5" /><path d="M142 102.3 l-2 5 h3 l2 -5" /><path d="M147 101.5 l-2 5 h3 l2 -5" /><path d="M152 100.6 l-2 5 h3 l2 -5" /><path d="M157 99.6 l-2 5 h3 l2 -5" /><path d="M162 98.6 l-2 5 h3 l2 -5" /><path d="M167 97.5 l-2 5 h3 l2 -5" /><path d="M172 96.3 l-2 5 h3 l2 -5" /><path d="M177 95.1 l-2 5 h3 l2 -5" /><path d="M182 93.8 l-2 5 h3 l2 -5" /><path d="M187 92.5 l-2 5 h3 l2 -5" /><path d="M192 91.1 l-2 5 h3 l2 -5" /><path d="M197 89.7 l-2 5 h3 l2 -5" /><path d="M202 88.2 l-2 5 h3 l2 -5" /><path d="M207 86.6 l-2 5 h3 l2 -5" /><path d="M212 85.0 l-2 5 h3 l2 -5" /><path d="M217 86.6 l-2 5 h3 l2 -5" /><path d="M222 88.2 l-2 5 h3 l2 -5" /><path d="M227 89.7 l-2 5 h3 l2 -5" /><path d="M232 91.1 l-2 5 h3 l2 -5" /><path d="M237 92.5 l-2 5 h3 l2 -5" /><path d="M242 93.8 l-2 5 h3 l2 -5" /><path d="M247 95.1 l-2 5 h3 l2 -5" /><path d="M252 96.3 l-2 5 h3 l2 -5" /><path d="M257 97.5 l-2 5 h3 l2 -5" /><path d="M262 98.6 l-2 5 h3 l2 -5" /><path d="M267 99.6 l-2 5 h3 l2 -5" /><path d="M272 100.6 l-2 5 h3 l2 -5" /><path d="M277 101.5 l-2 5 h3 l2 -5" /><path d="M282 102.3 l-2 5 h3 l2 -5" /><path d="M287 103.1 l-2 5 h3 l2 -5" /><path d="M292 103.9 l-2 5 h3 l2 -5" /><path d="M297 104.5 l-2 5 h3 l2 -5" /><path d="M302 105.2 l-2 5 h3 l2 -5" /><path d="M307 105.7 l-2 5 h3 l2 -5" /><path d="M312 106.2 l-2 5 h3 l2 -5" /><path d="M317 106.7 l-2 5 h3 l2 -5" /><path d="M322 107.1 l-2 5 h3 l2 -5" /><path d="M327 107.4 l-2 5 h3 l2 -5" /><path d="M332 107.6 l-2 5 h3 l2 -5" /><path d="M337 107.8 l-2 5 h3 l2 -5" /><path d="M342 108.0 l-2 5 h3 l2 -5" /><path d="M347 108.1 l-2 5 h3 l2 -5" /><path d="M352 108.1 l-2 5 h3 l2 -5" /><path d="M357 108.1 l-2 5 h3 l2 -5" /><path d="M362 108.0 l-2 5 h3 l2 -5" /><path d="M367 107.8 l-2 5 h3 l2 -5" /><path d="M372 107.6 l-2 5 h3 l2 -5" /><path d="M377 107.4 l-2 5 h3 l2 -5" /><path d="M382 107.1 l-2 5 h3 l2 -5" /><path d="M387 106.7 l-2 5 h3 l2 -5" /><path d="M392 106.2 l-2 5 h3 l2 -5" /><path d="M397 105.7 l-2 5 h3 l2 -5" /><path d="M402 105.2 l-2 5 h3 l2 -5" /><path d="M407 104.5 l-2 5 h3 l2 -5" /><path d="M412 103.9 l-2 5 h3 l2 -5" /><path d="M417 103.1 l-2 5 h3 l2 -5" /></g></svg></div></section>
+ </div><div id="reviewhomeED" class="reviewED"></div><div id="stepshomeED" class="stepsED"></div><a id="leanHome62" class="leanLink62" href="#slim62" aria-label="查看首年全口径损益与现金流">首年全盘测算　›</a><div class="jbDigest62" id="digestHome62"></div><div class="opening inner"><a href="#why"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 23Q17 22 24 8Q31 22 46 23 M2 27Q16 27 24 14Q33 27 46 27 M6 23V34M42 23V34M10 27V34M38 27V34M19 31L24 25L29 31"/></svg><b>经营全局</b><span>四类业务</span></a><a href="#orgTree62"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 1L40 10V29L24 37L8 29V10Z M8 10L24 19L40 10 M24 19V37 M24 1V12L30 16V23L24 27L18 23V16L24 12 M8 29L18 23M40 29L30 23"/></svg><b>组织架构</b><span>六大能力与项目</span></a><a href="#direction62"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L24 3L44 12L24 22Z M4 20L24 30L44 20 M4 27L24 37L44 27"/></svg><b>项目分期</b><span>试营到扩张</span></a><a href="#pace62"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 2L41 19L24 36L7 19Z M16 10L33 27M15 27L32 10M3 19L13 9L23 19L13 29Z M25 19L35 9L45 19L35 29Z M24 7L36 19L24 31L12 19Z"/></svg><b>元衡总控</b><span>排期与预警</span></a></div><div class="roofBand62" aria-hidden="true"><svg class="roof62" viewBox="0 0 424 120" fill="none" stroke="currentColor" stroke-width=".8" aria-hidden="true"><defs><pattern id="brick62" width="12" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H12M0 3H12M6 0V3M1 3V6" stroke-width=".42"/></pattern><pattern id="rays62" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V4" stroke-width="1"/></pattern><g id="gables62"><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104 L435 140H-11Z" fill="#f8efe2" stroke="none"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104 L435 140H-11Z" fill="url(#brick62)" opacity=".77" stroke="none"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104 L435 130H-11Z" fill="url(#rays62)" stroke="none" opacity=".35"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 0)" stroke-width="1.8"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 3)" stroke-width="0.75"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 6)" stroke-width="0.8"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 13)" stroke-width="1.35"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 16)" stroke-width="0.75"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 24)" stroke-width="1.6"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 27)" stroke-width="0.75"/><g transform="translate(123,65)"><path d="M-28 42V7H28V42 M-25 42V10H25V42M-16 10V42 M16 10V42 M-5 10V42 M5 10V42 M-25 21H25 M-25 32H25 M-29 4H29" stroke-width="1.15"/></g><g transform="translate(301,65)"><path d="M-28 42V7H28V42 M-25 42V10H25V42M-16 10V42 M16 10V42 M-5 10V42 M5 10V42 M-25 21H25 M-25 32H25 M-29 4H29" stroke-width="1.15"/></g></g></defs><g opacity=".65"><use href="#gables62" transform="translate(-80 40) scale(.53)"/><use href="#gables62" transform="translate(285 32) scale(.60)"/></g><use href="#gables62" transform="translate(29 -2) scale(.87 1.05)"/><g opacity=".93"><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94L431 130H-4Z" fill="#f8efe2"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 0)" stroke-width="2"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 4)" stroke-width="1"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 7)" stroke-width="1"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 14)" stroke-width="1.3"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 17)" stroke-width="0.8"/><path d="M2 102.3 l-2 5 h3 l2 -5" /><path d="M7 103.1 l-2 5 h3 l2 -5" /><path d="M12 103.9 l-2 5 h3 l2 -5" /><path d="M17 104.5 l-2 5 h3 l2 -5" /><path d="M22 105.2 l-2 5 h3 l2 -5" /><path d="M27 105.7 l-2 5 h3 l2 -5" /><path d="M32 106.2 l-2 5 h3 l2 -5" /><path d="M37 106.7 l-2 5 h3 l2 -5" /><path d="M42 107.1 l-2 5 h3 l2 -5" /><path d="M47 107.4 l-2 5 h3 l2 -5" /><path d="M52 107.6 l-2 5 h3 l2 -5" /><path d="M57 107.8 l-2 5 h3 l2 -5" /><path d="M62 108.0 l-2 5 h3 l2 -5" /><path d="M67 108.1 l-2 5 h3 l2 -5" /><path d="M72 108.1 l-2 5 h3 l2 -5" /><path d="M77 108.1 l-2 5 h3 l2 -5" /><path d="M82 108.0 l-2 5 h3 l2 -5" /><path d="M87 107.8 l-2 5 h3 l2 -5" /><path d="M92 107.6 l-2 5 h3 l2 -5" /><path d="M97 107.4 l-2 5 h3 l2 -5" /><path d="M102 107.1 l-2 5 h3 l2 -5" /><path d="M107 106.7 l-2 5 h3 l2 -5" /><path d="M112 106.2 l-2 5 h3 l2 -5" /><path d="M117 105.7 l-2 5 h3 l2 -5" /><path d="M122 105.2 l-2 5 h3 l2 -5" /><path d="M127 104.5 l-2 5 h3 l2 -5" /><path d="M132 103.9 l-2 5 h3 l2 -5" /><path d="M137 103.1 l-2 5 h3 l2 -5" /><path d="M142 102.3 l-2 5 h3 l2 -5" /><path d="M147 101.5 l-2 5 h3 l2 -5" /><path d="M152 100.6 l-2 5 h3 l2 -5" /><path d="M157 99.6 l-2 5 h3 l2 -5" /><path d="M162 98.6 l-2 5 h3 l2 -5" /><path d="M167 97.5 l-2 5 h3 l2 -5" /><path d="M172 96.3 l-2 5 h3 l2 -5" /><path d="M177 95.1 l-2 5 h3 l2 -5" /><path d="M182 93.8 l-2 5 h3 l2 -5" /><path d="M187 92.5 l-2 5 h3 l2 -5" /><path d="M192 91.1 l-2 5 h3 l2 -5" /><path d="M197 89.7 l-2 5 h3 l2 -5" /><path d="M202 88.2 l-2 5 h3 l2 -5" /><path d="M207 86.6 l-2 5 h3 l2 -5" /><path d="M212 85.0 l-2 5 h3 l2 -5" /><path d="M217 86.6 l-2 5 h3 l2 -5" /><path d="M222 88.2 l-2 5 h3 l2 -5" /><path d="M227 89.7 l-2 5 h3 l2 -5" /><path d="M232 91.1 l-2 5 h3 l2 -5" /><path d="M237 92.5 l-2 5 h3 l2 -5" /><path d="M242 93.8 l-2 5 h3 l2 -5" /><path d="M247 95.1 l-2 5 h3 l2 -5" /><path d="M252 96.3 l-2 5 h3 l2 -5" /><path d="M257 97.5 l-2 5 h3 l2 -5" /><path d="M262 98.6 l-2 5 h3 l2 -5" /><path d="M267 99.6 l-2 5 h3 l2 -5" /><path d="M272 100.6 l-2 5 h3 l2 -5" /><path d="M277 101.5 l-2 5 h3 l2 -5" /><path d="M282 102.3 l-2 5 h3 l2 -5" /><path d="M287 103.1 l-2 5 h3 l2 -5" /><path d="M292 103.9 l-2 5 h3 l2 -5" /><path d="M297 104.5 l-2 5 h3 l2 -5" /><path d="M302 105.2 l-2 5 h3 l2 -5" /><path d="M307 105.7 l-2 5 h3 l2 -5" /><path d="M312 106.2 l-2 5 h3 l2 -5" /><path d="M317 106.7 l-2 5 h3 l2 -5" /><path d="M322 107.1 l-2 5 h3 l2 -5" /><path d="M327 107.4 l-2 5 h3 l2 -5" /><path d="M332 107.6 l-2 5 h3 l2 -5" /><path d="M337 107.8 l-2 5 h3 l2 -5" /><path d="M342 108.0 l-2 5 h3 l2 -5" /><path d="M347 108.1 l-2 5 h3 l2 -5" /><path d="M352 108.1 l-2 5 h3 l2 -5" /><path d="M357 108.1 l-2 5 h3 l2 -5" /><path d="M362 108.0 l-2 5 h3 l2 -5" /><path d="M367 107.8 l-2 5 h3 l2 -5" /><path d="M372 107.6 l-2 5 h3 l2 -5" /><path d="M377 107.4 l-2 5 h3 l2 -5" /><path d="M382 107.1 l-2 5 h3 l2 -5" /><path d="M387 106.7 l-2 5 h3 l2 -5" /><path d="M392 106.2 l-2 5 h3 l2 -5" /><path d="M397 105.7 l-2 5 h3 l2 -5" /><path d="M402 105.2 l-2 5 h3 l2 -5" /><path d="M407 104.5 l-2 5 h3 l2 -5" /><path d="M412 103.9 l-2 5 h3 l2 -5" /><path d="M417 103.1 l-2 5 h3 l2 -5" /></g></svg></div></section>
 <section class="pad" id="why" data-name="合作价值" data-desc="业务分类、短中长期项目及验收条件">
 <div class="inner"><div class="head"><div class="cap"><span class="axChap">02 / 15</span>经营全局</div><h2>让沙湾成为<span class="readLine62">品牌的长期采购总部</span></h2>
 <div class="answerFine62"><span>钻汇所得</span><strong>买手第一次来挑现货，下一季带着设计稿再来。</strong></div><p>蔚然靠达播拓客，凭门店补单争取品牌全年采购委托。商户拓销路，数美接改款，钻汇云组织工厂供货。钻汇保留原客户关系，续约看新增净收益。</p><nav class="wrTags wrLocal axMainTabs62" aria-label="why · 章节重点"><a href="#orgTree62">组织架构</a><a href="#liveLaunch62">达播起盘</a><a href="#growthProof62">品牌孵化</a><a href="#joint57">联合项目</a></nav></div>
@@ -4172,14 +4305,13 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
  <div>选题参考　上海博物馆《探宝上博》的器物叙事、河南博物院的考古盲盒，以及沙湾飘色的舞台造型。案例仅供策划参考。</div></details>
  </div><div class="studioBox62" id="studioBox62">
 <div class="cap">蔚然短剧业务　/　第一批</div>
-<h3>品牌先买一部短剧，也能单独买使用权</h3>
-<p>珠宝品牌要推通勤耳饰，蔚然可以为新品拍一组短剧。另一家女装品牌想用已有片段做门店推广，权利清楚就按渠道和期限另签许可。两种生意从第一批就能谈。</p>
-<div id="studioPreset62" class="studioBtns62" role="group" aria-label="短剧合同组合"><button type="button" data-studio="0">两项试算</button><button type="button" data-studio="1">只做定制</button><button type="button" data-studio="2">只做授权</button><button type="button" data-studio="3">暂不接单</button></div>
+<h3>从品牌买片，到买手下单</h3>
+<p>耳饰品牌付费拍一部通勤短剧。女装品牌另购旧片片段，达人在门店开播试戴。钻汇看样品被哪些门店选中，又有几家付钱补货。</p>
+<div id="studioPreset62" class="studioBtns62" role="group" aria-label="短剧合同组合"><button type="button" data-studio="0">六项试算</button><button type="button" data-studio="4">原两项</button><button type="button" data-studio="1">只做定制</button><button type="button" data-studio="2">只做授权</button><button type="button" data-studio="3">暂不接单</button></div>
 <div id="studioYear62" class="studioBtns62" role="group" aria-label="短剧服务测算期"><button type="button" data-filmperiod="0">首年</button><button type="button" data-filmperiod="1">二年</button><button type="button" data-filmperiod="2">三年</button><button type="button" data-filmperiod="3">四年</button><button type="button" data-filmperiod="4">五年</button><button type="button" data-filmperiod="5">合计</button></div>
 <div id="studioMoney62" aria-live="polite"></div><p id="studioTiming62" hidden></p>
 <details><summary>修改单量、报价、成本和账期</summary>
-<p>蔚然已有短剧业务。这里仅试算沙湾合作带来的新委托和新许可。默认每单定制 12 万元、授权 6 万元，均为假设，尚未签约。上方组合按钮可恢复预设。</p>
-<div class="studioFields62"><label for="studioNum620">首年定制 0–12 单<input id="studioNum620" type="number" inputmode="decimal" step="any" min="0" max="12"></label><label for="studioNum621">首年许可 0–8 单<input id="studioNum621" type="number" inputmode="decimal" step="any" min="0" max="8"></label><label for="studioNum622">定制单价 0–80 万<input id="studioNum622" type="number" inputmode="decimal" step="any" min="0" max="80"></label><label for="studioNum623">许可单价 0–60 万<input id="studioNum623" type="number" inputmode="decimal" step="any" min="0" max="60"></label><label for="studioNum624">定制成本 0–100 万<input id="studioNum624" type="number" inputmode="decimal" step="any" min="0" max="100"></label><label for="studioNum625">许可成本 0–80 万<input id="studioNum625" type="number" inputmode="decimal" step="any" min="0" max="80"></label><label for="studioNum626">尾款账期 0–120 天<input id="studioNum626" type="number" inputmode="decimal" step="any" min="0" max="120"></label><button type="button" id="studioCalc62">重算并联动全盘</button></div><p id="studioError62" role="alert"></p></details>
+<p>蔚然已有短剧业务。沙湾新增合同按假设报价试算，未签约。单量填零即停接这一类新单。上方按钮可恢复预设。</p><div class="studioFields62"><b>合同种类</b><b>首年单数</b><b>单价 / 万</b><b>成本 / 万</b><b>品牌定制</b><label for="studioNum620"> 0–12<input aria-label="品牌定制首年单量" id="studioNum620" type="number" inputmode="numeric" step="1" min="0" max="12"></label><label for="studioNum622"> 0–80<input aria-label="品牌定制单价（万元）" id="studioNum622" type="number" inputmode="decimal" step="any" min="0" max="80"></label><label for="studioNum624"> 0–100<input aria-label="品牌定制单笔履约成本（万元）" id="studioNum624" type="number" inputmode="decimal" step="any" min="0" max="100"></label><b>存量授权</b><label for="studioNum621"> 0–8<input aria-label="存量授权首年单量" id="studioNum621" type="number" inputmode="numeric" step="1" min="0" max="8"></label><label for="studioNum623"> 0–60<input aria-label="存量授权单价（万元）" id="studioNum623" type="number" inputmode="decimal" step="any" min="0" max="60"></label><label for="studioNum625"> 0–80<input aria-label="存量授权单笔履约成本（万元）" id="studioNum625" type="number" inputmode="decimal" step="any" min="0" max="80"></label><b>植入联制</b><label for="studioNum627"> 0–6<input aria-label="植入联制首年单量" id="studioNum627" type="number" inputmode="numeric" step="1" min="0" max="6"></label><label for="studioNum6211"> 0–60<input aria-label="植入联制单价（万元）" id="studioNum6211" type="number" inputmode="decimal" step="any" min="0" max="60"></label><label for="studioNum6215"> 0–80<input aria-label="植入联制单笔履约成本（万元）" id="studioNum6215" type="number" inputmode="decimal" step="any" min="0" max="80"></label><b>达人联播</b><label for="studioNum628"> 0–8<input aria-label="达人联播首年单量" id="studioNum628" type="number" inputmode="numeric" step="1" min="0" max="8"></label><label for="studioNum6212"> 0–60<input aria-label="达人联播单价（万元）" id="studioNum6212" type="number" inputmode="decimal" step="any" min="0" max="60"></label><label for="studioNum6216"> 0–80<input aria-label="达人联播单笔履约成本（万元）" id="studioNum6216" type="number" inputmode="decimal" step="any" min="0" max="80"></label><b>衍生开发</b><label for="studioNum629"> 0–4<input aria-label="衍生开发首年单量" id="studioNum629" type="number" inputmode="numeric" step="1" min="0" max="4"></label><label for="studioNum6213"> 0–60<input aria-label="衍生开发单价（万元）" id="studioNum6213" type="number" inputmode="decimal" step="any" min="0" max="60"></label><label for="studioNum6217"> 0–80<input aria-label="衍生开发单笔履约成本（万元）" id="studioNum6217" type="number" inputmode="decimal" step="any" min="0" max="80"></label><b>海外发行</b><label for="studioNum6210"> 0–2<input aria-label="海外发行首年单量" id="studioNum6210" type="number" inputmode="numeric" step="1" min="0" max="2"></label><label for="studioNum6214"> 0–60<input aria-label="海外发行单价（万元）" id="studioNum6214" type="number" inputmode="decimal" step="any" min="0" max="60"></label><label for="studioNum6218"> 0–80<input aria-label="海外发行单笔履约成本（万元）" id="studioNum6218" type="number" inputmode="decimal" step="any" min="0" max="80"></label></div><div class="filmEnd62"><label for="studioNum626">尾款账期（天） 0–120<input aria-label="尾款账期（天）" id="studioNum626" type="number" inputmode="numeric" step="1" min="0" max="120"></label><button type="button" id="studioCalc62">重算并联动全盘</button></div><p id="studioError62" role="alert"></p></details>
 <details><summary>看五年利润、回款和单项成本</summary><div id="studioTrack62"></div></details>
 </div>
 <div id="ipSum55" class="ipSum55" aria-live="polite"></div>
@@ -4496,7 +4628,7 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 <div class="zpanel" id="head51" aria-live="polite"><noscript><div class="zut"><span>项目统筹 · 全产业</span><em>前五年累计 · 亿元</em></div><div class="znum"><div><span>对外成交</span><b>141.90</b></div><div><span>全链税后</span><b>14.48</b></div><div><span>五账经营现金</span><b>7.64</b></div></div><div class="zend">建议 / 计划条件　·　测算至第 3 批<br>蔚然两账合计用款峰值 6,198 万元，含 500 万元安全垫。</div></noscript></div>
 <div id="drivers52" class="basis52"><noscript><p class="zsmall">全产业对外成交按最终交付扣退。税后含商户、工厂、加盟商等。现金只汇总项目公司、蔚然独立业务及钻汇系三家。</p></noscript></div>
 <div id="ownerGainHomeFine62"><div id="jointValue62" class="jbPanel62">
-<div id="slim62" class="slim62">
+<div id="slim62" class="slim62"><div id="retainedED" class="retainedED"></div><div id="guardED" class="guardED"></div>
  <div class="jbCap62">经营取舍　 /　 首年与五年</div>
  <h3>棚和工位先共用，钱投给下一笔订单</h3>
  <div class="leanSteps62">
@@ -4507,10 +4639,16 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
  <div class="lightHead62">设备怎么配</div>
  <div class="leanSwitch62" id="assetSwitch62" role="group" aria-label="切换设备使用方案">
  <button type="button" data-assetpick="0" aria-pressed="true">共用优先</button><button type="button" data-assetpick="1">共用改全租</button><button type="button" data-assetpick="2">租金涨 25%</button><button type="button" data-assetpick="3">全额购买</button></div>
- <div class="lightHead62">复播投流和跟单再投多少</div>
+ <div id="trafficBox62"><div class="lightHead62">复播投流与跟单预算</div>
  <div class="leanSwitch62" id="growthSwitch62" role="group" aria-label="切换首年流量和运营加码预算">
  <button type="button" data-growpick="0">不再追加</button><button type="button" data-growpick="1">34.2 万元</button><button type="button" data-growpick="2" aria-pressed="true">68.4 万元</button></div>
- <div id="activations62"></div><div class="lightHead62">订单与回款对照</div>
+  <div id="trafficSwitch62" class="leanSwitch62" role="group" aria-label="切换复播转化假设并更新全盘">
+ <button type="button" data-trpick="1">保守</button><button type="button" data-trpick="2" aria-pressed="true">常态</button><button type="button" data-trpick="3">放量</button><button type="button" data-trpick="0">只计支出</button></div>
+ <div id="trafficResult62" aria-live="polite"></div>
+ <details id="trafficProof62"><summary>比较三档投流回报与资金占用</summary><div id="trafficExplain62"></div></details>
+ </div>
+
+<div id="activations62"></div><div class="lightHead62">订单与回款对照</div>
  <div class="leanSwitch62" id="leanSwitch62" role="group" aria-label="调整全盘排期和商谈兑现条件">
  <button type="button" data-lean="1" aria-pressed="true">加注方案</button><button type="button" data-lean="4">不加走播</button><button type="button" data-lean="2">提前签八成</button>
  <button type="button" data-lean="3">迟收 15 天</button><button type="button" data-lean="5">未能提前签</button><button type="button" data-lean="0">原排期</button></div>
@@ -5886,19 +6024,22 @@ function aggregate53(lines){
  return r
 }
 
-const studioDefault62=[6,4,12,6,9.6,4.5,30]
-const studioLimits62=[[0,12],[0,8],[0,80],[0,60],[0,100],[0,80],[0,120]]
+const studioDefault62=[6,4,12,6,9.6,4.5,30, 3,4,2,1, 5,3,4.8,8, 3.7,2.1,3.45,6.1]
+const studioMax62=[12,8,80,60,100,80,120, 6,8,4,2, 60,60,60,60, 80,80,80,80]
 let studioSet62=studioDefault62.slice()
-const studioOK62=arr=>arr.length===7&&arr.every((n,i)=>Number.isFinite(n)&&n>=studioLimits62[i][0]&&n<=studioLimits62[i][1]&&(i>1&&i<6||Number.isInteger(n)))
-const studioKinds62=['品牌定制短剧','存量作品授权']
+const studioOK62=arr=>arr.length===studioDefault62.length&&arr.every((n,i)=>Number.isFinite(n)&&n>=0&&n<=studioMax62[i]&&(!(i<2||i>=6&&i<=10)||Number.isInteger(n)))
+const studioKinds62=['品牌定制短剧','存量作品商业授权','品牌植入与联合出品','达人短剧与直播联动','角色 IP 衍生品开发','海外发行与区域授权']
+const filmNames62=['品牌定制','存量授权','植入联制','达人联播','衍生开发','海外发行']
 const filmSum62=rows=>Object.fromEntries(['orders','gm','cost','fixed','levy','profit','paid','cf'].map(k=>[k,rows.reduce((s,t)=>s+t[k],0)]))
 function applyStudio62(ip,shift,cfg,W,C,mask,test){
- const [custom,lic,pc,pl,vc,vl,delay]=studioSet62
+ const [custom,lic,pc,pl,vc,vl,delay]=studioSet62,base=[custom,lic,...studioSet62.slice(7,11)]
  const open=!!(cfg.skills&2)&&!!mask&&!!cfg.focus&&test!==1
- const limits=[[12,20,28,36,48],[8,16,24,32,40]]
- const volume=[[6,10,14,18,24],[4,8,12,16,20]].map((p,i)=>p.map((u,y)=>open?Math.min(limits[i][y],Math.floor([custom,lic][i]*u/p[0]*(test===3?.8:1))):0))
- const costs=[vc,vl].map(n=>n*C.cost),prices=[pc,pl]
- const cash=[0,0,0],bills=Array.from({length:3},()=>[Array(70).fill(0),Array(70).fill(0)])
+ const plan=[[6,10,14,18,24],[4,8,12,16,20],[3,5,7,9,12],[4,8,12,16,20],[2,4,6,8,10],[1,2,3,4,5]]
+ const costs=[vc,vl,...studioSet62.slice(15)].map(n=>n*C.cost),prices=[pc,pl,...studioSet62.slice(11,15)]
+ const fees=[.25,.15,.10,.10,.08,.06].map(v=>v*C.cost)
+ const enabled=base.map((v,i)=>open&&v>0&&(i!==5||!!(mask&8)))
+ const volume=plan.map((p,i)=>p.map((u,y)=>enabled[i]?Math.min(2*u,Math.floor(base[i]*u/p[0]*(test===3?.8:1))):0))
+ const cash=[0,0,0],bills=cash.map(()=>base.map(()=>Array(70).fill(0)))
  const plus=(a,z)=>{
   a.studio=z
   for(let k of ['gm','film','show'])a[k]+=z.gm
@@ -5909,11 +6050,11 @@ function applyStudio62(ip,shift,cfg,W,C,mask,test){
   const y=Math.floor(t/12),j=t%12
   const order=volume.map((a,i)=>Math.floor((j+1)*a[y]/12+i*.5)-Math.floor(j*a[y]/12+i*.5))
   const lines=order.map((n,i)=>{
-   const gm=n*prices[i],cost=n*costs[i],fixed=volume[i][y]?(i?.15:.25)*C.cost:0
+   const gm=n*prices[i],cost=n*costs[i],fixed=enabled[i]?fees[i]:0
    const pre=gm-cost-fixed,levy=Math.max(pre,0)*cfg.tax,profit=pre-levy
    const pay=cost+fixed+levy
-   const received=bills.map(([a,b],k)=>{
-    const p=i?b:a,d=(delay+15*k)/30,h=t+Math.floor(d),w=d%1
+   const received=bills.map((ledger,k)=>{
+    const p=ledger[i],d=(delay+15*k)/30,h=t+Math.floor(d),w=d%1
     p[h]+=gm*.7*(1-w);p[h+1]+=gm*.7*w
     return gm*.3+p[t]
    })
@@ -5922,7 +6063,7 @@ function applyStudio62(ip,shift,cfg,W,C,mask,test){
   const z={...filmSum62(lines),lines}
   plus(v,z)
   v.bank.forEach((b,i)=>{
-   const got=lines[0].received[i]+lines[1].received[i],pay=lines[0].pay+lines[1].pay
+   const got=lines.reduce((s,l)=>s+l.received[i],0),pay=lines.reduce((s,l)=>s+l.pay,0)
    const req=Math.max(0,pay-z.gm*.3-cash[i],pay-got-cash[i])
    cash[i]+=got-pay
    b.req+=req;b.cash+=got;b.cf+=got-pay;b.close+=cash[i]
@@ -5930,12 +6071,57 @@ function applyStudio62(ip,shift,cfg,W,C,mask,test){
   })
   return z
  })
- const collect=rows=>({...filmSum62(rows),lines:[0,1].map(i=>filmSum62(rows.map(z=>z.lines[i])))})
+ const collect=rows=>({...filmSum62(rows),lines:base.map((_,i)=>filmSum62(rows.map(z=>z.lines[i])))})
  ip.years.forEach((q,j)=>plus(q,collect(m.slice(j*12,j*12+12))))
  plus(ip.all,collect(m))
- ip.studio={m,open,volume,costs,prices,delay}
+ ip.studio={m,open,volume,costs,prices,delay,fees,base,enabled}
  const high=ip.m.reduce((a,b)=>a.bank[0].req>=b.bank[0].req?a:b)
  ip.use=high.bank[0].req;ip.useM=high.t
+}
+
+let trafficPick62=2
+const trafficNames62=['只计支出','保守','常态','放量']
+// 新增复播货盘独立计价。原模型已扣投流和跟单，此处只比较订单贡献和边际税费。
+function trafficPlan62(baseline,capBonus,oldPre,tax,base,o){
+ const budget=addGrowth62(),heads=growthPick62,media=heads*18,staff=heads*16.2
+ const rate=o.enabled[0]&&valid60(114,3)?o.att/100:0
+ const lag=15+base.delay,repeat=o.broader?.4:.2,capacity=heads*36*22
+ const charges=value=>{
+  const bonus=Math.min(capBonus,Math.max(0,value)*.03)
+  return [bonus,(Math.max(0,oldPre+value-bonus)-Math.max(0,oldPre))*tax]
+ }
+ const ref=charges(baseline)
+ const floorOrders=Math.ceil(budget*1e4/8/((1-repeat)*(.8*550*.28-.2*35)))
+ const maxCpp=floorOrders&&floorOrders<=capacity?Math.floor(media*1e4/8*rate/floorOrders*100)/100:0
+ function quote(i,cpp){
+  const orders=cpp?Math.min(capacity,Math.floor(media*1e4/8/cpp*rate)):0
+  const fresh=orders*(1-repeat),units=fresh*.8,returns=fresh*.2,gm=units*550/1e4
+  const purchase=gm*.55,handling=gm*.045,commission=gm*.08,admin=gm*.02,levy=gm*.015,loss=gm*.01,reverse=returns*35/1e4
+  const direct=purchase+handling+commission+admin+levy+reverse
+  const margin=gm-direct-loss,stock=purchase*7/30+returns*550*.55/1e4*.5
+  const fees=charges(baseline+margin*8-budget),bonus=fees[0]-ref[0],incTax=fees[1]-ref[1]
+  const delta=bonus+incTax,pre=margin*8-budget-bonus,profit=pre-incTax
+  const cashAt=t=>t>=3&&t<11?gm-loss:0
+  const days=Math.floor(lag/30),fract=lag/30-days
+  let cum=0,peak=0,high=0,cf=0,paid=0
+  const m=Array.from({length:60},(_,t)=>{
+   const open=t>=3&&t<11?1:0,person=t>=3&&t<12?1:0
+   const ads=media*open/8,payroll=staff*person/9,charge=ads+payroll+delta*person/9
+   const paidM=cashAt(t-days)*(1-fract)+cashAt(t-days-1)*fract
+   const inventory=t===2?stock:t===10?-purchase*7/30:t===11?-(stock-purchase*7/30):0
+   const spend=direct*open+charge+inventory
+   const flow=paidM-spend
+   if(spend-cum>peak){peak=spend-cum;high=t+1}
+   cum+=flow
+   if(t<12){cf+=flow;paid+=paidM}
+   return {ads,payroll,charge,gm:gm*open,paid:paidM,spend,inventory,direct:direct*open,margin:margin*open,profit:margin*open-charge,cf:flow,cum}
+  })
+  return {name:trafficNames62[i],floorOrders,maxCpp,budget,media,staff,cpp,lag,capacity,rate,repeat,orders:orders*8,returns:returns*8,units:units*8,
+   gm:gm*8,purchase:purchase*8,handling:handling*8,commission:commission*8,admin:admin*8,levy:levy*8,loss:loss*8,reverse:reverse*8,
+   cost:direct*8+loss*8+budget+bonus,bonus,incTax,delta,margin:margin*8,stock,pre,profit,cf,paid,peak,high,roi:budget?profit/budget:null,m}
+ }
+ const list=[0,75,38,27].map((n,i)=>quote(i,n))
+ return {pick:trafficPick62,list,active:list[trafficPick62]}
 }
 
 let assetPick62=0,growthPick62=2
@@ -6312,7 +6498,7 @@ function calc51(base,o,c,schedule=null){
   o={...o,enabled:o.enabled.map((n,i)=>valid60(114+i,59)?n:0)}
   c={...c,nat:admit60<2?0:c.nat,exp:admit60<3?0:c.exp,os:admit60<3?[0,0,0,0]:c.os}
  }
- let annual=[],monthly=[],prev,ar=[],extraCash=0,lastStock=0,firstEq=0,previousBills=[],yearAlloc=0
+ let traffic62=null,annual=[],monthly=[],prev,ar=[],extraCash=0,lastStock=0,firstEq=0,previousBills=[],yearAlloc=0
  const cst=h50.lines.map(x=>x.direct/x.sales),goods=i=>i<7||i===11
  const tax=base.tax
  for(let y=0;y<5;y++){
@@ -6361,7 +6547,10 @@ function calc51(base,o,c,schedule=null){
   firstEq+=gear
   const deposit=Math.max(0,36*ratio-yearAlloc);yearAlloc+=deposit
   const eqMonths=range50(12,j=>leaseSvc(j?0:gear,start+j,j?0:deposit)),lightFee=total50(eqMonths.map(a=>a.fees)),opMore=y?0:addGrowth62(),fixed=fixedRaw+lightFee+opMore,dep=firstEq/5-total50(eqMonths.map(a=>a.recover))
-  const before=invoice*.985-direct-fixed-launch-dep
+  const basePre62=invoice*.985-direct-fixed-launch-dep
+  if(!y)traffic62=trafficPlan62(basePre62+opMore,1164*ratio*o.staff/100*.15,sums(bm,'pre'),tax,base,o)
+  const response62=traffic62.active
+  const before=basePre62+(y?0:response62.margin)
   const bonus=Math.min(1164*ratio*o.staff/100*.15,Math.max(0,before)*.03)
   const pretax=before-bonus
   const oldPre=sums(bm,'pre'),addTax=(Math.max(0,oldPre+pretax)-Math.max(0,oldPre))*tax
@@ -6393,27 +6582,34 @@ function calc51(base,o,c,schedule=null){
     rec+=(ar[k-n]?.[id]||0)*(1-d)+(ar[k-n-1]?.[id]||0)*d
    })
    const booking62=tour62?(j<3?0:1.8+.15*[0,0,0,5,10,15,20,20,25,25,30,30][j])-tour62/12:0
-   const reclass=eqMonths[j].fees-lightFee/12+(j>=3?opMore/9:0)-opMore/12
-   const spend=cost+value*.005+(fixed+bonus+addTax)/12+(j===0?launch:0)+booking62+reclass
+   const tr=response62.m[k]
+   rec+=tr.paid
+   const trFixed=opMore+(y?0:response62.delta)
+   const reclass=eqMonths[j].fees-lightFee/12+tr.charge-trFixed/12
+   const spend=tr.direct+tr.inventory+cost+value*.005+(fixed+bonus+addTax)/12+(j===0?launch:0)+booking62+reclass
    const asset=eqMonths[j].cap
    const first=spend+asset-prepaid
-   const profit=value*.985-cost-(fixed+bonus+addTax+dep)/12-(j===0?launch:0)-booking62-reclass
+   const profit=tr.margin+value*.985-cost-(fixed+bonus+addTax+dep)/12-(j===0?launch:0)-booking62-reclass
    const begin=extraCash;extraCash+=rec-spend-asset
    const need0=Math.max(0,bm0.top0+Math.max(0,first)-begin,-bm0.s0-extraCash)
    const op=base.buffer+need0+bm0.need[4]
    const ownerStock=z.cGoods,ownerCash=z.channel
    let gap=bm0.gap+Math.max(0,ownerStock-o.stock50)+Math.max(0,ownerCash-o.ring50)
-   monthly.push({equipSvc:eqMonths[j],t:k+1,old:bm0.g,goods:sales,svc:ext,gmv:bm0.g+sales+ext,oldNet:bm0.net,net:bm0.net+profit+merchant*(1-tax),wn:bm0.wn+profit,value,cost,spend,rec,asset,prepaid,extraCash,begin,left:bm0.left+extraCash,op,other:bm0.other,five:bm0.other+op,cf:bm0.cf+rec-spend,ownerStock,ownerCash,gap,dp:z.dp,goodsTotal:bm0.stock+ownerStock,ownerTotal:bm0.own+ownerCash})
+   monthly.push({equipSvc:eqMonths[j],t:k+1,old:bm0.g,goods:sales+tr.gm,svc:ext,gmv:bm0.g+sales+ext+tr.gm,oldNet:bm0.net,net:bm0.net+profit+merchant*(1-tax),wn:bm0.wn+profit,value,cost,spend,rec,asset,prepaid,extraCash,begin,left:bm0.left+extraCash,op,other:bm0.other,five:bm0.other+op,cf:bm0.cf+rec-spend,ownerStock,ownerCash,gap,dp:z.dp,goodsTotal:bm0.stock+ownerStock,ownerTotal:bm0.own+ownerCash})
   }
   const mm=monthly.slice(start),peak=k=>mm.reduce((a,b)=>a[k]>=b[k]?a:b)
   annual.push({network,ledger,prior,volume,service,invoice,direct,w,seats,fixed,launch,gear,dep,deposit,bonus,pretax,addTax,trade,net,oldG:total50(prior.filter((x,i)=>goods(i))),oldS:total50(prior.filter((x,i)=>!goods(i))),old:sums(bm,'g'),oldNet:sums(bm,'net'),g:sums(mm,'gmv'),profit:sums(mm,'net'),wn:sums(mm,'wn'),op:peak('op').op,peak:peak('op').t})
   let yr=annual.at(-1)
+  yr.trgm=y?0:response62.gm
+  yr.volume+=yr.trgm
+  yr.invoice+=yr.trgm
+  yr.direct+=yr.trgm-(y?0:response62.margin)
   yr.flow=sumfield51(mm,'cf')
   yr.funds=mm.at(-1).left-(y?monthly[start-1].left:0)
   yr.endCash=mm.at(-1).left
-  yr.goods=yr.oldG+volume
+  yr.goods=yr.oldG+yr.volume
   yr.svc=yr.oldS+service
-  yr.delta=volume+service
+  yr.delta=yr.volume+service
   yr.tradeTax=trade*tax
   yr.asset=sumfield51(mm,'asset')
   yr.rawBridge=ledger.map(v=>[v.prior,v.target,v.hit,v.cross||0,v.unfilled||0,v.blocked||0,v.delta,v.prior+v.delta])
@@ -6430,7 +6626,7 @@ function calc51(base,o,c,schedule=null){
   r.increase=total50(b.map(v=>v.net))
   return r
  })
- return {monthly,annual,cum}
+ return {monthly,annual,cum,traffic62}
 }
 
 
@@ -6451,9 +6647,9 @@ function view60(profile,mode,tier,mask,preset=null){
  const [j,h,G]=settings52(tier,mask,mode)
  const mk=(x,plan)=>calc51({...x,dedup:full.map(g=>total50(g.slice(0,12))),full},h,G,plan)
  const f=mk(seeds[0],preset),d=[1,2].map(i=>mk(seeds[i],f).monthly.map(t=>t.op))
- const cs=f.cum[4],p={data:f.annual.map(v=>({s:v.g,n:v.profit,c:v.flow,o:v.old,d:v.delta,p:v.net,g:v.volume,v:v.service,unit:[v.network?.cn||0,v.network?.os||0],lines:v.ledger.slice(0,7).map(r=>[r.prior,r.delta]),alloc:[[0,1],[2],[3],[4]].map(a=>v.ledger.reduce((s,r)=>s+a.reduce((z,i)=>z+(r.alloc?.[i]||0),0),0))})),op:cs.op,opM:cs.opM,five:cs.five,other:cs.other,ownerCash:cs.ownerCash,ownerStock:cs.ownerStock,late:Math.max(...d[0])}
+ const cs=f.cum[4],p={data:f.annual.map(v=>({s:v.g,n:v.profit,c:v.flow,o:v.old,d:v.delta,p:v.net,g:v.volume,v:v.service,unit:[v.network?.cn||0,v.network?.os||0],lines:v.ledger.slice(0,7).map(r=>[r.prior,r.delta+(r.i===0?v.trgm:0)]),alloc:[[0,1],[2],[3],[4]].map(a=>v.ledger.reduce((s,r)=>s+a.reduce((z,i)=>z+(r.alloc?.[i]||0),0),0))})),op:cs.op,opM:cs.opM,five:cs.five,other:cs.other,ownerCash:cs.ownerCash,ownerStock:cs.ownerStock,late:Math.max(...d[0])}
  const sbook=change.books;p.assetBase62=change.rows;p.equipSvc=f.monthly.map(v=>v.equipSvc);p.newNeed62=seeds[0].m.map(v=>v.need)
- p.baseCap62=seeds[0].m.map((w,t)=>Math.round((w.cf+(t?seeds[0].m[t-1].bal:0)-w.bal)*1e6)/1e6);p.ledgerM62=f.monthly.map(r=>[r.gmv,r.net,r.cf,r.asset]);p.tour62=f.annual[0].ledger[1].plus;p.costBase62=f.annual.map(v=>[v.fixed,v.launch,v.dep,v.deposit,v.gear,v.asset])
+ p.baseCap62=seeds[0].m.map((w,t)=>Math.round((w.cf+(t?seeds[0].m[t-1].bal:0)-w.bal)*1e6)/1e6);p.traffic62=f.traffic62;p.origDueED=f.monthly.slice(0,12).reduce((acc,r)=>acc+r.value*.99-r.rec,0)+f.traffic62.active.paid;p.ledgerM62=f.monthly.map(r=>[r.gmv,r.net,r.cf,r.asset]);p.tour62=f.annual[0].ledger[1].plus;p.costBase62=f.annual.map(v=>[v.fixed,v.launch,v.dep,v.deposit,v.gear,v.asset])
  p.bookSW=f.annual.map((v,i)=>{
   const old=sbook[i],projectN=v.wn-old.net[0]-old.net[4],cash=v.flow-total50(old.cashByOwner)
   return {old,invoice:v.invoice,projectN,cash,partnerN:v.profit-v.oldNet-projectN}
@@ -6466,7 +6662,7 @@ return view60})()
 keys60[10]='商户内容、品牌短剧及授权'
 const scale60=[...rank60].sort((a,b)=>a.w-b.w||b.score-a.score||a.i-b.i)
 function audit60(base,ledger,n,r,ip,cc){
- const yr=ledger.map((v,y)=>[...base.map(a=>a[y]),...v.ledger.map(a=>a.delta),...n.years[y].rows.map(a=>a.gm),...r.years[y].rows.map(a=>a.gm),...ip.years[y].rows.map(a=>a.gm),...ip.years[y].growth.lines.map(a=>a.gm),...units58.map((_,i)=>cc.book.filter(b=>b.i===i).reduce((s,b)=>s+b.years[y][0],0))])
+ const yr=ledger.map((v,y)=>[...base.map(a=>a[y]),...v.ledger.map((a,i)=>a.delta+(i===0?v.trgm:0)),...n.years[y].rows.map(a=>a.gm),...r.years[y].rows.map(a=>a.gm),...ip.years[y].rows.map(a=>a.gm),...ip.years[y].growth.lines.map(a=>a.gm),...units58.map((_,i)=>cc.book.filter(b=>b.i===i).reduce((s,b)=>s+b.years[y][0],0))])
  yr.forEach((arr,y)=>{arr[10]+=ip.years[y].studio.gm;let L=cc.park.years[y].lines;arr[127]=L[0].gm;arr.push(...L.slice(1).map(v=>v.gm),...cc.park.years[y].plus.map(v=>v.gm))})
  const grp=rank60.map(a=>yr.map(b=>a.ids.reduce((u,j)=>u+b[j],0)))
  const wave=[1,2,3].map(w=>yr.map((b,y)=>rank60.reduce((s,a,j)=>s+(a.w===w?grp[j][y]:0),0)))
@@ -7969,7 +8165,7 @@ let note57='',memo52='',concept52='',medium52=''
  let cfg=defaults53(), view=0, it=0, ic=0, seq=5, flow=0, sk=3, note='', oldMix=null
  let options55=init55();const cache=new Map()
  function get53(t){release59=admit60=Math.floor(options58.phase);
-  orderWhole62();let k=[t,tier,mask,rollMode62,assetPick62,growthPick62,...studioSet62].join('_'),ck=[k,...dims61.map(d=>cfg[d[0]]),cfg.focus,cfg.skills,cfg.lines,W.active,W.groups,W.level,W.media,options55.rights,options55.open,options55.mode,options55.convert,options55.causal,options55.crews,JSON.stringify(options55.ext),JSON.stringify(options58)].join('/')
+  orderWhole62();let k=[t,tier,mask,rollMode62,assetPick62,growthPick62,trafficPick62,...studioSet62].join('_'),ck=[k,...dims61.map(d=>cfg[d[0]]),cfg.focus,cfg.skills,cfg.lines,W.active,W.groups,W.level,W.media,options55.rights,options55.open,options55.mode,options55.convert,options55.causal,options55.crews,JSON.stringify(options55.ext),JSON.stringify(options58)].join('/')
   if(!cache.has(ck)){
     if(cache.size>12)cache.clear()
     const fixedPlan=assetPick62!==3||growthPick62!==0
@@ -8754,39 +8950,52 @@ function paintStudio62(x){
  const time=studioPeriod62===5?'五年合计':'第 '+(studioPeriod62+1)+' 年'
  const buttons=(key,i,attr)=>$(key).querySelectorAll('button').forEach(el=>el.setAttribute('aria-pressed',String(+el.dataset[attr]===i)))
  const shown=studioSet62,defaultBase=JSON.stringify(shown)===JSON.stringify(studioDefault62)
- const chosen=defaultBase?0:!shown[0]&&!shown[1]?3:!shown[1]?1:!shown[0]?2:-1
+ const chosen=defaultBase?0:shown.slice(7,11).some(Boolean)?-1:!shown[0]&&!shown[1]?3:!shown[1]?1:!shown[0]?2:4
  buttons('studioPreset62',chosen,'studio');buttons('studioYear62',studioPeriod62,'filmperiod')
  studioSet62.forEach((v,i)=>$('studioNum62'+i).value=v)
  write('studioError62','')
  const yearly=Y.map((v,i)=>['第 '+(i+1)+' 年',v.studio.gm,v.studio.profit,v.studio.cf])
- const numbers=(v,i)=>[studioKinds62[i]+' × '+v.orders,v.gm,v.profit,v.cf]
+ const numbers=(v,i)=>[filmNames62[i]+' × '+v.orders,v.gm,v.profit,v.cf]
  write('studioMoney62','<div class="studioCap62"><b>'+time+'　/　沙湾新增合同试算</b><span>万元</span></div>'+
- table(['类型与单数','净收入','税后','经营现金'],[...s.lines.map(numbers),['合计',s.gm,s.profit,s.cf]])+
- '<p class="studioFoot62">'+(!st.open?'当前能力、渠道或压力情景暂停接单。':!s.orders?'本档未计短剧新增合同。':'成本及税费 '+f(s.cost+s.fixed+s.levy)+' 万元，预计到账 '+f(s.paid)+' 万元。')+'仅计沙湾新增外单，已并入项目公司。</p>')
+ table(['类型与单数','净收入','税后','经营现金'],[...s.lines.map(numbers),['合计 × '+s.orders,s.gm,s.profit,s.cf]])+
+ '<p class="studioFoot62">'+(!st.open?'当前能力、渠道或压力情景暂停接单。':!s.orders?'本档未计短剧新增合同。':'成本及税费 '+f(s.cost+s.fixed+s.levy)+' 万元，预计到账 '+f(s.paid)+' 万元。')+'仅计项目公司新增外单，单量及报价待签约验证。</p>')
  const line=s.lines
- const tip=studioPeriod62===0&&line[0].profit>0&&line[0].cf<0?'定制尾款 '+f(line[0].gm-line[0].paid)+' 万元跨年，首年定制单独缺 '+f(-line[0].cf)+' 万元，续单前先核收款。':''
+ const held=line.map((r,i)=>r.cf<-.005?filmNames62[i]:'').filter(Boolean)
+ const outstanding=Y.slice(0,Math.min(5,studioPeriod62+1)).reduce((a,v)=>a+v.studio.gm-v.studio.paid,0)
+ const tip=!s.orders&&!s.fixed?'':(outstanding>.005?'期末应收 '+f(outstanding)+' 万元。':'')+(held.length?held.join('、')+'本期现金为负，先收尾款再接新单。':'')
  write('studioTiming62',tip)
  $('studioTiming62').hidden=!tip
- write('studioChair62','短剧与授权　·　五年税后 '+f(q.studio.profit)+' 万元　›')
+ write('studioChair62','短剧六项收入　·　五年税后 '+f(q.studio.profit)+' 万元　›')
  write('studioTrack62',table(['年度','收入','税后','经营现金'],[...yearly,['五年合计',q.studio.gm,q.studio.profit,q.studio.cf]])+
- '<p>定制与许可分年分别试算 '+st.volume[0].join(' / ')+' 单和 '+st.volume[1].join(' / ')+' 单。首年单量调整后按原比例推算，逐年取整。无合同则不启用对应团队。</p>'+
  '<div class="studioCap62"><b>'+time+'　/　成本拆分</b><span>万元</span></div>'+
- table(['项目','变动成本','固定费','税费'],[...line.map((w,i)=>[['定制','许可'][i],w.cost,w.fixed,w.levy]),['合计',s.cost,s.fixed,s.levy]])+
- '<p>每单定制预算含编导、拍摄与后期 6 万元，演员及素材 1.2 万元，场地器材 0.9 万元，客户开发与投流 0.9 万元，返修交付 0.6 万元。许可含权利分成 2.4 万元，改编适配 0.8 万元，商务、清权及交付 1.3 万元。可按报价改总成本。</p>'+
- '<p>启用后另计每年定制管理 3 万元、许可管理 1.8 万元。当前成本系数 '+f(options55.cost)+'，分项按月正利润计税 '+Math.round(cfg.tax*100)+'%，不预支亏损抵税。验收当月付清成本，收款 30%，尾款按 '+st.delay+' 天回收。许可按现有素材交付计，不预认长期服务款。</p>'+
- '<p>定制按外部品牌的独立制作预算计，原广告代运营、外部制片委托及商户日常内容剔除。许可只计可转授的现有作品，核验地域、渠道、期限、改编权和独占冲突。合同已含的素材和自有漫剧衍生权不重复收费。</p>')
+ table(['项目','履约成本','管理试样','税费'],[...line.map((w,i)=>[filmNames62[i],w.cost,w.fixed,w.levy]),['合计',s.cost,s.fixed,s.levy]])+
+ '<p>年单量按首年预算等比例调整，逐年取整。验收当月付清成本，收到 30%，余款按 '+st.delay+' 天回收。成本乘 '+f(options55.cost)+'，各项按月正利润计税 '+Math.round(cfg.tax*100)+'%，亏损不预抵税。试算期内应收尾款 '+f(q.studio.gm-q.studio.paid)+' 万元，不计入现金。</p>'+
+ '<details><summary>核对每项单量、报价与收钱条件</summary>'+
+ table(['合同','单价','单成本','年管理费'],filmNames62.map((n,i)=>[n,st.prices[i],st.costs[i],st.enabled[i]?st.fees[i]*12:0]))+
+ '<p>以上按万元计。启用一项即计管理人力及未中选试样，按月支出。首年备选合同数决定后续产能计划，关闭业务才停用专项团队。海外合同须开启海外渠道。</p>'+
+ table(['分年单数','首年','二 / 三年','四 / 五年'],st.volume.map((v,i)=>[filmNames62[i],String(v[0]),v[1]+' / '+v[2],v[3]+' / '+v[4]]))+
+ '<p><b>核算原则</b>　核对付款方、作品、地域、期限和验收单。已打包的权益只记一次。原制片委托、广告代运营、商品销售、佣金及自有漫剧的收入不在这里重记。</p>'+
+ '<p>以下是单笔成本预算，单位万元。按团队工时、场地器材租用及外包报价计，营业相关费税计入履约，另核所得税。可在上方修改单笔总成本。</p>'+
+ [
+ ['品牌定制短剧','交付新品剧。编导、摄制及后期 6，演员素材 1.2，场地器材 0.9，获客投流 0.9，返修交付 0.6。'],
+ ['存量作品商业授权','在国内按使用期限授权旧片。权利分成 2.4，改编 0.8，商务清权和交付 1.3。'],
+ ['品牌植入与联合出品','第三方剧集另售植入。剧方及演员 2.1，补拍剪辑 1，获客审核及验收 0.6。出资款不计收入。'],
+ ['达人短剧与直播联动','品牌按约定场次购买表演服务。达人 1.2，现场制作 0.6，运营复盘 0.3。直播卖货另核。'],
+ ['角色 IP 衍生品开发','为外部版权方设计并交付首饰样品。设计 1.5，样件 1.2，授权及返修 0.75。工厂量产订单另核。'],
+ ['海外发行与区域授权','按独立海外发行窗口交付。版权分成 3.2，译配 1.8，渠道结算、审核和汇兑 1.1。未获转授权不接。']
+ ].map(([name,n])=>'<p><b>'+name+'</b>　'+n+'</p>').join('')+'</details>')
  const unit=Math.max(Math.abs(q.show),Math.abs(q.industry))<10000
  const coef=unit?1:10000,tag=unit?'万':'亿'
  const fullSheet=k=>[k.show+k.industry,k.netshow+k.industryPr]
  const money=n=>n>=10000?f(n/10000)+' 亿元':f(n)+' 万元'
  write('ipSum55','<strong>短剧、漫剧及关联订单　/　五年测算</strong>'+figs53([['内容与品牌 / '+tag,f(q.show/coef)],['产业带单 / '+tag,q.industry?f(q.industry/coef):'未计入'],['税后合计 / 万',f(q.netshow+q.industryPr)]])+
- '<small>当前'+['仅第一批','前两批','三批合计'][options58.phase-1]+'，净成交 '+money(q.show+q.industry)+'。其中品牌短剧与存量授权 '+money(q.studio.gm)+'，税后 '+f(q.studio.profit)+' 万元。原矩阵及制片委托 '+money(q.fromOld)+' 已去重。</small>')
+ '<small>当前'+['仅第一批','前两批','三批合计'][options58.phase-1]+'，净成交 '+money(q.show+q.industry)+'。其中短剧六类外单 '+money(q.studio.gm)+'，税后 '+f(q.studio.profit)+' 万元。原矩阵及制片委托 '+money(q.fromOld)+' 已去重。</small>')
  const tab=Y.concat(q).map((v,i)=>[i===5?'五年合计':'第 '+(i+1)+' 年',v.gm,v.profit,v.cf-v.added])
  const growth=q.growth,own=q.gm-q.studio.gm
- write('ipBridge62',table(['五年 · 万元','净成交','税后','实付后余'],[['短剧与许可',q.studio.gm,q.studio.profit,q.studio.cf],['自有及带单',own,q.profit-q.studio.profit,q.cf-q.added-q.studio.cf],['新增合计',q.gm,q.profit,q.cf-q.added]])+
+ write('ipBridge62',table(['五年 · 万元','净成交','税后','实付后余'],[['短剧外单',q.studio.gm,q.studio.profit,q.studio.cf],['自有及带单',own,q.profit-q.studio.profit,q.cf-q.added-q.studio.cf],['新增合计',q.gm,q.profit,q.cf-q.added]])+
  '<p>板块合计还包括原渠道下单 '+f(q.fromOld)+' 万元、税后 '+f(q.baseProfit)+' 万元。上表只列新增，避免原单二次计入全盘。实付后余已扣设备支出。</p>'+
  table(['年度 · 万元','新增成交','新增税后','实付后余'],tab)+
- '<p>新增业务的五年成本中，品牌定制与存量授权 '+f(q.studio.cost+q.studio.fixed)+' 万元，试片制作和开季 '+f(q.production+q.setup)+' 万元，团队及折旧 '+f(q.fixed+q.dep)+' 万元，履约与推广 '+f(q.rows.reduce((z,r)=>z+r.cost+r.campaign,0))+' 万元，试销及持续经营 '+f(growth.lines.reduce((z,r)=>z+r.cost,0)+growth.shared)+' 万元，税费 '+f(q.levy+growth.tax+q.studio.levy)+' 万元。</p>')
+ '<p>新增业务的五年成本中，短剧六类外单 '+f(q.studio.cost+q.studio.fixed)+' 万元，试片制作和开季 '+f(q.production+q.setup)+' 万元，团队及折旧 '+f(q.fixed+q.dep)+' 万元，履约与推广 '+f(q.rows.reduce((z,r)=>z+r.cost+r.campaign,0))+' 万元，试销及持续经营 '+f(growth.lines.reduce((z,r)=>z+r.cost,0)+growth.shared)+' 万元，税费 '+f(q.levy+growth.tax+q.studio.levy)+' 万元。</p>')
  const later=phase1?'<strong>三批参考，未并入当前第一批</strong>　若后续启动，板块五年合计 '+money(Q.show+Q.industry)+'，税后 '+f(Q.netshow+Q.industryPr)+' 万元。含上方第一批。':'<strong>当前排期已联动全盘</strong>　独立品牌只按实际交付的货品和授权计收益。'
  write('studioRef62',later)
  $('studioOpen62').hidden=!phase1
@@ -8800,7 +9009,7 @@ function studioRun62(button,cb){
 $('studioPreset62').onclick=e=>{
  const el=e.target.closest('[data-studio]');if(!el)return
  const i=+el.dataset.studio
- studioRun62(el,()=>{studioSet62=studioDefault62.slice();if(i===1||i===3)studioSet62[1]=0;if(i===2||i===3)studioSet62[0]=0})
+ studioRun62(el,()=>{studioSet62=studioDefault62.slice();if(i)studioSet62.fill(0,7,11);if(i===1||i===3)studioSet62[1]=0;if(i===2||i===3)studioSet62[0]=0})
 }
 $('studioYear62').onclick=e=>{
  const el=e.target.closest('[data-filmperiod]');if(!el)return
@@ -8848,7 +9057,7 @@ $('studioOpen62').onclick=()=>studioRun62($('studioRef62'),()=>{options58.phase=
   mline('按单出口','角色商品境外经销直接贡献 '+amount(p[10].direct)+'，分摊后税后 '+amount(p[10].profit)+'。'+(p[10].profit<0?'暂不备海外库存，按预付及交付批次复核价格。':'核实回款后再备下批货。'))+
   mline('另签供货','海外通用款税后 '+amount(p[16].profit)+'。要求不同进口买方、不同用途及独立报关批次。'))
   nav53('when56',yname.concat('五年合计'),when56)
-  write('ledger55','<h4>漫剧与产业经营分别核算</h4>'+table55([['业务 · 万元','净成交','全链税后'],mr56('品牌短剧及存量许可',v.studio.gm,v.studio.profit),mr56('发行、制片与其他许可',v.film-v.studio.gm,v.filmPr-v.studio.profit),mr56('商品、体验与巡展',v.brand,v.brandPr),mr56('矩阵及询样首单',v.retail,v.retailPr),mr56('跨品类独立订单',v.spill,v.spillPr),mr56(when56===5?'五年合计':yname[when56],v.show+v.industry,v.netshow+v.industryPr)])+'<small>前三行属短剧、漫剧及品牌，后两行属产业带单。均已扣退货、交付、制作、团队及相应税费。境外既有代理供货只在原业务确认。</small>')
+  write('ledger55','<h4>漫剧与产业经营分别核算</h4>'+table55([['业务 · 万元','净成交','全链税后'],mr56('短剧六类外单',v.studio.gm,v.studio.profit),mr56('发行、制片与其他许可',v.film-v.studio.gm,v.filmPr-v.studio.profit),mr56('商品、体验与巡展',v.brand,v.brandPr),mr56('矩阵及询样首单',v.retail,v.retailPr),mr56('跨品类独立订单',v.spill,v.spillPr),mr56(when56===5?'五年合计':yname[when56],v.show+v.industry,v.netshow+v.industryPr)])+'<small>前三行属短剧、漫剧及品牌，后两行属产业带单。均已扣退货、交付、制作、团队及相应税费。境外既有代理供货只在原业务确认。</small>')
   const gain=Y.findIndex((a,i)=>plus55(Y.slice(0,i+1),'netshow')+plus55(Y.slice(0,i+1),'industryPr')>0)
   write('cash55',table55([['年度 · 万元','合计成交','全链税后'],...Y.map((s,i)=>mr56(yname[i],s.show+s.industry,s.netshow+s.industryPr)),mr56('五年合计',q.show+q.industry,q.netshow+q.industryPr)])+mline('盈利节奏','首年税后 '+amount(Y[0].netshow+Y[0].industryPr)+'。'+(gain>=0?'按年末口径，第 '+(gain+1)+' 年累计税后首次转正。':'期内累计税后尚未转正。')))
   write('outcome56',mline('运营资金',b.startMsg+(b.use?'专项独立用款峰值 '+wan(b.use)+' 万元，在第 '+b.useM+' 月。':'')+'蔚然两账峰值 '+wan(x.op)+' 万元，出现在第 '+x.opM+' 月，含 500 万元安全垫。')+mline('回款约束',(x.late>options58.fund?'尾款延后 15 天，蔚然将缺 '+wan(x.late-options58.fund)+' 万元。':'尾款延后 15 天，预计用款 '+wan(x.late)+' 万元。')+'先确认预付与供方账期。缺口未补足前，暂缓新开季、无订金的专版及异地备货，缩减首批订单。')+'<small>两项峰值按各自月份观察，不能相加。'+status+'</small>')
@@ -9388,6 +9597,40 @@ function equipMath62(x,m){
 }
 
 const earlyBaseInputs62={"spec":[{"i":53,"id":"J06","g":0,"name":"外部新增净租","unit":"㎡月","p":35,"margin":18,"days":10,"lag":1,"advance":45,"lot":400,"ratio":0.15,"rep":0.98,"resource":"按实测房号","cap":12000,"goal":[0,850,2550,4250,6375,8500,10200,11475,12750,14025,15300,15725]},{"i":55,"id":"J08","g":0,"name":"驻场样品间","unit":"席月","p":3800,"margin":1850,"days":10,"lag":1,"advance":14,"lot":1,"ratio":0.22,"rep":0.88,"resource":"220席×16㎡","cap":64,"goal":[0,4.2,12.6,21,31.5,42,50.4,56.7,63,69.3,75.6,77.7]},{"i":56,"id":"J09","g":0,"name":"主题棚增售","unit":"半天","p":1600,"margin":820,"days":10,"lag":1,"advance":7,"lot":3,"ratio":0.325,"rep":0.45,"resource":"16棚×20档","cap":120,"goal":[0,6.8,20.4,34,51,68,81.6,91.8,102,112.2,122.4,125.8]},{"i":59,"id":"J12","g":1,"name":"跨店补货系统","unit":"企业月","p":980,"margin":640,"days":15,"lag":1,"advance":14,"lot":1,"ratio":0.18,"rep":0.94,"resource":"9组×100户","cap":160,"goal":[0,8.5,25.5,42.5,63.75,85,102,114.75,127.5,140.25,153,157.25]},{"i":60,"id":"J13","g":1,"name":"外部采购托管","unit":"客户月","p":8000,"margin":3150,"days":15,"lag":1,"advance":21,"lot":1,"ratio":0.18,"rep":0.86,"resource":"20人×12户","cap":48,"goal":[0,2.8,8.4,14,21,28,33.6,37.8,42,46.2,50.4,51.8]},{"i":61,"id":"J14","g":1,"name":"第三方仓检代发","unit":"件","p":12,"margin":3.6,"days":15,"lag":1,"advance":14,"lot":900,"ratio":0.22,"rep":0.86,"resource":"24台×400×23日","cap":36800,"goal":[0,2200,6600,11000,16500,22000,26400,29700,33000,36300,39600,40700]},{"i":62,"id":"J15","g":1,"name":"售后修复协调","unit":"单","p":88,"margin":30,"days":15,"lag":1,"advance":14,"lot":36,"ratio":0.2,"rep":0.85,"resource":"18席×22×22日","cap":1452,"goal":[0,90,270,450,675,900,1080,1215,1350,1485,1620,1665]},{"i":64,"id":"J17","g":2,"name":"企业私有款库","unit":"企业月","p":2400,"margin":1600,"days":20,"lag":1,"advance":14,"lot":1,"ratio":0.2,"rep":0.9,"resource":"7组×40户","cap":60,"goal":[0,3.5,10.5,17.5,26.25,35,42,47.25,52.5,57.75,63,64.75]},{"i":65,"id":"J18","g":2,"name":"工艺文件交付","unit":"套","p":2200,"margin":810,"days":20,"lag":1,"advance":10,"lot":5,"ratio":0.22,"rep":0.48,"resource":"15人×40套","cap":160,"goal":[0,9.5,28.5,47.5,71.25,95,114,128.25,142.5,156.75,171,175.75]},{"i":66,"id":"J19","g":2,"name":"品牌系列研发","unit":"系列","p":36000,"margin":14200,"days":20,"lag":3,"advance":35,"lot":1,"ratio":0.16,"rep":0.52,"resource":"10组×4系列","cap":8,"goal":[0,0.5,1.5,2.5,3.75,5,6,6.75,7.5,8.25,9,9.25]},{"i":68,"id":"J21","g":2,"name":"跨境商品素材","unit":"款","p":650,"margin":265,"days":20,"lag":1,"advance":10,"lot":14,"ratio":0.2475,"rep":0.55,"resource":"8人×150款","cap":240,"goal":[0,14,42,70,105,140,168,189,210,231,252,259]}],"baseline":{"0p1":[[[0,0,56.6865,201.161493,404.1704368,677.7018253,1013.4340099,1404.0272967,1805.2170757,2159.0664608,2565.6391184,3018.7137024],[4113,4100,4057,4019,3985,3956,3930,3907,3887,3869,3853,3840,3827,3817,3807,3799,3791,3785,3779,3774,3769,3765,3762,3759]],[[0,0.4249388,1.4166043,2.7331769,4.4487222,6.462548,8.7303178,10.8982129,12.6151859,14.6832598,16.9408768,18.7289094],[22,23,24,24,25,25,25,25,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26,26]],[[0,4.0019094,9.5085948,15.2187237,22.3452169,29.1173587,36.6739672,40.9523661,42.6851176,50.0567311,55.0721886,57.1034489],[80,83,85,85,85,85,85,85,86,86,86,86,86,86,86,86,86,86,86,86,86,86,86,86]],[[0,0.869193,2.9445362,5.7867677,9.5675179,14.1060384,19.321849,24.4949686,28.8714278,34.0225673,39.6480044,44.4071242],[77,81,84,86,89,90,92,93,94,95,96,97,98,98,98,99,99,99,100,100,100,100,100,100]],[[0,0.1955684,0.9336437,1.9395104,3.2178372,4.7939675,6.5136782,8.3010607,9.6844947,11.0812201,12.9228293,14.3482349],[26,27,28,29,29,30,30,30,30,30,31,31,31,31,31,31,31,31,31,31,31,31,31,31]],[[0,232.79256,771.8625314,1480.0933893,2559.0922933,3911.861591,5483.592165,6895.6801847,7982.5231112,9207.1275641,10490.9998426,11482.1131418],[17509,18125,18601,18970,19255,19476,19647,19779,19882,19961,20023,20070,20107,20135,20157,20174,20188,20198,20206,20212,20217,20220,20223,20225]],[[0,10.279152,33.9897293,64.9772609,104.9580466,151.3903736,203.1864278,251.8046673,288.9976205,334.5821497,384.4447445,422.5896295],[815,858,890,915,934,949,960,969,975,980,984,987,989,991,992,993,994,995,995,995,996,996,996,996]],[[0,0.4199,1.4073648,2.7320863,4.4699524,6.5249698,8.8543755,11.1086067,12.9345339,15.1133683,17.4905783,19.4161184],[35,36,37,38,39,40,40,41,41,41,42,42,42,42,42,42,42,42,42,42,42,42,43,43]],[[0,4.0415375,10.5026088,17.3353291,25.6757809,33.9939832,42.9761632,48.8772338,51.4264962,59.2636735,66.0172819,68.9348408],[92,97,99,100,101,101,101,101,101,101,101,101,101,101,101,101,101,101,101,101,101,101,101,101]],[[0,0,0.33592,0.6270507,0.8957867,1.4337066,1.8610864,2.3675642,2.6864947,2.8865084,3.6834067,3.9446395],[6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7]],[[0,8.0022443,21.2993068,35.883597,53.7724796,71.9634282,91.6376067,105.3774472,112.1786682,128.8823464,143.819204,151.2129485],[218,235,243,248,250,251,251,251,251,252,252,252,252,252,252,252,252,252,252,252,252,252,252,252]]],"0p2":[[[0,0,56.6865,201.161493,404.1704368,677.7018253,1013.4340099,1404.0272967,1805.2170757,2159.0664608,2565.6391184,3018.7137024],[4113,4100,4057,4019,3985,3956,3930,3907,3887,3869,3853,3840,3827,3817,3807,3799,3791,3785,3779,3774,3769,3765,3762,3759]],[[0,0.4249388,1.4166043,2.7331769,5.5719222,8.394452,11.2444887,13.831616,15.8504361,18.13584,20.5499345,22.4506309],[28,29,30,31,32,32,33,33,33,33,33,33,34,34,34,34,34,34,34,34,34,34,34,34]],[[0,4.0019094,9.5085948,15.2187237,22.3452169,29.1173587,36.6739672,40.9523661,42.6851176,50.0567311,55.0721886,57.1034489],[99,103,105,106,106,106,106,106,106,106,106,106,106,106,106,106,106,106,106,106,106,106,106,106]],[[0,0.869193,2.9445362,5.7867677,9.5675179,14.1060384,19.321849,24.4949686,28.8714278,34.0225673,39.6480044,44.4071242],[107,113,118,123,127,130,132,135,137,138,140,141,142,143,143,144,145,145,145,146,146,146,146,146]],[[0,0.1955684,0.9336437,1.9395104,3.7440375,5.9314926,8.3056873,10.7696226,12.70783,14.6593809,17.1673212,19.1391182],[35,37,38,40,41,42,42,43,43,43,43,44,44,44,44,44,44,44,44,44,44,44,44,44]],[[0,232.79256,771.8625314,1480.0933893,2559.0922933,3911.861591,5483.592165,6895.6801847,7982.5231112,9207.1275641,10490.9998426,11482.1131418],[23768,24840,25669,26311,26808,27193,27490,27721,27899,28037,28144,28227,28291,28340,28379,28408,28431,28449,28463,28473,28482,28488,28493,28497]],[[0,10.279152,33.9897293,64.9772609,104.9580466,151.3903736,203.1864278,251.8046673,288.9976205,334.5821497,384.4447445,422.5896295],[1082,1168,1233,1284,1322,1351,1374,1391,1404,1414,1422,1428,1432,1436,1438,1440,1442,1443,1444,1445,1445,1446,1446,1446]],[[0,0.4199,1.4073648,2.7320863,4.4699524,6.5249698,8.8543755,11.1086067,12.9345339,15.1133683,17.4905783,19.4161184],[47,49,51,53,54,55,56,56,57,57,58,58,58,58,59,59,59,59,59,59,59,59,59,59]],[[0,4.0415375,10.5026088,17.3353291,25.6757809,33.9939832,42.9761632,48.8772338,51.4264962,59.2636735,66.0172819,68.9348408],[133,143,147,149,149,150,150,150,150,150,150,150,150,150,150,150,150,150,150,150,150,150,150,150]],[[0,0,0.33592,0.6270507,0.8957867,1.7795066,2.5526864,3.4049642,3.866226,4.208571,5.1478005,5.4676169],[8,9,10,10,10,10,10,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11]],[[0,8.0022443,21.2993068,35.883597,53.7724796,71.9634282,91.6376067,105.3774472,112.1786682,128.8823464,143.819204,151.2129485],[312,336,348,354,357,358,359,359,359,360,360,360,360,360,360,360,360,360,360,360,360,360,360,360]]],"0p3":[[[0,0,56.6865,201.161493,404.1704368,677.7018253,1013.4340099,1404.0272967,1805.2170757,2159.0664608,2565.6391184,3018.7137024],[4113,4100,4057,4019,3985,3956,3930,3907,3887,3869,3853,3840,3827,3817,3807,3799,3791,3785,3779,3774,3769,3765,3762,3759]],[[0,0.4249388,1.4166043,2.7331769,5.5719222,8.394452,11.2444887,13.831616,15.8504361,18.13584,20.5499345,22.4506309],[28,29,30,31,32,32,33,33,33,33,33,33,34,34,34,34,34,34,34,34,34,34,34,34]],[[0,4.0019094,9.5085948,15.2187237,22.3452169,29.1173587,36.6739672,40.9523661,42.6851176,50.0567311,55.0721886,57.1034489],[99,103,105,106,106,106,106,106,106,106,106,106,106,106,106,106,106,106,106,106,106,106,106,106]],[[0,0.869193,2.9445362,5.7867677,9.5675179,14.1060384,19.321849,24.4949686,28.8714278,34.0225673,39.6480044,44.4071242],[107,113,118,123,127,130,132,135,137,138,140,141,142,143,143,144,145,145,145,146,146,146,146,146]],[[0,0.1955684,0.9336437,1.9395104,3.7440375,5.9314926,8.3056873,10.7696226,12.70783,14.6593809,17.1673212,19.1391182],[35,37,38,40,41,42,42,43,43,43,43,44,44,44,44,44,44,44,44,44,44,44,44,44]],[[0,232.79256,771.8625314,1480.0933893,2559.0922933,3911.861591,5483.592165,6895.6801847,7982.5231112,9207.1275641,10490.9998426,11482.1131418],[23768,24840,25669,26311,26808,27193,27490,27721,27899,28037,28144,28227,28291,28340,28379,28408,28431,28449,28463,28473,28482,28488,28493,28497]],[[0,10.279152,33.9897293,64.9772609,104.9580466,151.3903736,203.1864278,251.8046673,288.9976205,334.5821497,384.4447445,422.5896295],[1082,1168,1233,1284,1322,1351,1374,1391,1404,1414,1422,1428,1432,1436,1438,1440,1442,1443,1444,1445,1445,1446,1446,1446]],[[0,0.4199,1.4073648,2.7320863,4.4699524,6.5249698,8.8543755,11.1086067,12.9345339,15.1133683,17.4905783,19.4161184],[47,49,51,53,54,55,56,56,57,57,58,58,58,58,59,59,59,59,59,59,59,59,59,59]],[[0,4.0415375,10.5026088,17.3353291,25.6757809,33.9939832,42.9761632,48.8772338,51.4264962,59.2636735,66.0172819,68.9348408],[133,143,147,149,149,150,150,150,150,150,150,150,150,150,150,150,150,150,150,150,150,150,150,150]],[[0,0,0.33592,0.6270507,0.8957867,1.7795066,2.5526864,3.4049642,3.866226,4.208571,5.1478005,5.4676169],[8,9,10,10,10,10,10,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11,11]],[[0,8.0022443,21.2993068,35.883597,53.7724796,71.9634282,91.6376067,105.3774472,112.1786682,128.8823464,143.819204,151.2129485],[312,336,348,354,357,358,359,359,359,360,360,360,360,360,360,360,360,360,360,360,360,360,360,360]]],"3p1":[[[0,0,45.3492,152.9295955,289.3039226,461.1116478,657.9211787,872.3719837,1069.0376717,1207.8049811,1381.3011947,1579.302123],[1376,1349,1304,1273,1251,1235,1224,1216,1211,1207,1204,1202,1201,1200,1199,1199,1198,1198,1198,1198,1198,1198,1198,1198]],[[0,0.339951,1.0794352,1.9729112,3.0772734,4.3010884,5.6147535,6.7445488,7.4603871,8.4805273,9.6226501,10.3462991],[10,11,11,11,11,11,11,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12]],[[0,3.2015275,7.3475521,11.4748011,16.6631426,21.4528949,26.8558875,29.580835,30.4637181,36.0856514,39.5311211,40.6474532],[57,59,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60]],[[0,0.6953544,2.237975,4.1512136,6.5470712,9.2405924,12.1645453,14.7519118,16.5030414,18.8471299,21.4476675,23.2077114],[31,33,35,36,37,37,37,38,38,38,38,38,38,38,38,38,38,38,38,38,38,38,38,38]],[[0,0.1564547,0.7226957,1.4209894,2.2532016,3.2378716,4.247408,5.237574,5.8506848,6.491081,7.4960493,8.1183257],[13,13,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14,14]],[[0,186.234048,588.6609945,1070.6363198,1793.7380172,2675.6737067,3676.7268687,4499.6167887,5039.3086841,5706.5672086,6408.3978831,6855.8170687],[8555,8955,9203,9357,9452,9510,9547,9569,9583,9592,9597,9601,9603,9604,9605,9605,9606,9606,9606,9606,9606,9606,9606,9606]],[[0,8.2233216,25.9336152,47.0514669,72.9958514,101.5514354,132.0477121,157.9068398,173.732626,197.1235431,223.4311284,239.5313706],[408,437,455,466,472,476,479,480,481,482,482,482,482,482,483,483,483,483,483,483,483,483,483,483]],[[0,0.33592,1.0714728,1.9680111,3.0808412,4.3198317,5.654571,6.813412,7.564341,8.6108096,9.7788046,10.5356654],[15,16,17,17,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18,18]],[[0,3.23323,8.122736,13.0457792,19.0581563,24.9081355,31.2408616,35.0460668,36.3611457,42.2043536,46.9181246,48.5472039],[64,68,69,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70,70]],[[0,0,0.268736,0.5016405,0.7166293,1.1218116,1.4419155,1.8269748,2.0324222,2.1522692,2.7443287,2.9108269],[4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5]],[[0,6.4017954,16.4056677,26.7689965,39.4086019,51.882647,65.358096,73.8952715,77.275993,89.2844177,99.3745834,103.370289],[148,160,165,167,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168,168]]],"3p2":[[[0,0,45.3492,152.9295955,289.3039226,461.1116478,657.9211787,872.3719837,1069.0376717,1207.8049811,1381.3011947,1579.302123],[1376,1349,1304,1273,1251,1235,1224,1216,1211,1207,1204,1202,1201,1200,1199,1199,1198,1198,1198,1198,1198,1198,1198,1198]],[[0,0.339951,1.0794352,1.9729112,3.9758334,5.8466116,7.6260902,9.0912712,10.0485873,11.2425915,12.5098963,13.3236764],[13,14,14,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15]],[[0,3.2015275,7.3475521,11.4748011,16.6631426,21.4528949,26.8558875,29.580835,30.4637181,36.0856514,39.5311211,40.6474532],[70,73,74,74,75,75,75,75,75,75,75,75,75,75,75,75,75,75,75,75,75,75,75,75]],[[0,0.6953544,2.237975,4.1512136,6.5470712,9.2405924,12.1645453,14.7519118,16.5030414,18.8471299,21.4476675,23.2077114],[45,48,51,52,54,54,55,55,55,56,56,56,56,56,56,56,56,56,56,56,56,56,56,56]],[[0,0.1564547,0.7226957,1.4209894,2.6741618,4.1478917,5.6810153,7.2124236,8.269353,9.3536096,10.8916428,11.9510324],[17,18,19,20,20,20,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21]],[[0,186.234048,588.6609945,1070.6363198,1793.7380172,2675.6737067,3676.7268687,4499.6167887,5039.3086841,5706.5672086,6408.3978831,6855.8170687],[11771,12443,12859,13117,13277,13375,13437,13474,13498,13512,13521,13527,13530,13533,13534,13535,13535,13535,13536,13536,13536,13536,13536,13536]],[[0,8.2233216,25.9336152,47.0514669,72.9958514,101.5514354,132.0477121,157.9068398,173.732626,197.1235431,223.4311284,239.5313706],[551,609,645,667,680,688,693,696,698,699,700,700,700,701,701,701,701,701,701,701,701,701,701,701]],[[0,0.33592,1.0714728,1.9680111,3.0808412,4.3198317,5.654571,6.813412,7.564341,8.6108096,9.7788046,10.5356654],[21,23,24,24,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25]],[[0,3.23323,8.122736,13.0457792,19.0581563,24.9081355,31.2408616,35.0460668,36.3611457,42.2043536,46.9181246,48.5472039],[93,100,103,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104]],[[0,0,0.268736,0.5016405,0.7166293,1.3984516,1.9951955,2.6568948,2.9762073,3.2099192,3.9158438,4.1292088],[6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7]],[[0,6.4017954,16.4056677,26.7689965,39.4086019,51.882647,65.358096,73.8952715,77.275993,89.2844177,99.3745834,103.370289],[212,229,236,239,240,240,240,240,240,240,240,240,240,240,240,240,240,240,240,240,240,240,240,240]]],"3p3":[[[0,0,45.3492,152.9295955,289.3039226,461.1116478,657.9211787,872.3719837,1069.0376717,1207.8049811,1381.3011947,1579.302123],[1376,1349,1304,1273,1251,1235,1224,1216,1211,1207,1204,1202,1201,1200,1199,1199,1198,1198,1198,1198,1198,1198,1198,1198]],[[0,0.339951,1.0794352,1.9729112,3.9758334,5.8466116,7.6260902,9.0912712,10.0485873,11.2425915,12.5098963,13.3236764],[13,14,14,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15,15]],[[0,3.2015275,7.3475521,11.4748011,16.6631426,21.4528949,26.8558875,29.580835,30.4637181,36.0856514,39.5311211,40.6474532],[70,73,74,74,75,75,75,75,75,75,75,75,75,75,75,75,75,75,75,75,75,75,75,75]],[[0,0.6953544,2.237975,4.1512136,6.5470712,9.2405924,12.1645453,14.7519118,16.5030414,18.8471299,21.4476675,23.2077114],[45,48,51,52,54,54,55,55,55,56,56,56,56,56,56,56,56,56,56,56,56,56,56,56]],[[0,0.1564547,0.7226957,1.4209894,2.6741618,4.1478917,5.6810153,7.2124236,8.269353,9.3536096,10.8916428,11.9510324],[17,18,19,20,20,20,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21,21]],[[0,186.234048,588.6609945,1070.6363198,1793.7380172,2675.6737067,3676.7268687,4499.6167887,5039.3086841,5706.5672086,6408.3978831,6855.8170687],[11771,12443,12859,13117,13277,13375,13437,13474,13498,13512,13521,13527,13530,13533,13534,13535,13535,13535,13536,13536,13536,13536,13536,13536]],[[0,8.2233216,25.9336152,47.0514669,72.9958514,101.5514354,132.0477121,157.9068398,173.732626,197.1235431,223.4311284,239.5313706],[551,609,645,667,680,688,693,696,698,699,700,700,700,701,701,701,701,701,701,701,701,701,701,701]],[[0,0.33592,1.0714728,1.9680111,3.0808412,4.3198317,5.654571,6.813412,7.564341,8.6108096,9.7788046,10.5356654],[21,23,24,24,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25]],[[0,3.23323,8.122736,13.0457792,19.0581563,24.9081355,31.2408616,35.0460668,36.3611457,42.2043536,46.9181246,48.5472039],[93,100,103,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104,104]],[[0,0,0.268736,0.5016405,0.7166293,1.3984516,1.9951955,2.6568948,2.9762073,3.2099192,3.9158438,4.1292088],[6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7]],[[0,6.4017954,16.4056677,26.7689965,39.4086019,51.882647,65.358096,73.8952715,77.275993,89.2844177,99.3745834,103.370289],[212,229,236,239,240,240,240,240,240,240,240,240,240,240,240,240,240,240,240,240,240,240,240,240]]]}}
+// Entries are in RMB per paid delivery. The 60-month schedule keeps all buyer visits and collections.
+function quoteCloud62(x,cells,plans,opt={}){
+ const jobs={59:[1.5,0],60:[20,0],61:[.02,.50],62:[.2,0]}
+ const elig=opt.eligibility62??.90,rate=50
+ const group=plans.filter(v=>v.g===1&&jobs[v.i])
+ const monthly=cells.slice(0,12).map((row,t)=>{
+   const shifts=group.map(v=>{
+     const [hours,pack]=jobs[v.i],base=v.p-v.margin,count=v.q[t],paired=Math.floor(Math.max(0,count)*elig)
+     const value=hours*rate+pack
+     return {id:v.i,name:v.name,unit:v.unit,count,paired,base,desired:base-value,hours,pack,original:count*base/1e4,cut:paired*value/1e4}
+   })
+   const original=shifts.reduce((k,r)=>k+r.original,0),cut=shifts.reduce((k,r)=>k+r.cut,0)
+   const start=t===0?1.8*2:0,desk=1.8*.5,system=.12,fee=start+desk+system
+   const delta=cut-fee
+   row[1].batchMargin62=delta
+   return {t:t+1,shifts,original,cut,start,desk,system,fee,delta,actual:original-delta}
+ })
+ const sum=(key,i)=>monthly.reduce((k,r)=>k+(i==null?r:r.shifts[i])[key],0)
+ const lines=monthly[0].shifts.map((o,i)=>({...o,count:sum('count',i),paired:sum('paired',i),original:sum('original',i),cut:sum('cut',i)}))
+ const original=sum('original'),cut=sum('cut'),fee=sum('fee'),delta=sum('delta')
+ const ref=x.bookSW[0].old.net[2],pre=(ref>0?ref/.75:ref)+cells.slice(0,12).reduce((s,r)=>s+r[1].con-Math.ceil(r[1].leads/160)*1.8-.012*r[1].leads,0)
+ const due=t=>Math.max(0,t)*.25
+ const tax=due(pre+delta)-due(pre),after=delta-tax
+ return {lines,monthly,elig,original,cut,fee,delta,pre,tax,after,actual:original-delta}
+}
+function cashBidAudit62(a,cs){
+ if(!a?.bid62)return null
+ const v=a.bid62,asWas=cs-v.after
+ const sim=cut=>asWas+cut-v.fee-.25*(Math.max(0,v.pre+cut-v.fee)-Math.max(0,v.pre))
+ const target=v.pre-.25*Math.max(0,v.pre)-asWas
+ const need=Math.max(0,v.fee-v.pre+(target>0?target/.75:target))
+ return {...v,asWas,miss:sim(0),half:sim(v.cut*.5),need,share:v.cut>0?need*100/v.cut:null,cs}
+}
+
 function moveBase62(x,mm,rate=1,lag=0,opt={}){
  const raw=earlyBaseInputs62
  const kTest=opt.test??(typeof test==='number'?test:0)
@@ -9430,6 +9673,7 @@ function moveBase62(x,mm,rate=1,lag=0,opt={}){
    }
    return {...r,q,s,l,con,newQ,add,target,source:ks,leads:l.reduce((s,v)=>s+v,0),conY:add*r.margin/1e4,sY:add*r.p/1e4}
  })
+ const bid62=quoteCloud62(x,cells,plans,opt)
  for(let g of [0,1,2])for(let y=0;y<5;y++){
    const N=x.bookSW[y].old.net[g+1],P=N>0?N/.75:N
    const annual=cells.slice(y*12,(y+1)*12).map(d=>d[g])
@@ -9438,7 +9682,7 @@ function moveBase62(x,mm,rate=1,lag=0,opt={}){
     a.ftee=Math.ceil(a.leads/160)
     a.hours=a.ftee*112
     a.cost=a.ftee*1.8+.012*a.leads
-    a.pre=a.con-a.cost
+    a.pre=a.con-a.cost+(a.batchMargin62||0)
     pt+=a.pre
    }
    const tax=(Math.max(0,P+pt)-Math.max(0,P))*.25
@@ -9448,7 +9692,7 @@ function moveBase62(x,mm,rate=1,lag=0,opt={}){
    }
  }
  const crew=cells.slice(0,12).map(row=>row.reduce((s,a)=>s+a.ftee,0)),total=k=>cells.slice(0,12).reduce((s,row)=>s+row.reduce((b,a)=>b+a[k],0),0)
- return {m:cells,lines:plans,crew,peak:Math.max(...crew),staff:total('ftee'),leads:total('leads'),extra:total('cost'),rate,lag,util}
+ return {bid62,m:cells,lines:plans,crew,peak:Math.max(...crew),staff:total('ftee'),leads:total('leads'),extra:total('cost'),rate,lag,util}
 }
 
 let sortedNew62=false,originalRank62=null
@@ -9535,6 +9779,157 @@ const trailRows62=(x,m,e)=>{
   return [t+1,v.s,v.n,c,pre,gap,q.whole.cap,q.peak,q.whole.fees,q.op,q.core.cash]
  })
 }
+// Separate, capped contingency. No overlap with the base case and no presumed agreement.
+function refillED(missing,rate=1){
+ const count=[20,40,60,80],months=[],keep=Math.floor(240*.8*.8*.85),price=.055
+ let cum=0,peak=0,ar=0,kit=0,last=0
+ for(let t=0;t<48;t++){
+  const y=Math.floor(t/12),shops=Math.floor(count[y]*rate)
+  const net=shops*keep*price,newShop=shops-last
+  const item=net*.55,sales=net*.15,delivery=net*.05,rights=net*.03,back=net*.03,acq=net*.05,taxMisc=net*.02
+  const work=Math.ceil(shops/10)*1.8,run=.1*shops,sample=newShop*1.5
+  const spend=item+sales+delivery+rights+back+acq+taxMisc+work+run+sample
+  const now=net*.5,next=item*7/30
+  months.push({t,y,shops,net,pre:net-spend,spend,now,next,sample})
+  last=shops
+ }
+ const years=count.map((_,i)=>{
+  const ms=months.slice(i*12,i*12+12),sum=fn=>ms.reduce((s,v)=>s+fn(v),0)
+  const net=sum(v=>v.net),base=sum(v=>v.pre),tax=Math.max(0,base)*.25,n=base-tax
+  let c=0
+  for(const z of ms){
+   const out=z.spend+tax/12+z.next-kit
+   peak=Math.max(peak,out-cum)
+   const f=z.net-z.now+ar-out
+   c+=f;cum+=f;ar=z.now;kit=z.next
+  }
+  return {shops:ms[0].shops,net,n,c,cost:net-n}
+ })
+ const sum=k=>years.reduce((s,v)=>s+v[k],0)
+ return {years,keep,s:sum('net'),n:sum('n'),c:sum('c'),cost:sum('cost'),peak,ar,kit,required:Math.ceil(missing/keep/price)}
+}
+// Annual sensitivity. Unit is CNY 10,000. The five original ledgers and their expansion are never summed twice.
+let lensED=2
+function modelED(x,m){
+ const a=equipMath62(x,m).first,rows=x.splitSW[0],st=x.rights.years[0].studio
+ const sum=(xs,fn)=>xs.reduce((v,r)=>v+fn(r),0),pos=n=>Math.max(0,n)
+ const u=[a.project,...a.depts,a.outside],w=x.cross58.park.years[0],h=x.boost.years[0],l=x.step.years[0],j=x.cross58.years[0],q=x.costBase62[0]
+ const bill=expenseRows62(x,rows,ownerView(x,m,0,12)).map(d=>d.s)
+ const extra=m.slice(0,12)
+ // Original cash charges, stripped of equipment & deposits. Keep all new service fees, outreach, lease and depreciation.
+ const head=[2157.17,156.59,244.60,241.60,170],oldfix=[2284.47,210.59,271.60,261.60,170]
+ const eligible=[0,0,0,0,0]
+ const fix=u.map((v,i)=>{
+   const main=sum(x.assetBase62.slice(0,12),r=>r[i].fees-r[i].recover)
+   const more=i>0&&i<4?sum(extra,r=>{const d=r.depts[i-1];return d.fee+d.staff+d.dep+d.light.fees+d.savingSpend}):0
+   const buyer=i>0&&i<4&&x.transfer?sum(x.transfer.m.slice(0,12),r=>r[i-1].cost):0
+   const base=oldfix[i]+main+more+buyer+(i===2?(x.transfer?.bid62?.fee||0):0)
+   if(i)return base
+   const a=h.fixed+h.dep+h.ad+l.fixed+l.dep+l.ad+st.fixed+(j.fixed||0)+(j.depr||0)
+   return base+q[0]+q[1]+q[2]+a+w.fixed+w.dep
+ })
+ const oldDue=((test===3)?[[116.24,127.81],[269.04,239.47]]:[[140.39,165.32],[317.37,308.31]])[+(options58.phase>1)]
+ const svc=pos(x.origDueED),site=pos(w.rec||0)
+ const buckets=[...oldDue,svc,site]
+ eligible[0]=Math.min(pos(u[0].n-u[0].c),sum(buckets,v=>v))
+ const flexBase=pos(q[0]-addGrowth62()-(x.tour62?43.2:0)-sum(x.equipSvc.slice(0,12),r=>r.fees))
+ const schedule= [head[0]+flexBase,head[1],head[2],head[3],0]
+ const names=['项目公司','钻汇园区','钻汇云','数美万物','蔚然独立']
+ const mode=(v)=>{
+  const items=u.map((p,i)=>{
+   const keep=.8,flex=v>=1?schedule[i]*.5*.2:0,recv=v===2?eligible[i]*keep*.6:0,fee=recv*.03
+   const pre=p.n>0?p.n/.75:p.n
+   const profit=pre*keep-fix[i]*.2+flex-fee
+   const n=profit-pos(profit)*.25,cap=p.cap
+   // No credit for extra depreciation. Carry all non-variable charges and 100% of initial purchases.
+   const c=n-(p.n-p.c)*keep+recv
+   return {name:names[i],n,c,cash:c-cap,cap,bill:bill[i]*keep,fix:fix[i],flex,recv,fee}
+  })
+  const stack=(name,r,n=0)=>({name,n:sum(r,v=>v.n)+n,c:sum(r,v=>v.c),cap:sum(r,v=>v.cap),cash:sum(r,v=>v.cash)})
+  const group=stack('钻汇三家',items.slice(1,4)),all=stack('含外单全盘',items,rows.otherNet*.8)
+  const failed=items.filter(v=>Math.min(v.cash,v.c,v.n)<.005)
+  return {items,group,all,failed,min:items.reduce((a,b)=>a.cash<b.cash?a:b)}
+ }
+ const s5=sum(x.data,d=>d.s),now=x.data[0].s,lost=now*.2,raw5=s5-lost,short=pos(1425948.46974-raw5)
+ return {recovery:refillED(short),half:refillED(short,.5),views:[0,1,2].map(mode),buckets,s5,now,raw5,short,lost,schedule,eligible:eligible[0],sumFix:sum(fix,n=>n),extra:rows.otherNet*.8}
+}
+function presentED(x,m){
+ const r=window.fineData62,calc=r.resilience=modelED(x,m),e=r.light.first
+ const f=(v,d=2)=>(Math.abs(v)<.005?0:v).toLocaleString('zh-CN',{minimumFractionDigits:d,maximumFractionDigits:d})
+ const link=(id,s)=>'<a href="#'+id+'">'+s+'<i>›</i></a>'
+ const tables=(hd,a)=>'<div class="etED"><table><thead><tr>'+hd.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+a.map(row=>'<tr>'+row.map(t=>'<td>'+(typeof t==='number'?f(t):t)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+ const module=(title,body)=>'<details'+(title==='五年规模与补单测算'?' id="catchupED"':'')+'><summary>'+title+'</summary>'+body+'</details>'
+ const fmt=row=>[row.name,row.n,row.c,row.cash]
+ const home=(id)=>{
+   const policy=calc.views[2],mode=id==='chair'
+   return '<div class="ekED"><span>'+(['仅第一批','前两批','三批经营'][options58.phase-1])+'测算</span><small>全盘结余已扣购置与押金</small></div>'+
+   '<div class="enED">'+[['leanResult62','首年结余',e.whole.cash,'万'],['catchupED','五年净成交',calc.s5/1e4,'亿'],['retainedED','三家五年税后',r.light.total.group.n,'万']].map(([a,b,v,t])=>'<a href="#'+a+'"><span>'+b+' / '+t+'</span><strong>'+f(v)+'</strong></a>').join('')+'</div>'+
+   '<a class="eyED" href="#guardED"><span><b>交付八成</b>　'+(policy.failed.length?'待改善 · '+policy.failed.map(v=>v.name).join('、'):('控本后最紧为'+policy.min.name+'，余 '+f(policy.min.cash)+' 万'))+'</span><i>›</i></a>'+
+   '<nav class="elED">'+link('trafficBox62','投流三档')+link('studioBox62','短剧六项')+link(mode?'decision62':'agree','首季审议')+'</nav>'
+ }
+ for(const id of ['chair','home'])write('review'+id+'ED',home(id))
+ {
+  const tot=r.light.total,core=r.full.group,whole=r.full.whole,ds=tot.depts
+  const bins=[['钻汇园区','采购团队续租，样品常驻','复租凭证与净增房号'],['钻汇云','同一款，下一次仍回园补货','跨店复订与准时交付'],['数美万物','设计稿变成可复做的样品','付费改款、授权与备厂复做']]
+  const direct=r.annual.reduce((s,v)=>s+v.trade,0),saved=r.annual.reduce((s,v)=>s+v.savings,0)
+  const store=r.full,acc=calc.views[2]
+  write('retainedED','<div class="ekED"><b>钻汇的长期收益</b><small>五年累计 · 万元</small></div>'+
+  '<h3>把下一季采购留在沙湾</h3><p>达播带来第一批顾客。蔚然用退换和复购记录找出值得改的款，数美打样，钻汇云组织补货。换了主播或门店，买手仍愿意按款号下单，钻汇就有机会拿到年度订单。</p>'+
+  '<div class="etotalED"><span>三家合计税后</span><b>'+f(tot.group.n)+'</b><small>经营现金 '+f(tot.group.c)+'</small></div>'+
+  tables(['收益归属','税后','经营现金'],ds.map((d,i)=>[bins[i][0],d.n,d.c]))+
+  '<p>基础经营 '+f(core.n)+' 万，另有独立外单税后 '+f(direct)+' 万。'+(saved>.005?'另计实际可替代的外部支出，净节约 '+f(saved)+' 万。':'共用带来的潜在节省暂不另计。')+'基础经营已进全盘。蔚然贡献按新增客户、款号和到账核定。</p>'+
+  '<div class="enoteED"><strong>产业带动</strong><p>五年买手与门店复订 '+currencySW(store.bo)+'，工厂直供、配件及代工 '+currencySW(store.base3)+'。两项用于跟踪产业订单，不另加到钻汇利润。</p></div>'+
+  module('从一次签样到长期采购',tables(['经营指标','首年','五年累计'],[['买手签样 / 次',f(r.annual[0].w.q.signed,0),f(store.q.signed,0)],['买手与门店复订 / 万',r.annual[0].w.bo,store.bo],['园区新增租约 / 份',f(r.annual[0].w.q.added,0),f(store.q.added,0)],['数美打样 / 万',r.annual[0].w.protoS,store.protoS],['钻汇云采购托管 / 万',r.annual[0].w.cloudContracts,store.cloudContracts]])+
+  '<p>首季先看第二家店是否付款。第二年按同一买手、不同店号核复订。长期看换人、换厂后，客户是否照常下单、账款能否按时回来。用原客户同期订单作对照，剔除转单、退款和内部履约。</p>')+
+  module('三家公司分别留住什么',bins.map(([a,b,c])=>'<p><strong>'+a+'</strong>　'+b+'。用'+c+'核验。</p>').join('')+
+   '<p><strong>产业溢出</strong>　跟踪商户新客净销、工厂复单与付费研发。首饰零售已计成交，厂商之间的供货和设计履约不再叠加。客流、档案和品牌估值不作当期利润。</p>'+
+   '<nav class="elED">'+link('checkGain62','核蔚然贡献')+link('zhLines','看量价')+link('moat','查交接')+'</nav>')+
+  '<nav class="elED">'+link('guardED','订单八成')+link('trafficBox62','投流回报')+link('studioBox62','短剧收益')+'</nav>')
+ }
+
+ const paint=()=>{
+  const g=calc.views[lensED],one=g.items[0],b=calc.views[0],c=calc.views[1],last=calc.views[2],netNeed=Math.max(0,-c.items[0].cash/.97)
+  const need=calc.short>0?'若后四年照原计划，五年为 '+f(calc.raw5/1e4)+' 亿元。要保住上版 142.59 亿元，还需补 '+f(calc.short)+' 万元，平均每月 '+f(calc.short/48)+' 万元。':'后四年按原计划，五年 '+f(calc.raw5/1e4)+' 亿元，达到上版规模。'
+  const choices=['照常开支','按量排班','排班＋周转']
+  const title=g.failed.length?'首年未过线 · '+g.failed.map(v=>v.name).join('、'):'按下列条件，五个主体首年均有结余'
+  const cap=(t,k='万元')=>'<div class="ekED"><b>'+t+'</b><small>'+k+'</small></div>'
+  const p=s=>'<p>'+s+'</p>'
+  const tg=calc.views.map((z,i)=>[choices[i],z.items[0].cash,z.items[2].cash,z.all.cash])
+  const extra=module('成本、应收和接单条件',cap('首年八成 · 结算与成本')+
+    tables(['主体','结算','总成本¹','固定项'],g.items.map(o=>[o.name,o.bill,o.bill-o.n,o.fix]))+
+    p('¹ 含履约与税费。固定项已在总成本内，按调整前列示。内部结算不加到净成交。以原预算拆分，采购、佣金等随净交付变动，场地、设备使用、开办、获客与投放等保留。税前为正按 25% 估算，亏损不抵其他主体。')+
+    cap('签约前重排 · 固定开支')+tables(['主体','可排班基数','节约','周转释放'],g.items.map((o,i)=>[o.name,calc.schedule[i],o.flex,o.recv]))+
+    p('假设可调度基数的一半能按实际工时签约，业务少两成，少约一成班次支出。已签固定薪酬与违约款不能节省。原预算中的投流、复播跟单与开拓照付。')+
+    cap('项目公司 · 原周转占用')+tables(['原单应收','原单备货','商品服务应收','园区应收'],[calc.buckets])+
+    p('可核上限 '+f(calc.eligible)+' 万元，受上述四项及项目税后与现金差额的较低者限制。八成实交后，假设其中 60% 能用外部客户验收周结及按单采购释放，另付 3% 对账、调配与小批补货费。此档费用 '+f(one.fee)+' 万元。内部应收、未验收款与不能退的锁货须剔除。')+
+    p('经营现金按税后减同比例经营占用、加核实的周转释放估算。购置和押金照付，不计融资。商户工厂等税后贡献按量折算为 '+f(calc.extra)+' 万元，未取得各自流水，现金只列五账。'))
+  const rec=calc.recovery,half=calc.half,canPlan=calc.short>0&&options58.phase===3
+  const sizes=module('五年规模与补单测算',cap('五年净成交 · 对外去重','亿元')+
+   tables(['上版','当前计划','首年八成¹'],[[142.594846974,calc.s5/1e4,calc.raw5/1e4]])+
+   p('¹ 仅首年少两成。'+need+'按同口径验收门店补货、品牌复订和买手采购，未签不计。')+
+   (canPlan?cap('备选方案 · 新增异地门店','未计入主表')+
+   p('蔚然按商圈招募新门店，数美复用已签样的配饰，钻汇云按周合单。先剔除原有门店、已计加盟、达播转单和跨店取货。补单只认有独立小票的净销。')+
+   tables(['年度','新增在营店¹','净成交 / 万','税后 / 万'],rec.years.map((v,i)=>[String(i+2)+' 年',String(v.shops),v.net,v.n]))+
+   p('¹ 各年平均新增在营门店数，相对原案计。每店每月拟接 240 件，按 80% 交付、20% 重叠、15% 退换，向下取整为 '+rec.keep+' 件，净单价 550 元。需 '+f(rec.required,0)+' 个有效店月，计划 2,400 个。')+
+   tables(['补单情景','五年 / 亿','比上版 / 万'],[['未新增',calc.raw5/1e4,calc.raw5-1425948.46974],['一半门店',(calc.raw5+half.s)/1e4,calc.raw5+half.s-1425948.46974],['全部落实',(calc.raw5+rec.s)/1e4,calc.raw5+rec.s-1425948.46974]])+
+   p('新增净销 '+f(rec.s)+' 万元，含税费成本 '+f(rec.cost)+' 万元，税后 '+f(rec.n)+' 万元，经营现金 '+f(rec.c)+' 万元。按月内先付后收需备款峰值 '+f(rec.peak)+' 万元。')+
+   p('供货 55%、门店佣金 15%、履约 5%、授权 3%、售后损耗 3%、获客 5%、其他税费 2%。每十店配一人，每人每月 1.8 万元。每店每月工具和巡检 0.1 万元，进场样品一次付 1.5 万元。按税前正收益的 25% 估税。账期 15 天，备货 7 天。')+
+   p('仅为首年缺单的补救测算。先验新店独立成交、签样复做和增量资金，再批下一组。未核定门店、产能或备款，按未新增列示。'):'')+
+   p('若五年每年都少两成，仅 '+f(calc.s5*.8/1e4)+' 亿元。不得把未交付订单自动挪入后年。'))
+  write('guardED','<div class="ekED"><b>首年压力测试</b><small>全量订单 · 年度敏感性</small></div><h3>交付八成，谁的现金最紧？</h3>'+
+   p((test!==0||rollMode62!==1?'本页已换情景，以下在所选结果上再减两成。':'')+'当前首年净成交 '+f(calc.now/1e4)+' 亿元。各项净交付同步减两成，降至 '+f(calc.now*.8/1e4)+' 亿元。以下单独试算，不叠加到年度主表。')+
+   '<div class="ebED">'+choices.map((v,i)=>'<button type="button" data-edlens="'+i+'" aria-pressed="'+(i===lensED)+'">'+v+'</button>').join('')+'</div>'+
+   '<div aria-live="polite">'+cap(title,'万元')+
+    tables(['主体','税后','经营现金','实付后余'],[g.all,g.items[0],g.group,...g.items.slice(1)].map(fmt))+'</div>'+
+   p('全盘含三家独立外单，实付后已扣购置及押金。各行有包含关系。')+
+   '<div class="enoteED"><strong>签约前要确认</strong>'+p('照常开支，项目公司实付后为 '+f(b.items[0].cash)+' 万元。先谈按量排班，再核验收周结和按单采购。排班后，至少还需释放约 '+f(netNeed)+' 万元周转资金，计划可释放 '+f(last.items[0].recv)+' 万元。')+p((x.transfer?'钻汇云按目标合仓价试算。':'')+'报价、排班与回款条件待核。年末有结余，月内仍要备款。')+'</div>'+
+   (calc.short>0?p('首年缺单若未补回，五年低于上版。还需补 '+f(calc.short/1e4)+' 亿元。'+(canPlan?'异地门店按计划落实后，五年可达 '+f((calc.raw5+rec.s)/1e4)+' 亿元。':'')):'')+
+   sizes+module('三种安排的实付后结余',tables(['安排','项目公司','钻汇云','全盘'],tg))+extra)
+ }
+ paint()
+ $('guardED').onclick=ev=>{const a=ev.target.closest('[data-edlens]');if(!a)return;const t=a.getBoundingClientRect?.().top;lensED=+a.dataset.edlens;paint();if(t!=null){const el=$('guardED').querySelector('[aria-pressed="true"]');el?.focus?.({preventScroll:true});if(el)window.scrollBy?.(0,el.getBoundingClientRect().top-t)}}
+}
+
 function paintLean62(x,m){
  const r=window.fineData62,slot=r.ledgers[0],w=slot.w,g=slot.g,b=w.whole,all=r.full.whole,a=x.transfer,z=plansFull62[rollMode62]
  const e=equipMath62(x,m),u=e.first,q=bookRows62(u)
@@ -9545,50 +9940,81 @@ function paintLean62(x,m){
  const small=p=>'<p class="finePrint62">'+p+'</p>'
  const head=(t,k='万元')=>'<div class="leanCaption62"><b>'+t+'</b><span>'+k+'</span></div>'
  const annualTag=['仅第一批','前两批','三批合计'][options58.phase-1]
- r.light=e
+ r.light=e;r.traffic=x.traffic62
  r.studio=x.rights.all.studio;r.studioY1=x.rights.years[0].studio
- const active=rollMode62!==4&&isNew62()&&x.tour62>0,base5=1424724.46974
+ const active=rollMode62!==4&&isNew62()&&x.tour62>0,base5=1425948.46974
  const growth=addGrowth62(),traffic=18*growthPick62,opMoney=growth-traffic,A=u.whole,U=allUnits62(u)
  const bad=U.map((v,i)=>v.n<=.0049||v.c<=.0049||v.cash<=.0049?namesUse62[i]:'').filter(Boolean)
  const weak=[1,2,3,4,6].reduce((j,i)=>U[j].cash<U[i].cash?j:i)
  const scaleOk=all.s>=base5-.005
  const boundary=bad.length?'首年未过线　'+bad.join('、')+'。先停扩张，单独核实回款和用款。':'按当前假设，五个主体首年均盈利，付清购置款和押金后均有结余。'
  const what=['按原批次和场次对照，保留当前设备与增投选择。','只前移可签约、可交付的订单，原年度等量扣回。','前移数量只到八成，开拓成本全付。','前移订单晚收 15 天，成本照付。','取消 180 场和配套费用，买手邀约保留。','前移订单未签成，开拓成本照付，后期仍按原计划交付。'][rollMode62]
- for(const [id,key,pick] of [['leanSwitch62','lean',rollMode62],['assetSwitch62','assetpick',assetPick62],['growthSwitch62','growpick',growthPick62]])$(id).querySelectorAll('button').forEach(v=>v.setAttribute('aria-pressed',String(+v.dataset[key]===pick)))
+ for(const [id,key,pick] of [['leanSwitch62','lean',rollMode62],['assetSwitch62','assetpick',assetPick62],['growthSwitch62','growpick',growthPick62],['trafficSwitch62','trpick',trafficPick62]])$(id).querySelectorAll('button').forEach(v=>v.setAttribute('aria-pressed',String(+v.dataset[key]===pick)))
  const ms=trailRows62(x,m,e),m1=ms.slice(0,12),hi=m1.reduce((a,b)=>a[7]>b[7]?a:b),lo=m1.reduce((a,b)=>a[5]<b[5]?a:b)
  const extra=(a?.extra||0)+(active?43.2:0)+growth
  const gap5=Math.abs(all.s-base5)
- const cmp=gap5<.005?'与原加注方案持平':(scaleOk?'比原方案增加 ':'比原方案少 ')+(gap5<100?f(gap5)+' 万元':f(gap5/1e4)+' 亿元')
+ const cmp=gap5<.005?'与上版持平':(scaleOk?'比上版增加 ':'比原方案少 ')+(gap5<100?f(gap5)+' 万元':f(gap5/1e4)+' 亿元')
  const title=useNames62[assetPick62]
  const cloud=u.depts[1],cs=cloud.cash
  const rem=v=>v<-.004?'缺 '+f(-v):'余 '+f(v)
  const stress=cloudStress62(x,m,cs)
+ const bid=r.bid62=cashBidAudit62(a,cs)
+ const bidInfo=bid?small('<b>钻汇云合仓报价待核</b>　沿用原单价且不整合，实付后'+rem(bid.asWas)+' 万元。')+
+ '<details class="cloudOffer62"><summary>合仓要省多少才能保住现金</summary>'+
+ small('首年只对前移单试价。预计九成能共用模板和批次，按月向下取整。其余照原价，所有商谈和回款条件照旧。')+
+ table([['履约成本','原价 / 元','目标 / 元','节省 / 万'],...bid.lines.map(v=>[v.name,v.base,v.desired,v.cut])])+
+ small('每工时按 50 元估算。补货共用接口每企业月省 1.5 小时，同规采购合并询价每客户月省 20 小时，仓检批量打单每件省 1.2 分钟和 0.50 元包材，售后共用工单每单省 12 分钟。抽检、保价和赔付责任保留。')+
+ small('原履约费 '+f(bid.original)+' 万元。首月接入 3.60 万元，每月另付半岗复核 0.90 万元、系统 0.12 万元。全年含整合费 '+f(bid.actual)+' 万元，税后影响 '+f(bid.after)+' 万元。')+
+ table([['履约方案','含整合费 / 万','实付后余 / 万'],['维持原流程',bid.original,bid.asWas],['合仓未降价',bid.original+bid.fee,bid.miss],['只省一半',bid.original+bid.fee-bid.cut*.5,bid.half],['达到目标价',bid.actual,bid.cs]])+
+ small((bid.need<.005?'当前单量下，整合后即使未降价，年末也有结余。':bid.need>=bid.cut?'按当前单量，即便拿到目标价，年末现金仍不足。':'投入整合费后，履约费须省下超过 '+f(bid.need)+' 万元，约为目标节省额的 '+f(bid.share)+'%。')+'签约前核报价、工时和抽检记录。未核实按原价评审。第 2 年起不再预估合仓节省。')+'</details>':''
+
  const rentCase=stress.testLease?'共用全部改租'+rem(stress.allRent)+' 万元':''
  const delayCase=stress.testLate?'前移单晚收 15 天'+rem(stress.late)+' 万元':''
  const msg=[rentCase,delayCase].filter(Boolean).join('，')
- r.cloudRule='钻汇云首年实付后'+rem(cs)+' 万元。'+(msg?msg+'。':'')
+ r.cloudRule='钻汇云首年实付后'+rem(cs)+' 万元。'+(bid?'按合仓目标价试算。沿用原单价且不整合，实付后'+rem(bid.asWas)+' 万元。':'')+(msg?msg+'。':'')
  r.equipPolicy=title
  const leaseThreshold=stress.testLease&&stress.allRent<0&&cs>0?'按当前租价，共用原值占比至少约 '+stress.shareMin+'% 才能守住年末现金，拟按 70% 核实。':''
  const top=[['净成交',all.s],['全链税后',all.n],['五账经营现金',all.c]]
  const useNote=assetPick62===3?'按原配置当月付清，原押金保留。':assetPick62===1?'共用时段全部落空，原计划共用部分改租。':assetPick62===2?'共用比例不变，月租和对应押金上调四分之一。':'先核闲置工位和棚期。高峰租用，只有安全与交付必需项才购置。'
  const total=assetPick62===3?'首年全额购置及押金 '+f(A.cap)+' 万元。':'含三家外单，首年购置、场改与押金从 '+f(A.original)+' 万元降至 '+f(A.cap)+' 万元。共用、短租及配套费用 '+f(A.fees)+' 万元已计入经营支出。'
  const risk='<strong>'+namesUse62[weak]+'现金最紧</strong>　扣完购置款和押金后'+rem(U[weak].cash)+' 万元。'
- write('activations62','<p class="leanHold62"><b>'+title+'</b>　'+useNote+'<br><b>流量和运营</b>　'+(growth?'拟再投 '+f(growth)+' 万元，投流 '+f(traffic)+' 万元，复购与跟单 '+f(opMoney)+' 万元。':'本次不再增加投流和跟单预算。')+'新增预算只计支出，暂不预估新增订单。</p>')
+ {
+  const {list,active:t}=x.traffic62,ratio=j=>j.roi==null?'—':(j.roi*100).toFixed(1)+'%'
+  const tag=j=>j.name===t.name?'<b>'+j.name+'</b>':j.name
+  const action=!growth?'已停增投，原渠道保留。':!t.rate?'日常渠道暂停，预算按已承诺支出。':!t.gm?'只扣增投预算，销量不计增量。':t.profit<=0?'暂停扩量，先核新客成本和退货。':t.cf<=0?'有利润，现金尚未收回。暂缓加码。':'同款对照组核实有新增、回款到账后，再追加。'
+  write('trafficResult62',head('复播增量　·　'+t.name,'首年 / 万元')+
+   '<div class="gainYear62">'+[['净成交',t.gm],['税后增益',t.profit],['经营现金',t.cf]].map(([k,v])=>'<div><small>'+k+'</small><b>'+val(v)+'</b></div>').join('')+'</div>'+
+   small((t.maxCpp?'每笔支付的投流成本上限约 '+f(t.maxCpp)+' 元。':'')+action+' 已联动项目公司。'))
+  write('trafficExplain62',head('同一笔预算，回报差多少','首年 / 万元')+
+   table([['情景','净成交','税后','现金'],...list.slice(1).map(j=>[tag(j),j.gm,j.profit,j.cf])])+
+   table([['情景','获客/元','回报率','备款峰值'],...list.slice(1).map(j=>[tag(j),String(j.cpp),ratio(j),j.peak])])+
+   small('回报率 = 相对不追加预算的税后增益 ÷ 投流和跟单预算。备款峰值按月内先支后收算，已在项目账内。')+
+   head('订单如何变成利润','当前假设')+
+   small('按每笔支付投流 75、38、27 元估算需求，客单 550 元。每人每天最多跟进 36 单，月按 22 天。超量不加单，预算照付。按月取整，执行率 '+I(t.rate*100)+'%。去重 '+I(t.repeat*100)+'% 再扣退货 20%，首年约 '+I(t.orders)+' 笔支付，净留 '+I(t.units)+' 单。')+
+   table([['项目','计算依据','万元'],['投流','4–11 月',t.media],['跟单','4–12 月',t.staff],['进货','净销 55%',t.purchase],['佣金渠道','8%',t.commission],['履约物流','4.5%',t.handling],['场地管理','2%',t.admin],['退损复检','每退单 35 元',t.reverse],['流转税费','1.5%',t.levy],['坏账','1%',t.loss],['奖金变动','原计提规则',t.bonus],['所得税变动','项目合计差额',t.incTax],['税后增益','已扣全成本',t.profit]])+
+   (t.maxCpp?small('按当前去重和退货假设，每月需 '+I(t.floorOrders)+' 笔支付才能覆盖全额投流与跟单费用。'):'')+
+   small('人员按每人每月 1.8 万元，设备共用计在原账。奖金与所得税为项目公司增投前后差额，负值表示应付减少。')+
+   head('何时收回现金')+
+   small('留 7 天备货款与半个月退货货值，最高占用 '+f(t.stock)+' 万元。第 11 月停止新增备货，第 12 月核退，假设供方验收后退回可用货值。按 '+t.lag+' 天收款，年内到账 '+f(t.paid)+' 万元，年末应收净额 '+f(t.gm-t.loss-t.paid)+' 万元。')+
+   small('只计项目公司复播新订单。元衡按原支付单号与实物号剔除达播首发、短剧关联单、门店提货和自然复购。没有同款对照或签收凭证，切至“只计支出”。'))
+ }
+
+ write('activations62','<p class="leanHold62"><b>'+title+'</b>　'+useNote+'<br><b>流量和运营</b>　'+(growth?'拟再投 '+f(growth)+' 万元，投流 '+f(traffic)+' 万元，复购与跟单 '+f(opMoney)+' 万元。':'本次不再增加投流和跟单预算。')+'</p>')
  write('focusTalkB62','<p><strong>'+z+'</strong>　'+what+'</p>')
  write('leanResult62',head('首年　·　'+annualTag,'万元')+
  table([['主体','税后','经营现金','实付后余'],...U.map((d,i)=>[namesUse62[i],d.n,d.c,d.cash])])+
  '<p class="lightVerdict62"><b>'+boundary+'</b> '+risk+'</p>'+
  small('实付后余 = 经营现金 − 购置及场改 − 押金。全盘税后含商户、工厂等，现金只计五账。三家含独立外单，汇总仅并入一次。各行不可相加。')+
  (msg?small('<b>钻汇云单项压力测试</b>　'+msg+'。'+leaseThreshold):'')+
- head('五年累计　·　'+cmp,'亿元')+
+ bidInfo+head('五年累计　·　'+cmp,'亿元')+
  '<div class="gainYear62">'+top.map(([t,k])=>'<div><small>'+t+'</small><b>'+f(k/10000)+'</b></div>').join('')+'</div>'+
- small('对照为上一版三批合计 142.47 亿元。设备与增投切换沿用同一组订单和开业窗口，未把释放的资金折算成销售额。'+(scaleOk?'':'本情景未达到原规模。')+(options58.phase===1?'只开第一批仍承担全年的固定成本。':'首年包含通过复订验证后启动的第二批。')))
+ small('上版三批净成交 142.59 亿元。沿用原开业窗口。设备节余不折算成交，复播仅计所选情景的净新增。'+(scaleOk?'':'本情景未达到原规模。')+(options58.phase===1?'只开第一批仍承担全年的固定成本。':'首年包含通过复订验证后启动的第二批。')))
  write('feeBridge62','<p class="leanHold62">'+total+'<br><b>现金先备足</b>　'+(lo[5]<0?'第 '+lo[0]+' 月末累计缺口最大，为 '+f(-lo[5])+' 万元。':'各月末累计有余。')+'首年各账单独备款最高 '+f(hi[7])+' 万元，含安全垫。</p>'+small('先锁仓检时段和结算日。未拿到排班、报价或签单依据的部分先按单外协，重算后再加场。'))
  write('growthCase62',head('首年专项增投　·　已计成本')+
  table([['方向','承担方','预算'],['达播及走播','项目公司',active?43.2:0],['买手及商户拓展','钻汇三家',a?.extra||0],['复播投流','项目公司',traffic],['复购与跟单','项目公司',opMoney],['专项合计','五账',extra]])+
  (active?small('原计划第 4 个月起增排 180 场，投流与制作 27 万元，运营 9 个月 16.20 万元。'):'')+
  (a?small('三家拟按 '+I(a.leads)+' 次有效商谈及 '+a.staff+' 个外协人月争取买手签样和采购委托。'):'')+
- (growth?small('再投部分在第 4 至 12 月支出。每月 '+f(traffic/9)+' 万元用于复播投流，另配 '+growthPick62+' 名跟单人员，每人月综合预算 1.80 万元。人手和场次均需确认。'):'')+
+ (growth?small('第 4 至 11 月每月投流 '+f(traffic/8)+' 万元。第 4 至 12 月配 '+growthPick62+' 名跟单人员，每人月综合预算 1.80 万元，最后一个月处理退换与结算。人手和场次均待确认。'):'')+
  '<p><b>一件首饰，两次成交。</b> 达人首发后，自播回访试戴顾客。把退货少、复购好的款带进品牌门店，让钻汇云接补货，数美接改款。换一家店仍有复订，再谈自有品牌。</p>'+
  small('元衡按款号比对加投组与未加投组。净回款扣货款、退换、佣金、投流、人工和履约后仍有增量，且能按期交付，才开下一轮。先留退款和周转金，余款不自动转采购。'))
  const expense=expenseRows62(x,w,g),q1=x.costBase62[0],t=x.boost.years[0],l=x.step.years[0],p=x.cross58.park.years[0]
@@ -9633,29 +10059,59 @@ function paintLean62(x,m){
  for(const k of ['leanChair62','leanHome62'])write(k,recap+(stress.testLease&&stress.allRent<-.005&&cs>0?'<small class="lightWarn62">若共用全部改租，钻汇云将缺 '+f(-stress.allRent)+' 万元</small>':''))
  window.leanMemo62=title+' · '+annualTag+'（条件测算，万元）　'+boundary+' 首年税后及实付后余款分别为 '+U.slice(0,7).map((d,i)=>namesUse62[i]+' '+f(d.n)+' / '+f(d.cash)).join('，')+'。'+total+'新增短剧与授权首年税后 '+f(r.studioY1.profit)+' 万元，已并入项目公司。'+r.cloudRule+' 五年净成交 '+f(all.s/1e4)+' 亿元，'+cmp+'。'
 }
-for(const [id,k] of [['leanSwitch62','lean'],['assetSwitch62','assetpick'],['growthSwitch62','growpick']])$(id).onclick=e=>{
+for(const [id,k] of [['leanSwitch62','lean'],['assetSwitch62','assetpick'],['growthSwitch62','growpick'],['trafficSwitch62','trpick']])$(id).onclick=e=>{
  const b=e.target.closest('[data-'+k+']');if(!b)return
  const before=b.getBoundingClientRect?.().top,n=+b.dataset[k]
  if(k==='lean')rollMode62=n
  if(k==='assetpick')assetPick62=n
  if(k==='growpick')growthPick62=n
+ if(k==='trpick')trafficPick62=n
  show()
  if(before!=null)requestAnimationFrame(()=>{const delta=b.getBoundingClientRect().top-before;if(Math.abs(delta)>1)window.scrollBy?.(0,delta)})
 }
 function allCSV62(x,lines,round){
+ const stressED=modelED(x,ownerRun(x))
+ if(stressED.short>0&&options58.phase===3){
+  const rec=stressED.recovery
+  lines.push([],['全量首年八成后的补单备选 · 未进主表'],['年度','新增平均在营门店数','净销','成本税费','税后','经营现金'],...rec.years.map((v,i)=>[i+2,v.shops,...[v.net,v.cost,v.n,v.c].map(round)]),['专项需款峰值','含补单五年净成交','不补单五年净成交'],[round(rec.peak),round(rec.s+stressED.raw5),round(stressED.raw5)])
+ }
+ lines.push([],['八成订单复核 / 按当前首年净交付量的80%，独立年度敏感性，非承诺。单位万元'],['情形','主体','净结算','含税费总成本','税后','经营现金','购置与押金','实付后余','固定成本估算','提前撤班节省','周转减少','对账及调配成本'])
+ stressED.views.forEach((q,i)=>q.items.forEach(v=>lines.push([['照常开支','仅按量排班','按量排班及加快周转'][i],v.name,...[v.bill,v.bill-v.n,v.n,v.c,v.cap,v.cash,v.fix,v.flex,v.recv,v.fee].map(round)])))
+ lines.push(['按量排班及加快周转的条件','签前约定50%可调度费用按量计价，回收合格占用60%，另计3%切换费。仅顾客端已验收外单及按需采购，逐笔复核。'],['原五年净成交','首年少两成后五年净成交','守住原规模还需净交付'],[1425948.47,round(stressED.raw5),round(stressED.short)])
+
+ {
+  const t=x.traffic62.active
+  lines.push([],['复播增投试算','当前并入项目公司',t.name,'万元','首年投流 4 至 11 月','跟单 4 至 12 月','每人月承接上限 792 笔','客单 550 元','退货 20%'],
+   ['情景','每笔支付投流元','兑现率','剔重比例','支付单','净单','净成交','投流','跟单','货款','渠道佣金','履约','管理','退损','流转税费','坏账','奖金变动','税前增益','所得税变动','税后增益','税后回报%','账期天','年内到账','首年经营现金增量','增量备款峰值','峰值月份','期末应收净额','备货占款','月均保本支付单量','预算内投流单价上限元'],
+   ...x.traffic62.list.map(j=>[j.name,...[j.cpp,j.rate,j.repeat,j.orders,j.units,j.gm,j.media,j.staff,j.purchase,j.commission,j.handling,j.admin,j.reverse,j.levy,j.loss,j.bonus,j.pre,j.incTax,j.profit].map(round),j.roi==null?'':round(j.roi*100),...[j.lag,j.paid,j.cf,j.peak,j.high,j.gm-j.loss-j.paid,j.stock,j.floorOrders,j.maxCpp].map(round)]),
+   ['复播月次','投流','跟单','净成交','税后增益','到账','库存新增','净支出含库存变动','经营现金增量','累计现金增量'],
+   ...t.m.slice(0,15).map((j,i)=>[i+1,...[j.ads,j.payroll,j.gm,j.profit,j.paid,j.inventory,j.spend,j.cf,j.cum].map(round)]))
+ }
+
  const m=ownerRun(x),e=equipMath62(x,m),a=x.transfer
  const b=x.rights
- lines.push([],['沙湾新增短剧委托及授权','首年定制数','首年许可数','定制单价万','许可单价万','定制变动成本万','许可变动成本万','尾款天数'],['试算条件',...studioSet62],['年度','合同类型','单数','收入','履约成本','固定费用','税费','税后','到账','经营现金'])
+ lines.push([],['沙湾新增短剧委托及授权','首年定制数','首年许可数','定制单价万','许可单价万','定制变动成本万','许可变动成本万','尾款天数'],['试算条件',...studioSet62.slice(0,7)],['六类独立服务 · 万元','首年预算单量','单价','单位履约成本含系数','月管理含试样','尾款天数','验收到账比例'],...studioKinds62.map((name,i)=>[name,b.studio.base[i],b.studio.prices[i],round(b.studio.costs[i]),round(b.studio.fees[i]),b.studio.delay,'30%']),['年度','合同类型','单数','收入','履约成本','固定费用','税费','税后','到账','经营现金'])
  b.years.concat(b.all).forEach((v,y)=>v.studio.lines.forEach((o,i)=>lines.push([y===5?'五年合计':y+1,studioKinds62[i],o.orders,...[o.gm,o.cost,o.fixed,o.levy,o.profit,o.paid,o.cf].map(round)])))
  lines.push([],['内容年度','试片','新系列','到期复核','双店试销','常销','独立品牌','板块净成交','其中已有订单','项目新增净成交','新增税后','新增实付后现金'])
  b.years.concat(b.all).forEach((v,y)=>lines.push([y===5?'五年合计':y+1,v.tests,v.first,v.growth.review,v.growth.b,v.growth.a,v.growth.s,...[v.show+v.industry,v.fromOld,v.gm,v.profit,v.cf-v.added].map(round)]))
- lines.push([],['月次','定制数','许可数','短剧收入','履约及固定','税费','税后','到账','经营现金'],...b.studio.m.map((v,j)=>[j+1,v.lines[0].orders,v.lines[1].orders,...[v.gm,v.cost+v.fixed,v.levy,v.profit,v.paid,v.cf].map(round)]))
+ lines.push([],['月次',...filmNames62.map(v=>v+'数'),'短剧收入','履约及固定','税费','税后','到账','经营现金'],...b.studio.m.map((v,j)=>[j+1,...v.lines.map(l=>l.orders),...[v.gm,v.cost+v.fixed,v.levy,v.profit,v.paid,v.cf].map(round)]))
  lines.push([],['经营条件',plansFull62[rollMode62],useNames62[assetPick62],'再投流量',growthPick62*18,'再投运营',round(16.2*growthPick62),'万元'],['年度','口径','税后','经营现金','购置及押金','实付后余','原配置含押金','共用原值','租用原值','购置场改','原押金','新增押金','共用费','月租合计','运维保险','调试','使用费合计','冲回折旧'])
  e.years.concat(e.total).forEach((b,y)=>allUnits62(b).forEach((d,i)=>lines.push([y<5?y+1:'五年合计',namesUse62[i],...[d.n,d.c,d.cap,d.cash,d.original,d.shared,d.rented,d.buy,d.origDeposit,d.pledge,d.pool,d.lease,d.care,d.move,d.fees,d.recover].map(round)])))
  lines.push([],['月次','全盘净成交','全链税后','含外单经营现金','累计经营现金','累计实付后','购置及押金','含外单分账备款','共用和租用费用','两账用款','原五账当月实付后'],...trailRows62(x,m,e).map(row=>row.map(round)))
  lines.push([],['月次','主体','共用费','租金','运维保险','调试','购置场改','原押金','新增押金','流量加注','运营加码'])
- e.monthly.forEach((b,t)=>[b.project,...b.depts,b.outside].forEach((d,i)=>{let g=!i&&t>=3&&t<12?growthPick62:0;lines.push([t+1,namesUse62[i===4?6:i+1],...[d.pool,d.lease,d.care,d.move,d.buy,d.origDeposit,d.pledge,g*2,g*1.8].map(round)])}))
+ e.monthly.forEach((b,t)=>[b.project,...b.depts,b.outside].forEach((d,i)=>{let tr=x.traffic62.active.m[t];lines.push([t+1,namesUse62[i===4?6:i+1],...[d.pool,d.lease,d.care,d.move,d.buy,d.origDeposit,d.pledge,i?0:tr.ads,i?0:tr.payroll].map(round)])}))
  const stress=cloudStress62(x,m,e.first.depts[1].cash)
+ const tender=cashBidAudit62(a,e.first.depts[1].cash)
+ if(tender){
+  lines.push([],['钻汇云首年前移单合仓条件试算','按月取整，目标价与工时须核价','仅本年，交付当月付清'],
+    ['业务','单位','交付量','标准量','原单价成本元','目标成本元','节省工时每单位','包材节省元','原成本万','拟节省万'],
+    ...tender.lines.map(v=>[v.name,v.unit,v.count,v.paired,round(v.base),round(v.desired),v.hours,v.pack,round(v.original),round(v.cut)]),
+    ['月次','原履约费','降价金额','接入','复核','系统','实付成本','税前影响'],
+    ...tender.monthly.map(v=>[v.t,...[v.original,v.cut,v.start,v.desk,v.system,v.actual,v.delta].map(round)]),
+    ['全年整合支出','履约降价','税前影响','税款变化','税后影响','留正所需降价下限','原流程余款','整合不降价余款','降价一半余款','目标价余款'],
+    [tender.fee,tender.cut,tender.delta,tender.tax,tender.after,tender.need,tender.asWas,tender.miss,tender.half,tender.cs].map(round))
+ }
+
  lines.push([],['钻汇云单项压力测试','实付后余额万'],['当前条件',round(e.first.depts[1].cash)])
  if(stress.testLease)lines.push(['共用全部改租',round(stress.allRent)])
  if(stress.testLate)lines.push(['前移单晚收15天',round(stress.late)])
@@ -9747,7 +10203,7 @@ const paintValue62=(()=>{
    table('首年损益拆分',['首年 · 万元','税后利润','实付后结余'],allUnits62(r.light.first).slice(0,7).map((v,i)=>[namesUse62[i],f(v.n),f(v.cash)]))+
    note('实付后结余已扣当期场改、购置和押金。园区、钻汇云、数美各自承担经营责任，独立外单只并入三家。全链含商户和工厂利润，各家周转仍需独立核验。')+
    claim('首年核验','钻汇云预计'+earned(r1.total)+'。'+r.cloudRule+'先核采购托管与仓检订单能否覆盖人手、仓储和退换成本。续单不足，按单承接，暂缓扩仓。')+
-   claim('已有短剧业务','蔚然可从第一批承接品牌委托和存量作品授权。按当前报价，项目公司首年新增税后 '+wan(r.studioY1.profit)+'，五年新增税后 '+wan(r.studio.profit)+'，均已计入。')+nav('studioBox62','调整合同与报价')+
+   claim('已有短剧业务','蔚然用现有制作团队承接品牌短剧。植入、联播、衍生开发和境内外授权按独立交付另计。六类外单按假设报价，项目公司首年新增税后 '+wan(r.studioY1.profit)+'，五年新增税后 '+wan(r.studio.profit)+'，均已计入。')+nav('studioBox62','调整合同与报价')+
    claim('次年复查','三家第二年单年预计'+earned(second.profit)+'，经营现金流 '+wan(second.cf)+'。'+(pos>=0?'截至第 '+(pos+1)+' 年末，累计经营现金流首次为正。':'五年内累计经营现金流尚未回正。'))+
    note('三家扩展业务'+(r.hold>0?'同月垫款需求最高 '+wan(r.hold)+'，发生在第 '+r.peakMonth+' 个月，由三家另行落实。':'暂无新增垫款缺口。')+'项目公司与蔚然独立业务的用款另查月表，不将不同月份的峰值相加。')+
    '<nav class="wrTags">'+nav('slim62','设备与增投')+nav('cashTable62','逐月资金')+nav('zhPath','三家分年')+'</nav>')
@@ -9771,6 +10227,7 @@ const paintValue62=(()=>{
  window.fineData62={annual,full,base:v.b,plus:v.totals,combined:v.full,units:v.depts,labels:rowsSW,owner:ownerCases[ownerCfg.level],selected:idx,
     ledgers:[0,1,2,3,4].map(i=>({w:i===4?full:getSW(x,i,true),g:i===4?v:ownerView(x,m,0,12*(i+1))})),hold:v.peak,peakMonth:v.peakM,unitsList:dimensionsSW(full),lineItems:v.lines}
  paintLean62(x,m)
+ presentED(x,m)
  paintValue62(window.fineData62)
  window.fineRefresh62?.()
 }
@@ -10074,7 +10531,7 @@ $('batchSW').onclick=e=>{const b=e.target.closest('[data-i52]');if(b){options58.
  function stateOff(){
   const vals=[tier,mask,test,acc,idx,period61,active62,now59,seq,activeSW,angleSW]
   for(let [i,obj]of [cfg,W,options55,options55.ext,options58,ownerCfg].entries())for(let [key]of keysOff[i][1])vals.push(obj[key])
-  vals.push(rollMode62,62,226,assetPick62,growthPick62,...studioSet62)
+  vals.push(rollMode62,62,227+trafficPick62,assetPick62,growthPick62,...studioSet62)
   return vals.join('~')
  }
  function loadOff(code){
@@ -10083,7 +10540,11 @@ $('batchSW').onclick=e=>{const b=e.target.closest('[data-i52]');if(b){options58.
    if(!/^[0-9.~]{1,1800}$/.test(code))throw Error()
    const vals=code.split('~').map(Number),rules=[...positionsOff,...keysOff.flatMap(([,entries])=>entries.map(x=>x.slice(1)))]
    let sim=null,filmData=null
-   if(vals.length===rules.length+12){filmData=vals.splice(-7);if(!studioOK62(filmData))throw Error()}
+   if(vals.length===rules.length+24||vals.length===rules.length+12){
+    filmData=vals.splice(vals.length===rules.length+24?-19:-7)
+    if(filmData.length===7)filmData.push(0,0,0,0,...studioDefault62.slice(11))
+    if(!studioOK62(filmData))throw Error()
+   }
    if(vals.length===rules.length+5){
     sim=vals.splice(-5)
     if(!Number.isInteger(sim[0])||sim[0]<0||sim[0]>5||sim.slice(1).some(n=>!Number.isFinite(n)||n<0||n>10000))throw Error()
@@ -10093,7 +10554,7 @@ $('batchSW').onclick=e=>{const b=e.target.closest('[data-i52]');if(b){options58.
    for(let [obj,keys] of keysOff)for(let [name] of keys)obj[name]=vals[t++]
    ;[tier,mask,test,acc,idx,period61,active62,now59,seq,activeSW,angleSW]=vals
    if(filmData)studioSet62=filmData
-   if(sim&&sim[1]===62&&[225,226].includes(sim[2])){rollMode62=sim[0];if(sim[2]===226){assetPick62=[0,1,2,3].includes(sim[3])?sim[3]:0;growthPick62=[0,1,2].includes(sim[4])?sim[4]:2}}
+   if(sim&&sim[1]===62&&[225,226,227,228,229,230].includes(sim[2])){rollMode62=sim[0];trafficPick62=sim[2]>=227?sim[2]-227:0;if(sim[2]>=226){assetPick62=[0,1,2,3].includes(sim[3])?sim[3]:0;growthPick62=[0,1,2].includes(sim[4])?sim[4]:2}}
 
    return true
   }catch{info('试算条件无法读取，已打开完整方案。');return false}
@@ -10153,7 +10614,7 @@ for(const id of ['shawanStory62','launchStory62']){
  const labelsOff=['沙湾全产业联合经营方案','园区经营','经营试算']
  let offKind=0
 let publicRoot=(typeof location!=='undefined'&&location.protocol.indexOf('http')===0)?location.origin+location.pathname:''
-const boardPublic62=publicRoot?publicRoot+'?view=shawan62m':''
+const boardPublic62=publicRoot?publicRoot+'?view=shawan62n':''
  window.duoShare62=want=>{publicRoot=boardPublic62+(want?'&mode=chair#chair':'');if($('wxAddress'))$('wxAddress').value=publicRoot;if($('wxCopy'))txt('wxCopy',want?'复制董事长汇报链接':'复制完整方案链接')}
  window.duoShare62(false)
  window.setReadingLink62=(k,id,chair,name)=>{
@@ -10185,7 +10646,7 @@ if(cleanShare)cleanShare.onclick=async()=>{
 let wxTemplate=null,wxPending=null
 function getTemplateWX(){
  if(wxTemplate)return Promise.resolve(wxTemplate)
- if(!wxPending)wxPending=fetch('./v62-offline.html?view=shawan62m',{credentials:'same-origin'}).then(res=>{if(!res.ok)throw new Error();return res.text()}).then(v=>{
+ if(!wxPending)wxPending=fetch('./v62-offline.html?view=shawan62n',{credentials:'same-origin'}).then(res=>{if(!res.ok)throw new Error();return res.text()}).then(v=>{
   if(!v.includes('<meta name="weiran-copy" content="">')||!v.includes('data:image/webp;base64,'))throw new Error()
   wxTemplate=v;return v
  }).finally(()=>{wxPending=null})
@@ -11077,7 +11538,7 @@ function bindPilot62(){
  ['spillRoll62','产业溢出','商户、工厂、海外买手、租约与招商'],
  ['evidenceRoll62','蔚然试营验收','13周、对照门店、订单回款、净增和停投'],
  ['tao62','从试戴到跨店复订','陶溪川、景德镇、选商、孵化与跨城采购'],
- ['studioBox62','品牌短剧及授权','委托制作、存量作品许可、定价与现金测算'],
+ ['studioBox62','品牌短剧及授权','六类外单、分年利润、回款与成本'],
  ['proto62','珠宝与潮玩 3D 打样','数美、白模、签样、3D打印、模具与设备采购'],
  ['merchantLab62','商户服务与手串试销','景德镇共享窗口、共享市集、种草与销售培训、南红、瓷饰、文玩与跨店补单'],
  ['buyLab62','女性自购与首批试款','耳钉、叠戴戒指、穿搭、设计师、试戴、3D 打印、工费、非遗溢价'],
@@ -11106,6 +11567,11 @@ function bindPilot62(){
  ['cases58','行业借鉴','同业案例、行业经验'],
  ['drama54','文博短剧、漫剧与手办','人物、衍生品、IP 授权与海外'],
  ['mix53','品牌与非遗孵化','模式、人、器物、工艺和 IP'],
+ ['catchupED','五年补单与规模','新门店、复订、补单与五年缺口'],
+ ['guardED','订单兑现八成','全量压力测试、全成本、签约、经营现金、补单、保本'],
+ ['trafficBox62','流量加注的三档回报','投流、复播、跟单、保守、常态、放量'],
+ ['studioBox62','短剧六种收入','植入、服务、定制、出品、直播、衍生、授权、海外发行'],
+ ['retainedED','钻汇五年能留下什么','产业资产、直接收益、间接节约、溢出、复购'],
  ['tap52','全平台获客','KOL、KOC、小红书、矩阵、达播、自播、私域'],
  ['mediaTab52','渠道转化','短视频、首发、试戴和复购'],
  ['source52','唐卡与非标货盘','非遗、珠玉、原作、非标联播'],
@@ -11217,6 +11683,147 @@ function bindPilot62(){
   }
  },true)
  window.addEventListener('hashchange',()=>{if(!skipHash62)go(location.hash.slice(1))})
+ ;(function(){
+ if(!document.createDocumentFragment||!document.getElementById('why')?.children?.length)return
+ const find=(q,a=document)=>a.querySelector(q)
+ const el=(t,c)=>{const x=document.createElement(t);x.className=c;return x}
+ // Move the original nodes with all event handlers intact. Hash links still open every ancestor.
+ const group=(ls,h,k,into=null,cls='')=>{
+  const nodes=ls.filter(Boolean)
+  if(!nodes.length)return
+  const det=el('details','foldED '+cls),s=el('summary','')
+  s.innerHTML='<span>'+h+'</span>'+(k?'<small>'+k+'</small>':'')
+  if(into)into.appendChild(det);else nodes[0].before(det)
+  det.appendChild(s);const x=el('div','paperED');det.appendChild(x)
+  for(const v of nodes)x.appendChild(v)
+  return det
+ }
+ const route=[['盘活产业','商户现货，先卖出第一单','达播试一对通勤耳饰，自播接复购。园区商户先用存货，蔚然看退货后实收。','首季怎么做','market62','liveLaunch62'],
+ ['放大交易','从顾客复购到门店补货','同款交给第二家店试卖。补货稳定，钻汇云再合并备料，工厂按实单排产。','看订单交付','pieceWalk62','sample'],
+ ['孵化品牌','从热卖单品到自有系列','数美把试戴意见做成新样。换主播、换门店仍有复订，再投入角色短剧和系列开发。','看品牌孵化','growthProof62','growthProof62'],
+ ['沉淀资产','让买手下一季仍回沙湾','钻汇保留客户关系、签样档案和备厂标准。复订、租约、授权续签，分别核验。','看三家收益','retainedED','retainedED']]
+ for(const id of ['chair','home']){
+  const root=$('steps'+id+'ED')
+  root.innerHTML='<div class="ekED"><b>合作路径</b><small>点选阶段看做法</small></div><div class="stepnavED">'+route.map(([v],i)=>'<button type="button" data-steped="'+i+'"><small>0'+(i+1)+'</small>'+v+'</button>').join('')+'</div><div class="copyED" aria-live="polite"></div>'
+  const selectStep=i=>{const [a,h,p,k,g,f]=route[i]
+   root.querySelectorAll('button').forEach((b,n)=>b.setAttribute('aria-pressed',String(i===n)))
+   find('.copyED',root).innerHTML='<b>'+h+'</b><p>'+p+'</p><a href="#'+(id==='chair'?g:f)+'">'+k+'　›</a>'}
+  root.onclick=e=>{const t=e.target.closest('button[data-steped]');if(t)selectStep(+t.dataset.steped)}
+  selectStep(0)
+ }
+ const box=(host,selector,h,k,into)=>group([...host.querySelectorAll(selector)],h,k,into)
+ const lead=find('#chair .dlead62>div'),intro=el('div','introED')
+ $('stepschairED').after(intro)
+ box(lead,':scope>nav,:scope>p:not(.visionFine62),:scope>.drule62','首季提请与汇报索引','试营授权、合作收益与组织分工',intro)
+ group([$('leanChair62'),$('digestBoard62'),$('jbKpi62')],'首年经营与资金依据','当前条件、实付后余与资金峰值')
+ const homeIntro=el('div','introED')
+ $('stepshomeED').after(homeIntro)
+ group([find('#home .front62'),find('#home .frontAI62'),find('#home .wrHome'),$('shawanStory62')],'一对耳饰怎样带来下一季订单','从达播首发到跨店复订',homeIntro)
+ group([$('leanHome62'),$('digestHome62')],'查首年经营收支','五账、三家公司与独立外单')
+ const groupIn=(id,items,loc=null)=>{
+   const a=loc||$(id),parts=[...a.children]
+   for(const [i,j,h,k]of items)group(parts.slice(i,j+1),h,k)
+ }
+ groupIn('mandate62',[[3,4,'蔚然负责什么，钻汇保留什么','团队投入、商户与工厂分工'],[5,5,'逐家看收入来源','园区、钻汇云、数美万物']])
+ groupIn('chain62',[[4,4,'查看各类联合项目','能力组合、客户需求与示例']])
+ groupIn('market62',[[4,4,'达播首发和两个测试方向','首发选款、复购和门店实销'],[5,7,'谁会买，为什么再买','顾客、品牌买手与复购场景'],[8,8,'跟一笔订单看交付','选款、改样、复订、续季']])
+ groupIn('control62',[[5,5,'查看元衡如何调度','岗位智能体、预警与人工审批']])
+ groupIn('roadmap62',[[2,2,'逐年看投入和验证指标','第一年至第五年']])
+ groupIn('returns62',[[2,2,'核算内容和投流','六项收入、三档增投'],[6,6,'逐年比较全盘与各方收益','分年图表与测算条件'],[8,8,'查看关键数字与资金来源','点选指标查依据']])
+ groupIn('decision62',[[3,3,'核对首季时间表与退出条件','13 周试营、验收与授权边界']])
+ const bundles={
+  why:[[1,1,'四类买家怎么合作','零售、采购、园区与品牌'],[2,2,'联合经营组织架构','六大能力 → 50 项业务 → 39 个项目'],[4,5,'从能力到项目分期','业务组合、主攻期与验收条件'],[6,8,'三批预算怎样投','运营、交付和下一批资金'],[9,9,'沙湾国际造物季','园区活动、商户服务与收益'],[10,13,'联合项目和门店加盟','按行业查看采购、交付与复订'],[14,14,'品牌与短剧经营','主理人、授权和衍生品'],[15,16,'怎样获客，如何验收','渠道与货盘、试销与复购'],[18,20,'经营权利和资源投入','审批、资金与实施次序']],
+  handover:[[3,4,'核验交付和复订','采购、样品、产能与交接']],
+  yuan:[[2,2,'按营业节奏分工','当天任务与跟进时点'],[4,4,'查看工作台和处理流程','业务预警与处理记录']],
+  season:[[4,5,'从到访到下单','顾客体验、选配和商户接单']],
+  park:[[5,6,'怎么排场地和档期','空间使用与活动安排']],
+  operate:[[2,2,'查看选品与采购计划','采购条件、价格与需求'],[4,4,'比较经营范围','原有经营与跨业机会'],[5,6,'商品经营怎么分工','选款、定价和售后']],
+  scale:[[4,4,'查看后续复购安排','行业跟单与交付']],
+  moat:[[2,2,'换人、换店还能经营吗','查看交接测试、风险与处理']],
+  stages:[[4,4,'逐年看规模和资金','五年展望'],[7,10,'三批业务怎样启动','排期、扩张和停止条件']],
+  terms:[[3,3,'双方责任与客户归属','核对权利、投入和对应责任'],[4,4,'核对合作条款','履约、结算与退出']],
+  agree:[[2,3,'首季签约前的核对清单','条件、投入与停止标准'],[4,6,'经营延伸和会议依据','补充项目与核对事项']]
+ }
+ for(const [id,items]of Object.entries(bundles)){
+  const v=find(':scope > .inner',$(id));if(v)groupIn(id,items,v)
+ }
+ // Make each chapter navigable without a wall of cross-links.
+ for(const section of sections){
+  const head=find('.head',section)
+  if(!head||section.id==='home')continue
+  const p=find(':scope>p',head),n=find(':scope>.wrTags',head)
+  if(n)group([p,n],'背景与相关章节',null,null,'contextED')
+ }
+ const mainA=find('#why .head')
+ const shortcut=el('nav','elED')
+ shortcut.innerHTML='<a href="#orgTree62">组织架构<i>›</i></a><a href="#joint57">联合项目<i>›</i></a><a href="#studioBox62">短剧六项<i>›</i></a>'
+ mainA.after(shortcut)
+ const chapters=[['home','why','handover','yuan'],['season','park','sample','operate'],['scale','network','moat','stages'],['terms','results','agree']]
+ const linkWords=['合作与组织','试销与复订','品牌与产业','收益与决策']
+ chapters.forEach((ids,i)=>ids.forEach(id=>{
+  if(id==='home')return
+  const a=find('.head,.hall50',$(id));if(!a)return
+  const nav=el('nav','locatorED')
+  nav.setAttribute('aria-label','经营篇章')
+  nav.innerHTML=linkWords.map((t,j)=>'<a href="#'+(j===0?'why':chapters[j][0])+'" '+(i===j?'aria-current="location"':'')+'>'+t+'</a>').join('')
+  a.before(nav)
+ }))
+ const scope=$('scope51')
+ groupIn('scope51',[[0,0,'查看钻汇系收益摘要','基础经营和协同贡献'],[1,5,'调整测算条件','经营范围、年度、节奏与需求'],[7,7,'比较五年经营走势','成交、利润和资金图表'],[9,11,'逐年看各方损益','首年到第五年经营表'],[13,14,'钻汇三家逐笔核算','独立外单、间接节约与产业价值'],[15,16,'核对项目和业务来源','各方分账与经营路径'],[17,21,'查看资金需求与备款','资金峰值、月度安排和压力测试'],[22,22,'查外部订单与去重依据','逐项核对业务量价']])
+ const hall=scope.parentElement
+ box(hall,':scope>p,:scope>.wrLocal,:scope>.vPaths','测算口径与索引','主体口径、项目利润及资金月表')
+ const jv=$('jointValue62'),sl=$('slim62')
+ // Keep the profit summary in front of the parameter switches.
+ const before=el('div','edLineup');sl.before(before)
+ before.appendChild($('retainedED'))
+ group([$('guardED')],'八成订单还能否盈利','全量压力、现金缺口与补单要求')
+ const start=[...sl.children]
+ const traffic=$('trafficBox62')
+ const groups=(a,b,title,hint)=>group(start.slice(start.indexOf(a),start.indexOf(b)+1),title,hint)
+ groups(find(':scope>.jbCap62',sl),$('assetSwitch62'),'三批经营与设备安排','选共用、短租或购置')
+ group([traffic],'流量加注的三档回报','看获客成本、增量利润和备款')
+ groups($('activations62'),$('feeBridge62'),'各主体首年利润与现金','比较原排期、前移八成与晚收 15 天')
+ const more=[...jv.children]
+ const last=more.indexOf(sl)
+ group(more.slice(last+1,more.indexOf($('profitRoll62'))),'谁收钱，谁承担风险','按年限查看收益来源')
+ // Long project and content laboratories get separate, directly addressable entries.
+ const cutIn=(id,a,b,t,k)=>{const nodes=[...$(id).children];group(nodes.slice(nodes.indexOf($(a)),nodes.indexOf($(b))+1),t,k)}
+ cutIn('mix53','lab54','lab54','商业模式与主理人','查看跨业合作')
+ const dram=$('drama54')
+ if(dram){
+  const before=[...dram.children]
+  group(before.slice(3,before.indexOf($('studioBox62'))),'内容案例与创作路径','人物设定、样品和系列开发')
+  group(before.slice(before.indexOf($('winners57')),before.indexOf($('report56'))+1),'从连载到常年经营','品牌留存、开发深度与长期复核')
+ }
+
+ const mark=(node,title)=>{if(node){const v=el('div','chapterLineED');v.textContent=title;node.before(v)}}
+ const crease=id=>$(id)?.closest('details.foldED')
+ mark(crease('structure62'),'一　合作如何组织')
+ mark(crease('direction62'),'二　资源先投在哪里')
+ mark(crease('group57'),'三　项目如何赚钱')
+ mark(crease('source52'),'四　怎样验证新增')
+ // Show the answer before the source controls, in either view.
+ const slot=$('ownerGainHomeFine62')
+ const firstPart=find(':scope>details',scope)
+ if(firstPart)firstPart.before(slot)
+ const index=find(':scope>details.foldED',hall)
+ if(index)scope.appendChild(index)
+ const focus=crease('focusTalkA62')
+ if(focus)$('ownerGainSlotFine62').after(focus)
+ const head=find(':scope>h2',$('returns62'))
+ if(head)head.innerHTML='第一年靠什么盈利，<wbr>五年能走多远'
+ const arm=crease('assetSwitch62')
+ mark(crease('guardED'),'一　八成压力与五年补单')
+ mark(arm,'二　设备、流量和经营成本')
+ mark(crease('valueTerm62'),'三　利润归属与产业带动')
+ mark(crease('zhJump'),'四　经营条件与全盘复核')
+ // A changed accordion must preserve the disclosure's mobile scroll position.
+ if($('scale')&&find('#scale .follow')?.closest('details.foldED')){
+   const det=find('#scale .follow').closest('details.foldED')
+   det.before(find('#scale .follow'));det.remove()
+ }
+ })()
+
  const first62=location.hash.slice(1)
  const asChair62=/(?:^|[?&])mode=chair(?:&|$)/.test(location.search)
  const sharedItems62=['reportAtlas62','reportViz62',...siblings.map(p=>p[0])]
