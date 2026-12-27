@@ -2920,7 +2920,7 @@ body #stageOn62{margin-left:auto}
 body #stageOn62 svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7}
 body #reportDeck62 #chair .dcap62 a{margin-left:16px}
 body #fromMenu62{display:flex;width:100%;margin:12px 0 4px;min-height:40px}
-body.podium62 #header .inner #openOff{display:none}
+body.podium62.isBoard62 #header .inner #openOff{display:none}
 body.podium62 #reportDeck62 .brief62.pvOn62{min-height:calc(100svh - 140px);padding:26px 0 32px;border:0}
 body.podium62 #reportDeck62{padding-bottom:76px}
 body #reportDeck62 #chair .dcap62{margin-bottom:12px}
@@ -3189,6 +3189,161 @@ body .dock.canBack62 #pinBack62:focus-visible{outline:2px solid #a14a31;outline-
     body #why .inner #joint57 #tab58{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
 }
+</style><style>/* 联合经营提案 · 首次阅读与会议查阅 */
+:root{--wr-red:#923221;--wr-paper:#fffefa;--wr-line:#dfcdbd;--wr-ink:#38291e;--wr-rose:#fbefe6}
+body .wrTags,body #reportDeck62 .wrTags{
+  display:flex;align-items:stretch;gap:8px;flex-wrap:wrap;margin:14px 0;letter-spacing:0
+}
+body .wrTags a,body #reportDeck62 .wrTags a{
+  display:flex;justify-content:center;align-items:center;gap:6px;
+  min-height:44px;flex:1 1 0;padding:7px 10px;font:550 14px/1.47 var(--edSans);text-align:center;
+  background:#fffcf8;color:var(--wr-red);border:1px solid var(--wr-line);border-radius:5px
+}
+body .wrTags a:after,body #reportDeck62 .wrTags a:after{content:'›';font:500 18px/1 var(--edSans);color:#943628}
+body .wrTags.wrHome{max-width:1120px;width:90%;margin:15px auto 0}
+body #reportDeck62 .wrTags.wrFirst{margin:11px 0 16px}
+body #reportDeck62 .wrTags.wrFirst a{background:#fcf3eb;border-color:#dcc0a9;color:#852e20;font-weight:600}
+body .head .wrTags.wrLocal{max-width:590px;margin:14px 0 5px}
+body .head .wrTags.wrLocal a{background:#fffcf8;color:#873325;font-size:14px}
+body #reportDeck62 .wrTags.wrMarket{max-width:590px}
+body .wrTabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:7px}
+body :is(.wrTabs,#monthPeek62) button{
+ background:var(--wr-paper);font:550 15px/1.43 var(--edSans);min-height:44px;border-radius:5px;padding:8px 4px;color:var(--wr-ink);
+ border:1px solid #d9cabe;cursor:pointer;min-width:0
+}
+body .wrTabs button[aria-pressed=true]{border-color:#b2745d;color:var(--wr-red);background:var(--wr-rose);box-shadow:inset 0 -2px #a43628;font-weight:650}
+body .wrStudy{border:1px solid #dfcdbd;background:#faf7f2;border-radius:9px;padding:clamp(16px,3vw,32px);margin:17px 0 24px}
+body .wrCap{font:600 14px/1.5 var(--edSans);color:#8c462c;letter-spacing:.035em}
+body .wrStudy h3{color:#37251a;font:650 clamp(23px,2.2vw,30px)/1.4 var(--zsong);margin:12px 0}
+body .wrStudy p,body .wrBottom{font:400 16px/1.8 var(--edSans);color:#41362f}
+body .wrIntro{margin:0 0 18px;max-width:53em}
+#tryCard62{margin:18px 0 10px}
+#tryCard62 h4{font:650 19px/1.58 var(--zsong);color:#3a291d;margin-bottom:11px}
+#tryCard62>div{display:grid;grid-template-columns:65px 1fr;gap:14px;margin-top:9px}
+#tryCard62 b,body .wrBottom b{display:block;color:#88401f;font:600 15px/1.9 var(--edSans)}
+body .wrBottom{padding-top:12px;border-top:1px solid #dcc9b8}
+body .wrStudy .wrTags{margin-bottom:0}
+body .wrCash{padding:6px 0 0}
+body .wrCash p,body .wrCash small{font:400 14px/1.65 var(--edSans);color:#675443}
+body #monthPeek62{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0 18px}
+body #monthPeek62>button{text-align:left;display:grid;gap:5px;padding:11px 14px}
+body #monthPeek62>button span{font-weight:500}
+body #monthPeek62>button strong{font:600 24px/1.28 Georgia,var(--edSans);color:#352014}
+body #monthPeek62>button b{font:550 14px/1.48 var(--edSans);color:var(--wr-red);border-top:1px solid #e5d7ca;padding-top:6px}
+body #monthMonth62{font:550 14px/1.55 var(--edSans);margin:12px 0 7px}
+body #monthGrid62 table{font:400 15px/1.55 var(--edSans);text-align:right;border-collapse:collapse;table-layout:fixed;width:100%;color:#3f3029;margin-bottom:8px}
+body #monthGrid62 th,body #monthGrid62 td{padding:9px 10px;text-align:right;border-bottom:1px solid #e8dbd0}
+body #monthGrid62 th{font-weight:550}
+body #monthGrid62 thead th{background:#f7f1e8}
+body #monthGrid62 tr th:first-child{width:13%;text-align:center}
+body #monthGrid62 td small,body .wrCash .wrRisk{color:#9c3523;font-weight:600}
+body #monthGrid62 td.wrPeak{background:#f9e7db;color:#892e1d;font-weight:650}
+body .wrSource{font:500 13px/1.55 var(--edSans);color:#784829;margin:7px 0}
+body #reportDeck62 .ddigits62{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:6px 0 10px}
+body #reportDeck62 .brief62 .ddigits62>div[role=button]{
+ position:relative;min-width:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;
+ padding:11px 13px;background:var(--wr-paper);border:1px solid #d9c2ad;border-radius:5px
+}
+body #reportDeck62 .ddigits62 [role=button]>span:after{display:none!important}
+body #reportDeck62 .ddigits62 [role=button]::after{
+ content:'↗';font:500 15px/1 var(--edSans);color:var(--wr-red);position:absolute;bottom:11px;right:11px
+}
+body #reportDeck62 .ddigits62 [role=button]>strong{font-size:clamp(21px,3.1vw,36px);margin:3px 0 2px;letter-spacing:0}
+body #reportDeck62 .ddigits62 [role=button]>small{margin:0;font:450 13px/1.5 var(--edSans)}
+body #reportDeck62 .dcap62 a{display:inline-flex;align-items:center;min-height:39px;color:#8f3523;text-decoration:underline;text-decoration-color:#ccab92;text-underline-offset:5px}
+body .digestHome62 [data-earn62],body .digitRibbon62 [data-earn62]{min-height:44px}
+body .dock #navOpen2{display:flex;flex-direction:row;gap:8px;justify-content:center;align-items:center;min-height:44px;line-height:1.2}
+body .dock #navOpen2::after{display:none}
+body .wrMenuBtn{font:550 12px/1.4 var(--edSans);color:var(--wr-red);order:5}
+body .wrMenuBtn:after{content:'⌃';margin-left:3px}
+body #menu{max-height:88vh;max-height:88dvh;overscroll-behavior:contain}
+body #menu>.dialog-top{position:sticky;top:0;z-index:3;background:#fffefa}
+body #menu #whereAm62{font:550 14px/1.5 var(--edSans);color:#84432b;margin:9px 0 6px}
+body #menu #whereAm62::before{content:"正在阅读　";color:#76675a;font-weight:400}
+body #menu #fromMenu62{margin:9px 0 10px}
+body #menu .wrFind{margin:10px 0}
+body #menu .wrSearch{display:flex;align-items:center;gap:10px;background:#fbf8f3;border:1px solid #dac7b3;border-radius:5px;padding:0 10px}
+body #menu .wrSearch label{color:#803824;font-size:14px;font-weight:600}
+body #menu .wrSearch input{min-height:45px;border:none;background:transparent;padding:0;box-shadow:none;flex:1;min-width:0;font:400 16px/1.5 var(--edSans)}
+body #menu .wrSearch input::-webkit-search-cancel-button{display:none}
+body #menu #clearFind62{font-size:14px;color:#8a3322;min-height:40px}
+body #menu #clearFind62[hidden],body #menu #findMatches62[hidden]{display:none!important}
+body #menu #findMatches62 p{margin:10px 0;font-size:14px}
+body #menu #findMatches62 a{display:block;position:relative;padding:13px 21px 12px 0;border-top:1px solid #e3d8cd;font:500 15px/1.5 var(--edSans)}
+body #menu #findMatches62 a::after{content:'›';font-size:22px;line-height:1;color:var(--wr-red);position:absolute;right:2px;top:32%}
+body #menu #findMatches62 a small{display:block;color:#6d5948;font-size:13px}
+body #menu #askLinks62{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:9px 0 12px}
+body #menu #askLinks62 a{font-size:14px;min-height:40px}
+body #menu .tour{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:0 0 8px;background:#fffefa;border:none}
+body #menu .tour button{color:#463527;background:#fffefa;border-radius:5px!important;font-weight:600;border:1px solid #d8c8ba}
+body #menu .tour button[aria-pressed=true]{color:#fffefa;background:#963525;border:1px solid #963525!important;box-shadow:none}
+body #menu[data-view="brief"] #chairList62{display:block!important}
+body #menu[data-view="full"] #menuItems{display:grid!important}
+body #menu[data-view="full"] .cnLinks{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:9px}
+body #menu[data-view="full"] #chairList62,body #menu[data-view="brief"] #menuItems,body #menu[data-view="brief"] .cnLinks,
+body #menu.wrFinding #askLinks62,body #menu.wrFinding .tour,body #menu.wrFinding #chairList62,body #menu.wrFinding #menuItems,body #menu.wrFinding .cnLinks,body #menu.wrFinding #fromMenu62{display:none!important}
+body #menu :is(#menuItems,#chairList62) a{position:relative;padding-right:18px}
+body #menu :is(#menuItems,#chairList62) a::after{position:absolute;right:1px;top:calc(50% - 11px);content:"›";color:#9c3d24;font:500 20px/1 var(--edSans)}
+body #menu[data-view="full"] #menuItems a[aria-current="true"],body #menu[data-view="brief"] #chairList62 a[aria-current="true"]{border-left:3px solid var(--wr-red);padding-left:6px}
+body #wxShareBox #shareWays62{grid-column:1/-1;margin:2px 0 8px}
+body #wxShareBox #shareWays62 button{min-height:43px;font-size:14px}
+body #header #openOff,body #header #navOpen{min-height:41px}
+body .wrLand{outline:2px solid #b474553e;outline-offset:4px}
+@media (hover:hover){
+ body .wrTags a:hover,body #reportDeck62 .wrTags a:hover,body #reportDeck62 .brief62 .ddigits62>div[role=button]:hover,body #monthPeek62>button:hover{border-color:#be846d;background:var(--wr-rose)}
+}
+@media(max-width:760px){
+ body .wrTags,body #reportDeck62 .wrTags{gap:5px}
+ body .wrTags a,body #reportDeck62 .wrTags a,body .head .wrTags.wrLocal a{font-size:13px;letter-spacing:0;gap:3px;min-height:43px;padding:6px 1px}
+ body .wrTags.wrHome{width:92%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:10px auto}
+ body #reportDeck62 #marketChoices62{display:grid;grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ body #reportDeck62 #marketChoices62 button:first-child{grid-column:1/-1}
+ body #reportDeck62 .ddigits62{gap:5px}
+ body #reportDeck62 .brief62 .ddigits62>div[role=button]{padding:9px 6px}
+ body #reportDeck62 .ddigits62 [role=button]::after{font-size:14px;bottom:11px;right:7px}
+ body #reportDeck62 .ddigits62 [role=button]>strong{font-size:clamp(17px,5.1vw,23px);letter-spacing:-.02em}
+ body #reportDeck62 .ddigits62 [role=button]>span{font-size:clamp(12px,3.18vw,14px);white-space:normal;line-height:1.4}
+ body #reportDeck62 .ddigits62 [role=button]>small{font-size:12px}
+ body #header #stageLeave62{font-size:12px}
+ body #reportDeck62 .dcap62{display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap}
+ body #reportDeck62 #chair .dcap62 a{display:inline-flex!important;margin-left:0;font-size:13px;min-height:34px}
+ body #reportDeck62 #chair .dcap62 a::after{content:' ›';padding-left:3px}
+ body #reportDeck62 #chair .dcap62 #stageOn62{padding:3px 7px;font-size:12px;min-height:34px}
+ body #reportDeck62 .dlinks62 :is(a,button){min-height:43px}
+ body .wrTabs{gap:5px}
+ body .wrTabs button{font-size:14px;padding:6px 0}
+ body .wrStudy{padding:16px 12px}
+ body .wrStudy .wrTags a{font-size:13px}
+ body #tryCard62>div{grid-template-columns:49px 1fr;gap:8px}
+ body #tryCard62 b{font-size:14px}
+ body .wrStudy p,body .wrBottom{font-size:15px}
+ body #monthPeek62{gap:5px}
+ body #monthPeek62>button{padding:9px 6px}
+ body #monthPeek62>button :is(span,small,b){font-size:12px;white-space:normal}
+ body #monthPeek62>button strong{font-size:clamp(16px,4.8vw,22px);letter-spacing:-.02em}
+ body #monthGrid62 td,body #monthGrid62 th{padding:8px 3px;font-size:13px}
+ body #monthGrid62 td small{font-size:12px}
+ body #menu .wrSearch input{font-size:16px}
+ body #menu #askLinks62 a{font-size:13px}
+ body #menu #fromMenu62{font-size:13px;min-height:37px;margin:5px 0 8px}
+ body .dock #navOpen2,body .dock.canBack62 #navOpen2{display:grid;grid-template-columns:max-content max-content;grid-template-rows:auto auto;place-content:center;gap:1px 5px}
+ body .dock #navOpen2 #here{grid-column:1/-1;grid-row:2;font-size:13px;line-height:1.38;white-space:nowrap}
+ body .dock #navOpen2 #current{grid-column:1;grid-row:1;font-size:12px;line-height:1.25}
+ body .dock #navOpen2 .wrMenuBtn{grid-column:2;grid-row:1;font-size:12px;line-height:1.25}
+ body .dock #navOpen2 .wrMenuBtn:after{margin-left:2px}
+}
+@media(max-width:375px){
+ body .wrTags.wrHome{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body #reportDeck62 #chair .dcap62 #stageOn62 svg{display:none}
+ body #reportDeck62 .ddigits62 [role=button]>span{font-size:12px}
+ body .wrStudy #tryTabs62 button{font-size:13px}
+}
+@media(max-width:349px){
+ body #reportDeck62 #chair .dcap62 #stageOn62{order:3}
+ body .wrTags.wrFirst a{font-size:12px}
+ body .wrStudy #tryTabs62{display:grid;grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media print{.wrSource,.wrTags,.wrMenuBtn{display:none!important}}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -3200,15 +3355,15 @@ body .dock.canBack62 #pinBack62:focus-visible{outline:2px solid #a14a31;outline-
 <article id="chair" class="brief62" data-item="合作提案" data-full="home" data-ask="本次提请决定什么">
 <div class="dcap62">董事长汇报　/　01　合作提案 <button id="stageOn62" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></svg>全屏演示</button><a href="#decision62">提请审议</a></div>
 <div class="dlead62"><div><h1>立足沙湾制造<br>共建全球文化产业集团</h1><p class="visionFine62">以钻汇的产业基础和蔚然的六大经营能力，把沙湾建成全球文化消费品牌的开发中心、采购中心与产业总部。</p>
-<p>蔚然拟统筹钻汇全线经营，向品牌争取全年配饰业务。消费者到沙湾看工艺、挑首饰，渠道在园区选款，工厂按门店实付补单排产。</p>
+<nav class="wrTags wrFirst" aria-label="提案直达"><a href="#market62">首单怎么来</a><a href="#ownLens62">钻汇赚什么</a><a href="#liquidity62">资金够不够</a></nav><p>蔚然拟统筹钻汇全线经营，向品牌争取全年配饰业务。消费者到沙湾看工艺、挑首饰，渠道在园区选款，工厂按门店实付补单排产。首季先看顾客愿意自购哪件首饰，再用跨店补单争取品牌下一季的订单。</p>
 <div class="drule62"><b>本次提请授权首季试营</b>用 13 周核实新客购买、第二家店实付补货、备厂按样交付三项结果。</div></div>
 <figure><img id="chairImg62" alt="品牌买手与珠宝团队现场选款的策划示意"><figcaption>沙湾选品会　·　场景示意</figcaption></figure></div>
-<div class="digitRibbon62" id="digestBoard62"></div><div class="dsum62"><div class="dmicro62" id="boardState62"></div><div class="ddigits62" id="deckKpi62"></div>
+<div class="digitRibbon62" id="digestBoard62"></div><div class="dsum62"><div class="dmicro62" id="boardState62"></div><div class="wrSource">点选下方数字，查测算依据</div><div class="ddigits62" id="deckKpi62"></div>
 <p id="sumNote62" class="dnote62"></p></div>
 <div class="dlinks62"><a href="#mandate62" class="dsolid62">开始汇报　↓</a><a href="#why">完整经营 · 15 章</a><a href="#returns62">查看测算</a></div>
 </article>
 <article id="mandate62" class="brief62" data-item="合作价值" data-full="handover" data-ask="蔚然承担什么，钻汇保留什么">
-<div class="dcap62">02　合作价值<a href="#terms">经营授权与退出</a></div>
+<div class="dcap62">02　合作价值<a href="#agreements">经营授权与退出</a></div>
 <h2><span>蔚然对订单负责，</span><wbr><span>钻汇保留客户与审批权</span></h2>
 <p class="dintro62">连锁品牌愿意把一季配饰交给一个能改款、铺货、处理退换并及时补货的团队。蔚然拟由一位经营负责人统筹选款、供货和售后，从品牌总部的开发任务跟到门店回款。</p>
 <div class="ownerWhy62"><b>钻汇为何统一委托</b><p>以女装品牌的胸针退件为例。蔚然请买手带退件回园，推动数美改夹、两厂比样、门店复试，同时追到新单回款。钻汇据此判断，这次改样能否换回下一季采购。</p><p>试营前，蔚然须提交可回访的买手、实际到岗团队和既往履约凭证。季末钻汇抽核新客来源、扣退后利润与备厂交付，按结果续授权。</p></div><div class="dcols62">
@@ -3221,14 +3376,14 @@ body .dock.canBack62 #pinBack62:focus-visible{outline:2px solid #a14a31;outline-
 <article id="chain62" class="brief62" data-item="产业全景" data-full="group57" data-ask="六大能力如何做成一笔生意">
 <div class="dcap62">03　产业全景 · 试营示例<a href="#group57">六大能力与 50 个方向</a></div>
 <div id="atlasSlot62"></div>
-<div id="mapSlotFine62"></div><div class="dlinks62"><a href="#job46">核对三店样单</a><a href="#joint57">39 个联合项目</a><a href="#network">区域协作</a></div>
+<div id="mapSlotFine62"></div><div class="dlinks62"><a href="#steps">核对三店样单</a><a href="#joint57">39 个联合项目</a><a href="#network">区域协作</a></div>
 </article>
 <article id="market62" class="brief62" data-item="客源与复购" data-full="park" data-ask="顾客为何专程来，又为何再买">
-<div class="dcap62">04　客源与复购<a href="#city60">园区经营测算</a></div>
+<div class="dcap62">04　客源与复购<a href="#earn62">园区经营测算</a></div>
 <h2>顾客为什么专程来沙湾，回家后还会再买什么</h2>
 <p class="dintro62">围绕一件作品、一位主理人和一种能持续经营的生意，蔚然统一安排线上首发、到园体验与离园复购。每条渠道都要说清谁愿意再付一次钱。</p>
 <div id="marketChoices62" class="dswitch62" role="group" aria-label="获客与复购示例"></div>
-<div id="marketExample62" class="dex62" aria-live="polite"></div>
+<div id="marketExample62" class="dex62" aria-live="polite"></div><nav class="wrTags wrMarket" aria-label="首季选款与订单核验"><a href="#buyLab62">自购与工艺试销</a><a href="#steps">三店如何补货</a></nav>
 <div id="walkSlotFine62"></div><div class="dlinks62"><a href="#park">园区动线</a><a href="#drama54">文博短剧与手办</a><a href="#operate">日销与补货</a><a href="#scale">非遗与百业</a></div>
 </article>
 <article id="control62" class="brief62" data-item="元衡调度" data-full="pace62" data-ask="遇到退货、逾期或缺产能，谁处理">
@@ -3237,7 +3392,7 @@ body .dock.canBack62 #pinBack62:focus-visible{outline:2px solid #a14a31;outline-
 <p class="dintro62">选择一种经营情形，查看珍珠扣、南红和运营资金的处理顺序。元衡按授权读取凭证，蔚然负责人核实后决定是否上架、补产或暂缓投入。</p>
 <div id="boardTest62" class="dswitch62" aria-label="模拟样单变化" role="group"></div>
 <div class="dalert62" id="boardAlert62" aria-live="polite"></div>
-<div id="pilotSlotFine62"></div><div class="dlinks62"><a href="#job46">三店签样与交期</a><a href="#supplyY62">南红补单与到款</a><a href="#yuan">元衡系列</a></div>
+<div id="pilotSlotFine62"></div><div class="dlinks62"><a href="#steps">三店签样与交期</a><a href="#supplyY62">南红补单与到款</a><a href="#yuan">元衡系列</a></div>
 </article>
 <article id="roadmap62" class="brief62" data-item="分期落地" data-full="stages" data-ask="先投什么，达到什么条件再扩大">
 <div class="dcap62">06　分期落地<a href="#direction62">项目分期与排期</a></div>
@@ -3251,13 +3406,13 @@ body .dock.canBack62 #pinBack62:focus-visible{outline:2px solid #a14a31;outline-
 <div class="dlinks62"><a href="#stages">五年蓝图</a><a href="#v58b">加盟与店型</a><a href="#season">从古镇到海外</a></div>
 </article>
 <article id="returns62" class="brief62" data-item="经营结果" data-full="results" data-ask="全产业、项目公司和钻汇分别得到什么">
-<div class="dcap62">07　经营结果　/　五年测算<a href="#results">分年测算与依据</a></div>
+<div class="dcap62">07　经营结果　/　五年测算<a href="#basis51">分年测算与依据</a></div>
 <h2>看全产业规模，也看钻汇能留下多少收益</h2>
 <div id="boardScenario62" class="dswitch62" role="group" aria-label="五年拓展节奏"></div>
 <p class="dnote62">切换拓展节奏将恢复四项需求的计划条件。试算结果取决于净交付、跨店复订与回款进度。</p>
 <div id="vizSlot62"></div>
-<div id="traceSlotFine62"></div><div class="dsum62"><div class="dmicro62" id="benefitLabel62"></div><div class="ddigits62" id="benefit62"></div><p id="benefitNote62" class="dnote62"></p></div>
-<div class="dlinks62"><a href="#zhValue">钻汇收益与溢出</a><a href="#results">调整需求与退款条件</a></div>
+<div id="traceSlotFine62"></div><div class="dsum62"><div class="dmicro62" id="benefitLabel62"></div><div class="wrSource">点选下方数字，查测算依据</div><div class="ddigits62" id="benefit62"></div><p id="benefitNote62" class="dnote62"></p></div>
+<div class="dlinks62"><a href="#zhValue">钻汇收益与溢出</a><a href="#challenge52">调整需求与退款条件</a></div>
 </article>
 <article id="liquidity62" class="brief62" data-item="资金安排" data-full="money58" data-ask="资金何时最紧，回款变慢怎么办">
 <div class="dcap62">08　资金安排<a href="#money58">查阅投入计划</a></div>
@@ -3265,17 +3420,17 @@ body .dock.canBack62 #pinBack62:focus-visible{outline:2px solid #a14a31;outline-
 <p class="dintro62">蔚然优先安排已收款订单、必要备料和售后。商户带授权现货，工厂按订单备料，买手预付与供应商账期逐笔确认。</p>
 <div class="dmicro62">运营额度 · 万元</div><div class="dswitch62" id="boardCap62" role="group" aria-label="运营额度，万元"></div>
 <div class="dswitch62" id="boardPhase62" role="group" aria-label="业务批次"></div>
-<div class="dsum62" aria-live="polite"><div id="cashKpi62" class="ddigits62"></div><p id="deckCash62"></p><p class="dnote62">用款峰值含 500 万元安全垫，按项目公司与蔚然独立业务两账计算。五账经营现金流另含园区、钻汇云与数美。商户和工厂各自的备货周转另核。</p></div>
-<div class="dlinks62"><a href="#returns62">查看联动结果</a><a href="#results">压力测试与月表</a></div>
+<div class="dsum62" aria-live="polite"><div class="wrSource">点选下方数字，查测算依据</div><div id="cashKpi62" class="ddigits62"></div><p id="deckCash62"></p><p class="dnote62">用款峰值含 500 万元安全垫，按项目公司与蔚然独立业务两账计算。五账经营现金流另含园区、钻汇云与数美。商户和工厂各自的备货周转另核。</p></div>
+<div class="dlinks62"><a href="#returns62">查看联动结果</a><a href="#cashTable62">压力测试与月表</a></div>
 </article>
 <article id="decision62" class="brief62" data-item="提请审议" data-full="agree" data-ask="今天可以共同确认哪三件事">
-<div class="dcap62">09　提请审议<a href="#agree">首季日程与完整纪要</a></div>
+<div class="dcap62">09　提请审议<a href="#pilotName">首季日程与完整纪要</a></div>
 <h2>首季试营，提请确认三件事</h2>
-<div class="dcols62"><div><b>引见一位采购负责人</b><p>由双方共同约见能确认价格、门店和上新时间的连锁品牌买手，带真实需求到园。</p></div><div><b>开放一组交付资源</b><p>确认可用展厅、获准销售的货盘和主备两厂。数美统一规格，钻汇云落实报价与交付。</p></div><div><b>指定一个品类和负责人</b><p>建议从珍珠两用扣试起。双方各指定一位负责人，约定第 13 周查订单、查退换、查回款。</p></div></div>
+<div class="dcols62"><div><b>引见一位采购负责人</b><p>由双方共同约见能确认价格、门店和上新时间的连锁品牌买手，带真实需求到园。</p></div><div><b>开放一组交付资源</b><p>确认可用展厅、获准销售的货盘和主备两厂。数美统一规格，钻汇云落实报价与交付。</p></div><div><b>指定一个品类和负责人</b><p>建议从珍珠两用扣试起。双方各指定一位负责人，约定第 13 周查订单、查退换、查回款。先定试店和价带，量产款按实销结果选。</p></div></div>
 <div id="decisionSlotFine62"></div><div class="dmicro62">现场勾选已讨论的条件，供会后核对</div>
 <div class="darm62" id="boardArms62" role="group" aria-label="试营资源讨论记录"></div>
 <div id="boardNext62" class="drule62" aria-live="polite"></div>
-<div class="atEndFine62">未取得第二店实付补单，先改款。未核清交付与回款，暂缓扩店和新增投入。</div><div class="dlinks62"><button type="button" class="dsolid62" id="deckMemo62">预览面谈纪要</button><a href="#agree">完善纪要</a><a href="#chair">回到开篇</a></div>
+<div class="atEndFine62">未取得第二店实付补单，先改款。未核清交付与回款，暂缓扩店和新增投入。</div><div class="dlinks62"><button type="button" class="dsolid62" id="deckMemo62">预览面谈纪要</button><a href="#agenda">完善纪要</a><a href="#chair">回到开篇</a></div>
 </article>
 </div>
 <main><noscript><style>
@@ -3291,10 +3446,10 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 <p class="front62">蔚然拟统筹钻汇全线经营，把沙湾建成值得专程到访的珠宝与非遗消费目的地。顾客来选购和定制，品牌来首发，买手来订货。直播与门店共同验证日销，工厂按复订扩大生产。</p><div class="frontAI62">蔚然统筹经营，元衡协同调度</div>
 <div class="ctas"><a href="#chair" class="gold" id="duoGo62">董事长汇报<small>10 分钟 · 9 个议题</small></a><a href="#why" class="line" id="start">完整经营<small>15 章 · 39 个联合项目</small></a></div><a id="duoMore62" href="#results">五年经营展望　↘</a></div>
 <span class="credit">沙湾金作　·　艺术创作</span></div>
-<div class="digitRibbon62" id="digestHome62"></div><div class="opening inner"><a href="#why"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 23Q17 22 24 8Q31 22 46 23 M2 27Q16 27 24 14Q33 27 46 27 M6 23V34M42 23V34M10 27V34M38 27V34M19 31L24 25L29 31"/></svg><b>经营全局</b><span>四类业务</span></a><a href="#group57"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 1L40 10V29L24 37L8 29V10Z M8 10L24 19L40 10 M24 19V37 M24 1V12L30 16V23L24 27L18 23V16L24 12 M8 29L18 23M40 29L30 23"/></svg><b>六大能力</b><span>项目与分工</span></a><a href="#direction62"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L24 3L44 12L24 22Z M4 20L24 30L44 20 M4 27L24 37L44 27"/></svg><b>项目分期</b><span>试营到扩张</span></a><a href="#pace62"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 2L41 19L24 36L7 19Z M16 10L33 27M15 27L32 10M3 19L13 9L23 19L13 29Z M25 19L35 9L45 19L35 29Z M24 7L36 19L24 31L12 19Z"/></svg><b>元衡总控</b><span>排期与预警</span></a></div><div class="roofBand62" aria-hidden="true"><svg class="roof62" viewBox="0 0 424 120" fill="none" stroke="currentColor" stroke-width=".8" aria-hidden="true"><defs><pattern id="brick62" width="12" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H12M0 3H12M6 0V3M1 3V6" stroke-width=".42"/></pattern><pattern id="rays62" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V4" stroke-width="1"/></pattern><g id="gables62"><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104 L435 140H-11Z" fill="#f8efe2" stroke="none"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104 L435 140H-11Z" fill="url(#brick62)" opacity=".77" stroke="none"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104 L435 130H-11Z" fill="url(#rays62)" stroke="none" opacity=".35"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 0)" stroke-width="1.8"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 3)" stroke-width="0.75"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 6)" stroke-width="0.8"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 13)" stroke-width="1.35"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 16)" stroke-width="0.75"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 24)" stroke-width="1.6"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 27)" stroke-width="0.75"/><g transform="translate(123,65)"><path d="M-28 42V7H28V42 M-25 42V10H25V42M-16 10V42 M16 10V42 M-5 10V42 M5 10V42 M-25 21H25 M-25 32H25 M-29 4H29" stroke-width="1.15"/></g><g transform="translate(301,65)"><path d="M-28 42V7H28V42 M-25 42V10H25V42M-16 10V42 M16 10V42 M-5 10V42 M5 10V42 M-25 21H25 M-25 32H25 M-29 4H29" stroke-width="1.15"/></g></g></defs><g opacity=".65"><use href="#gables62" transform="translate(-80 40) scale(.53)"/><use href="#gables62" transform="translate(285 32) scale(.60)"/></g><use href="#gables62" transform="translate(29 -2) scale(.87 1.05)"/><g opacity=".93"><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94L431 130H-4Z" fill="#f8efe2"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 0)" stroke-width="2"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 4)" stroke-width="1"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 7)" stroke-width="1"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 14)" stroke-width="1.3"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 17)" stroke-width="0.8"/><path d="M2 102.3 l-2 5 h3 l2 -5" /><path d="M7 103.1 l-2 5 h3 l2 -5" /><path d="M12 103.9 l-2 5 h3 l2 -5" /><path d="M17 104.5 l-2 5 h3 l2 -5" /><path d="M22 105.2 l-2 5 h3 l2 -5" /><path d="M27 105.7 l-2 5 h3 l2 -5" /><path d="M32 106.2 l-2 5 h3 l2 -5" /><path d="M37 106.7 l-2 5 h3 l2 -5" /><path d="M42 107.1 l-2 5 h3 l2 -5" /><path d="M47 107.4 l-2 5 h3 l2 -5" /><path d="M52 107.6 l-2 5 h3 l2 -5" /><path d="M57 107.8 l-2 5 h3 l2 -5" /><path d="M62 108.0 l-2 5 h3 l2 -5" /><path d="M67 108.1 l-2 5 h3 l2 -5" /><path d="M72 108.1 l-2 5 h3 l2 -5" /><path d="M77 108.1 l-2 5 h3 l2 -5" /><path d="M82 108.0 l-2 5 h3 l2 -5" /><path d="M87 107.8 l-2 5 h3 l2 -5" /><path d="M92 107.6 l-2 5 h3 l2 -5" /><path d="M97 107.4 l-2 5 h3 l2 -5" /><path d="M102 107.1 l-2 5 h3 l2 -5" /><path d="M107 106.7 l-2 5 h3 l2 -5" /><path d="M112 106.2 l-2 5 h3 l2 -5" /><path d="M117 105.7 l-2 5 h3 l2 -5" /><path d="M122 105.2 l-2 5 h3 l2 -5" /><path d="M127 104.5 l-2 5 h3 l2 -5" /><path d="M132 103.9 l-2 5 h3 l2 -5" /><path d="M137 103.1 l-2 5 h3 l2 -5" /><path d="M142 102.3 l-2 5 h3 l2 -5" /><path d="M147 101.5 l-2 5 h3 l2 -5" /><path d="M152 100.6 l-2 5 h3 l2 -5" /><path d="M157 99.6 l-2 5 h3 l2 -5" /><path d="M162 98.6 l-2 5 h3 l2 -5" /><path d="M167 97.5 l-2 5 h3 l2 -5" /><path d="M172 96.3 l-2 5 h3 l2 -5" /><path d="M177 95.1 l-2 5 h3 l2 -5" /><path d="M182 93.8 l-2 5 h3 l2 -5" /><path d="M187 92.5 l-2 5 h3 l2 -5" /><path d="M192 91.1 l-2 5 h3 l2 -5" /><path d="M197 89.7 l-2 5 h3 l2 -5" /><path d="M202 88.2 l-2 5 h3 l2 -5" /><path d="M207 86.6 l-2 5 h3 l2 -5" /><path d="M212 85.0 l-2 5 h3 l2 -5" /><path d="M217 86.6 l-2 5 h3 l2 -5" /><path d="M222 88.2 l-2 5 h3 l2 -5" /><path d="M227 89.7 l-2 5 h3 l2 -5" /><path d="M232 91.1 l-2 5 h3 l2 -5" /><path d="M237 92.5 l-2 5 h3 l2 -5" /><path d="M242 93.8 l-2 5 h3 l2 -5" /><path d="M247 95.1 l-2 5 h3 l2 -5" /><path d="M252 96.3 l-2 5 h3 l2 -5" /><path d="M257 97.5 l-2 5 h3 l2 -5" /><path d="M262 98.6 l-2 5 h3 l2 -5" /><path d="M267 99.6 l-2 5 h3 l2 -5" /><path d="M272 100.6 l-2 5 h3 l2 -5" /><path d="M277 101.5 l-2 5 h3 l2 -5" /><path d="M282 102.3 l-2 5 h3 l2 -5" /><path d="M287 103.1 l-2 5 h3 l2 -5" /><path d="M292 103.9 l-2 5 h3 l2 -5" /><path d="M297 104.5 l-2 5 h3 l2 -5" /><path d="M302 105.2 l-2 5 h3 l2 -5" /><path d="M307 105.7 l-2 5 h3 l2 -5" /><path d="M312 106.2 l-2 5 h3 l2 -5" /><path d="M317 106.7 l-2 5 h3 l2 -5" /><path d="M322 107.1 l-2 5 h3 l2 -5" /><path d="M327 107.4 l-2 5 h3 l2 -5" /><path d="M332 107.6 l-2 5 h3 l2 -5" /><path d="M337 107.8 l-2 5 h3 l2 -5" /><path d="M342 108.0 l-2 5 h3 l2 -5" /><path d="M347 108.1 l-2 5 h3 l2 -5" /><path d="M352 108.1 l-2 5 h3 l2 -5" /><path d="M357 108.1 l-2 5 h3 l2 -5" /><path d="M362 108.0 l-2 5 h3 l2 -5" /><path d="M367 107.8 l-2 5 h3 l2 -5" /><path d="M372 107.6 l-2 5 h3 l2 -5" /><path d="M377 107.4 l-2 5 h3 l2 -5" /><path d="M382 107.1 l-2 5 h3 l2 -5" /><path d="M387 106.7 l-2 5 h3 l2 -5" /><path d="M392 106.2 l-2 5 h3 l2 -5" /><path d="M397 105.7 l-2 5 h3 l2 -5" /><path d="M402 105.2 l-2 5 h3 l2 -5" /><path d="M407 104.5 l-2 5 h3 l2 -5" /><path d="M412 103.9 l-2 5 h3 l2 -5" /><path d="M417 103.1 l-2 5 h3 l2 -5" /></g></svg></div></section>
+<nav class="wrTags wrHome" aria-label="经营重点"><a href="#buyLab62">首季试什么</a><a href="#ownLens62">钻汇收益</a><a href="#cashTable62">资金压力</a><a href="#agree">提请审议</a></nav><div class="digitRibbon62" id="digestHome62"></div><div class="opening inner"><a href="#why"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 23Q17 22 24 8Q31 22 46 23 M2 27Q16 27 24 14Q33 27 46 27 M6 23V34M42 23V34M10 27V34M38 27V34M19 31L24 25L29 31"/></svg><b>经营全局</b><span>四类业务</span></a><a href="#group57"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 1L40 10V29L24 37L8 29V10Z M8 10L24 19L40 10 M24 19V37 M24 1V12L30 16V23L24 27L18 23V16L24 12 M8 29L18 23M40 29L30 23"/></svg><b>六大能力</b><span>项目与分工</span></a><a href="#direction62"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L24 3L44 12L24 22Z M4 20L24 30L44 20 M4 27L24 37L44 27"/></svg><b>项目分期</b><span>试营到扩张</span></a><a href="#pace62"><svg viewBox="0 0 48 38" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 2L41 19L24 36L7 19Z M16 10L33 27M15 27L32 10M3 19L13 9L23 19L13 29Z M25 19L35 9L45 19L35 29Z M24 7L36 19L24 31L12 19Z"/></svg><b>元衡总控</b><span>排期与预警</span></a></div><div class="roofBand62" aria-hidden="true"><svg class="roof62" viewBox="0 0 424 120" fill="none" stroke="currentColor" stroke-width=".8" aria-hidden="true"><defs><pattern id="brick62" width="12" height="6" patternUnits="userSpaceOnUse"><path d="M0 0H12M0 3H12M6 0V3M1 3V6" stroke-width=".42"/></pattern><pattern id="rays62" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V4" stroke-width="1"/></pattern><g id="gables62"><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104 L435 140H-11Z" fill="#f8efe2" stroke="none"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104 L435 140H-11Z" fill="url(#brick62)" opacity=".77" stroke="none"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104 L435 130H-11Z" fill="url(#rays62)" stroke="none" opacity=".35"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 0)" stroke-width="1.8"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 3)" stroke-width="0.75"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 6)" stroke-width="0.8"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 13)" stroke-width="1.35"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 16)" stroke-width="0.75"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 24)" stroke-width="1.6"/><path d="M-11 104 Q52 102 71 74 Q81 60 83 43 C87 -3 159 -3 163 43 Q166 76 212 89 Q258 76 261 43 C265 -3 337 -3 341 43 Q344 97 435 104" transform="translate(0 27)" stroke-width="0.75"/><g transform="translate(123,65)"><path d="M-28 42V7H28V42 M-25 42V10H25V42M-16 10V42 M16 10V42 M-5 10V42 M5 10V42 M-25 21H25 M-25 32H25 M-29 4H29" stroke-width="1.15"/></g><g transform="translate(301,65)"><path d="M-28 42V7H28V42 M-25 42V10H25V42M-16 10V42 M16 10V42 M-5 10V42 M5 10V42 M-25 21H25 M-25 32H25 M-29 4H29" stroke-width="1.15"/></g></g></defs><g opacity=".65"><use href="#gables62" transform="translate(-80 40) scale(.53)"/><use href="#gables62" transform="translate(285 32) scale(.60)"/></g><use href="#gables62" transform="translate(29 -2) scale(.87 1.05)"/><g opacity=".93"><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94L431 130H-4Z" fill="#f8efe2"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 0)" stroke-width="2"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 4)" stroke-width="1"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 7)" stroke-width="1"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 14)" stroke-width="1.3"/><path d="M-4 94Q72 117 205 78Q212 72 219 78Q350 117 430 94" transform="translate(0 17)" stroke-width="0.8"/><path d="M2 102.3 l-2 5 h3 l2 -5" /><path d="M7 103.1 l-2 5 h3 l2 -5" /><path d="M12 103.9 l-2 5 h3 l2 -5" /><path d="M17 104.5 l-2 5 h3 l2 -5" /><path d="M22 105.2 l-2 5 h3 l2 -5" /><path d="M27 105.7 l-2 5 h3 l2 -5" /><path d="M32 106.2 l-2 5 h3 l2 -5" /><path d="M37 106.7 l-2 5 h3 l2 -5" /><path d="M42 107.1 l-2 5 h3 l2 -5" /><path d="M47 107.4 l-2 5 h3 l2 -5" /><path d="M52 107.6 l-2 5 h3 l2 -5" /><path d="M57 107.8 l-2 5 h3 l2 -5" /><path d="M62 108.0 l-2 5 h3 l2 -5" /><path d="M67 108.1 l-2 5 h3 l2 -5" /><path d="M72 108.1 l-2 5 h3 l2 -5" /><path d="M77 108.1 l-2 5 h3 l2 -5" /><path d="M82 108.0 l-2 5 h3 l2 -5" /><path d="M87 107.8 l-2 5 h3 l2 -5" /><path d="M92 107.6 l-2 5 h3 l2 -5" /><path d="M97 107.4 l-2 5 h3 l2 -5" /><path d="M102 107.1 l-2 5 h3 l2 -5" /><path d="M107 106.7 l-2 5 h3 l2 -5" /><path d="M112 106.2 l-2 5 h3 l2 -5" /><path d="M117 105.7 l-2 5 h3 l2 -5" /><path d="M122 105.2 l-2 5 h3 l2 -5" /><path d="M127 104.5 l-2 5 h3 l2 -5" /><path d="M132 103.9 l-2 5 h3 l2 -5" /><path d="M137 103.1 l-2 5 h3 l2 -5" /><path d="M142 102.3 l-2 5 h3 l2 -5" /><path d="M147 101.5 l-2 5 h3 l2 -5" /><path d="M152 100.6 l-2 5 h3 l2 -5" /><path d="M157 99.6 l-2 5 h3 l2 -5" /><path d="M162 98.6 l-2 5 h3 l2 -5" /><path d="M167 97.5 l-2 5 h3 l2 -5" /><path d="M172 96.3 l-2 5 h3 l2 -5" /><path d="M177 95.1 l-2 5 h3 l2 -5" /><path d="M182 93.8 l-2 5 h3 l2 -5" /><path d="M187 92.5 l-2 5 h3 l2 -5" /><path d="M192 91.1 l-2 5 h3 l2 -5" /><path d="M197 89.7 l-2 5 h3 l2 -5" /><path d="M202 88.2 l-2 5 h3 l2 -5" /><path d="M207 86.6 l-2 5 h3 l2 -5" /><path d="M212 85.0 l-2 5 h3 l2 -5" /><path d="M217 86.6 l-2 5 h3 l2 -5" /><path d="M222 88.2 l-2 5 h3 l2 -5" /><path d="M227 89.7 l-2 5 h3 l2 -5" /><path d="M232 91.1 l-2 5 h3 l2 -5" /><path d="M237 92.5 l-2 5 h3 l2 -5" /><path d="M242 93.8 l-2 5 h3 l2 -5" /><path d="M247 95.1 l-2 5 h3 l2 -5" /><path d="M252 96.3 l-2 5 h3 l2 -5" /><path d="M257 97.5 l-2 5 h3 l2 -5" /><path d="M262 98.6 l-2 5 h3 l2 -5" /><path d="M267 99.6 l-2 5 h3 l2 -5" /><path d="M272 100.6 l-2 5 h3 l2 -5" /><path d="M277 101.5 l-2 5 h3 l2 -5" /><path d="M282 102.3 l-2 5 h3 l2 -5" /><path d="M287 103.1 l-2 5 h3 l2 -5" /><path d="M292 103.9 l-2 5 h3 l2 -5" /><path d="M297 104.5 l-2 5 h3 l2 -5" /><path d="M302 105.2 l-2 5 h3 l2 -5" /><path d="M307 105.7 l-2 5 h3 l2 -5" /><path d="M312 106.2 l-2 5 h3 l2 -5" /><path d="M317 106.7 l-2 5 h3 l2 -5" /><path d="M322 107.1 l-2 5 h3 l2 -5" /><path d="M327 107.4 l-2 5 h3 l2 -5" /><path d="M332 107.6 l-2 5 h3 l2 -5" /><path d="M337 107.8 l-2 5 h3 l2 -5" /><path d="M342 108.0 l-2 5 h3 l2 -5" /><path d="M347 108.1 l-2 5 h3 l2 -5" /><path d="M352 108.1 l-2 5 h3 l2 -5" /><path d="M357 108.1 l-2 5 h3 l2 -5" /><path d="M362 108.0 l-2 5 h3 l2 -5" /><path d="M367 107.8 l-2 5 h3 l2 -5" /><path d="M372 107.6 l-2 5 h3 l2 -5" /><path d="M377 107.4 l-2 5 h3 l2 -5" /><path d="M382 107.1 l-2 5 h3 l2 -5" /><path d="M387 106.7 l-2 5 h3 l2 -5" /><path d="M392 106.2 l-2 5 h3 l2 -5" /><path d="M397 105.7 l-2 5 h3 l2 -5" /><path d="M402 105.2 l-2 5 h3 l2 -5" /><path d="M407 104.5 l-2 5 h3 l2 -5" /><path d="M412 103.9 l-2 5 h3 l2 -5" /><path d="M417 103.1 l-2 5 h3 l2 -5" /></g></svg></div></section>
 <section class="pad" id="why" data-name="合作价值" data-desc="业务分类、短中长期项目及验收条件">
 <div class="inner"><div class="head"><div class="cap">经营全局</div><h2>让沙湾成为<span class="readLine62">品牌的长期采购总部</span></h2>
-<p>钻汇有园区、商户和制造能力。蔚然争取品牌的全年品类经营权，把消费者的日常购买、门店的持续补货和工厂的生产计划连在一起。双方先在沙湾验证，再向全国与海外复制。</p><div class="answerFine62"><span>经营判断</span><strong>新客户由蔚然争取，原客户关系留在钻汇。续约时核新增净收益。</strong></div></div>
+<p>钻汇有园区、商户和制造能力。蔚然争取品牌的全年品类经营权，把消费者的日常购买、门店的持续补货和工厂的生产计划连在一起。双方先在沙湾验证，再向全国与海外复制。</p><div class="answerFine62"><span>经营判断</span><strong>新客户由蔚然争取，原客户关系留在钻汇。续约时核新增净收益。</strong></div><nav class="wrTags wrLocal" aria-label="why · 章节重点"><a href="#buyLab62">试销选款</a><a href="#group57">六大能力</a><a href="#joint57">联合项目</a></nav></div>
 <div class="thrive62" id="structure62"><div id="spines62" aria-label="按经营业务查看" role="group"></div><div id="spineBody62" aria-live="polite"></div>
 <div class="gov62"><b>钻汇留下什么</b><p>商户留下能持续复购的顾客，工厂留下可复做的订单，园区留下付费采购团队。钻汇云积累供货记录，数美积累获准复用的款式与工艺。钻汇保留客户关系与重大投入审批权。</p>
 <b>蔚然如何统筹</b><p>品牌管理、IP 传媒、供应链、商业运营共同经营同一批客户。AI 数智连接订单和交付，投资管理只跟进已有稳定回款的项目。</p></div></div>
@@ -3629,7 +3784,7 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 </div></section>
 <section class="pad" id="handover" data-name="全线经营" data-desc="八项业务的分工与交付">
 <div class="inner"><div class="head"><div class="cap">统一经营授权　/　八项业务</div>
-<h2>八项业务，<span class="readLine62">由蔚然统筹交付</span></h2><p>原团队继续履约。每项业务由一位负责人牵头，配套智能体准备交接材料。共用同一位主播、工位或工厂时，元衡按承诺交期排出先后，冲突交经营总经理裁定。</p><div class="answerFine62"><span>经营判断</span><strong>每笔采购由一位负责人跟到回款，钻汇可以逐单抽查。</strong></div></div><details class="use58"><summary>首季十三周如何推进</summary>
+<h2>八项业务，<span class="readLine62">由蔚然统筹交付</span></h2><p>原团队继续履约。每项业务由一位负责人牵头，配套智能体准备交接材料。共用同一位主播、工位或工厂时，元衡按承诺交期排出先后，冲突交经营总经理裁定。</p><div class="answerFine62"><span>经营判断</span><strong>每笔采购由一位负责人跟到回款，钻汇可以逐单抽查。</strong></div><nav class="wrTags wrLocal" aria-label="handover · 章节重点"><a href="#week46">首季排期</a><a href="#sampleTab46">三类样单</a><a href="#staff46">交接清单</a></nav></div><details class="use58"><summary>首季十三周如何推进</summary>
 <p>第 1—4 周，钻汇确认公共开放区域、工位与可售现货，蔚然招募首批展销商户、主理人与买手。试开一个首发周末，核到访、排队、实付和退货。</p>
 <p>第 5—8 周，达人直播与店播发布同一份新品清单。婚嫁定制和画师见面分时预约。对照活动日与平日，保留能产生净成交和二次到访的场次。</p>
 <p>第 9—13 周，举办首场订货预览。数美留样，钻汇云协调两厂报价。用元衡核验会员加购、实收补货和独立商家试营表现。正式长租及买手批量采购在第二批核准后执行。</p><div><a href="#offSource" data-offref="huacheng.gz-cmc.com/pages/2026/04/15/2ccaaa81317f4f63833f9bbd71e8a36c.html">钻汇云 · 选品与柔性定制</a><a href="#offSource" data-offref="static.nfnews.com/content/202606/12/c12522828.html">沙湾 · 服饰产业协同</a><a href="#offSource" data-offref="ie.mofcom.gov.cn/zhxx/art/2025/art_dfd5a6d5c810444cafe8bf9ecde4ccba.html">广交会</a></div></details>
@@ -3642,7 +3797,7 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 <details><summary>现有团队、货盘与资金交接</summary><div id="staff46"></div></details><div class="read46"><a href="#park">园区空间安排</a><a href="#scale">十个跨界品类</a><a href="#results">五年经营展望</a></div>
 </div></section>
 <section id="yuan" class="pad yh" data-name="元衡系列" data-desc="智能体协作、异常调度与决策"><div class="inner">
-<div class="head"><div class="cap">元衡系列　/　AI 智能体</div><h2>一张经营日历，<span class="readLine62">协调八项业务</span></h2><p>蔚然定目标、排资源。元衡总控按订单和交期协调各岗位智能体，把需要拍板的事项交给负责人。先保已签交付，再排新品和扩张。</p><div class="answerFine62"><span>经营判断</span><strong>元衡提示风险并排出优先次序，排产、付款和授权由人审批。</strong></div><div class="caseNote62" id="case62yuan"></div></div><div id="pilotHomeFine62"><div id="pilotCenter62"></div></div><div id="pace62" class="yhBoard62">
+<div class="head"><div class="cap">元衡系列　/　AI 智能体</div><h2>一张经营日历，<span class="readLine62">协调八项业务</span></h2><p>蔚然定目标、排资源。元衡总控按订单和交期协调各岗位智能体，把需要拍板的事项交给负责人。先保已签交付，再排新品和扩张。</p><div class="answerFine62"><span>经营判断</span><strong>元衡提示风险并排出优先次序，排产、付款和授权由人审批。</strong></div><nav class="wrTags wrLocal" aria-label="yuan · 章节重点"><a href="#pace62">看调度</a><a href="#suite46">系统分工</a><a href="#supplyY62">模拟补单</a></nav><div class="caseNote62" id="case62yuan"></div></div><div id="pilotHomeFine62"><div id="pilotCenter62"></div></div><div id="pace62" class="yhBoard62">
 <div class="yhTop62"><div>元衡经营总控　<span>调度演示</span></div><small id="yhMode62">本地演示</small></div>
 <div class="yhClock62" id="yhClock62" role="group" aria-label="查看不同经营周期"></div>
 <p id="yhHint62"></p>
@@ -3695,7 +3850,7 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 <details><summary>元衡接入计划与人工复核</summary><div class="rows" id="launchYh"><noscript><div class="step"><i>01</i><div><h4>首月 · 单据关联</h4><p>在地承接体验、企业询盘和门店试戴。指定人员导入一份脱敏采购单，用样号关联数美签样和钻汇云发货单，与原记录逐笔对齐。</p></div></div><div class="step"><i>02</i><div><h4>次月 · 人工复核</h4><p>HELIX 从同规报价中挑出材料、交期和账期差异，生成补货草案。采购经理与仓管复核，记录耗时和漏项，不让建议直接触发下单。</p></div></div><div class="step"><i>03</i><div><h4>第三月 · 跨店交接</h4><p>YH 节点回传签收、复检与售后。总控查看从询价到签样用了几天、几次返工、到期回款和未结投诉。若配对错误，回到人工单。</p></div></div><div class="step"><i>04</i><div><h4>异地推广 · 授权与数据隔离</h4><p>复用合格工艺、陈列、培训和验收模板。新城独立授权、建账、培训，客户名单按许可隔离。版本、例外处理和人工审批记录留在统一后台。</p></div></div></noscript></div><p class="tip">沙湾拟接入方案，当前为本地交互演示。未连接门店、工厂或支付系统。订单、报价、合同、付款及授权均由责任人确认。软件收入不计入经营展望。</p></details>
 </div></section>
 <section class="pad" id="season" data-name="古镇到海外" data-desc="珍珠两用扣的设计、试制与海外选样">
-<div class="inner"><div class="head"><div class="cap">首季开发提案　/　珍珠两用扣系列</div><h2>一枚珍珠扣，三种市场</h2><p>古镇街铺卖纪念款，服装连锁试销胸针和包挂，海外买手选限定色。工厂共用底托，各渠道分别签样。蔚然按地区、品类和期限落实授权。</p><div class="answerFine62"><span>经营判断</span><strong>同一款饰面可以跨渠道复用，每个市场分别取得授权和付费订单。</strong></div></div><div id="walkHomeFine62"><details class="boxFine62" id="pieceWalk62"><summary>跟一笔订单走　·　珍珠两用扣的四次验证</summary>
+<div class="inner"><div class="head"><div class="cap">首季开发提案　/　珍珠两用扣系列</div><h2>一枚珍珠扣，三种市场</h2><p>古镇街铺卖纪念款，服装连锁试销胸针和包挂，海外买手选限定色。工厂共用底托，各渠道分别签样。蔚然按地区、品类和期限落实授权。</p><div class="answerFine62"><span>经营判断</span><strong>同一款饰面可以跨渠道复用，每个市场分别取得授权和付费订单。</strong></div><nav class="wrTags wrLocal" aria-label="season · 章节重点"><a href="#pieceWalk62">跟单看四步</a><a href="#showPearl">试戴改样</a><a href="#cycle46">年度开发</a></nav></div><div id="walkHomeFine62"><details class="boxFine62" id="pieceWalk62"><summary>跟一笔订单走　·　珍珠两用扣的四次验证</summary>
 <div class="walkFineBody62"><div id="walkTabs62" role="group" aria-label="选款、改样、复订和续季"></div><div class="walkFineShow62"><figure><img id="walkArt62" loading="lazy" alt="珍珠两用扣经营情景"><figcaption>试营示意</figcaption></figure><div id="walkCopy62" aria-live="polite"></div></div></div></details></div><details class="use58"><summary>让同一件器物分别取得三地实证</summary><p>大理工坊先验证非遗饰面能否换人复做，沙湾古镇测普通工作日的另购，园区让数美确认接口尺寸、钻汇云寄样。</p><p>海外样册分开列通用结构、限区纹样和署名条件。只有海外客户重付打样或另签采购，才启用目的地包装与备件。</p><div><a href="#offSource" data-offref="www.ctnews.com.cn/paper/att/202104/15/dc427027-6f23-4225-b50c-99dd4e04dc38.pdf">沙湾古镇</a><a href="#offSource" data-offref="sg.pandora.net/en/engraving/">潘多拉 · 到店刻字</a><a href="#offSource" data-offref="www.tongren.gov.cn/2025/0306/332459.shtml">依文集团</a></div></details>
 <details class="trycase" id="showPearl"><summary>试戴、改样与门店补货</summary><div id="pearlPath"><figure class="pin62"><img src="media/c2475942f117e9.webp" loading="lazy" alt="珍珠两用扣设计示意，胸针更换底夹后可作包挂"><figcaption>珍珠两用扣　·　设计示意</figcaption></figure><div class="focusLead"><div class="cap">沙湾试营提案　/　珍珠两用扣</div>
 <h3>一枚珍珠扣，能否同时进入女装店和箱包店？</h3>
@@ -3715,7 +3870,7 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 </div></section>
 <section id="park" class="pad park" data-name="园区盘活" data-desc="从首发街区到选品订货和工厂交付"><div class="inner">
 <div class="head"><div class="cap">园区经营　/　沙湾国际造物季</div><h2>顾客来定制，买手来订货</h2>
-<p>蔚然拟与沙湾古镇街铺、长隆周边酒店合作，邀请顾客到园试戴、看工艺、定制专款。买手在选品厅比价签样，数美协助改样，钻汇云核对库存与交期。</p><div class="answerFine62"><span>经营判断</span><strong>园区靠定制和选品吸引到访，靠异地补配、商户补货与买手续驻延长收益。</strong></div><div class="caseNote62" id="case62park"></div></div><div class="linkbox"><a href="#city60">查看园区利润、复购与招商测算　↗</a></div><details class="use58"><summary>园区招商先看没接下的订单</summary><p>钻汇盘点可用时段、样品与机器。蔚然把过去几次因缺工序、交期或渠道丢掉的订单归类，优先邀请能解决缺口的工厂或采购团队短驻。</p><p>一个选样位用来试柜，暂借工作台验证规格。三次采购均有继续对接的需求再谈长期入驻。只有收费主体、租期和交付都独立的新增租服才进入园区账。</p><div><a href="#offSource" data-offref="www.panyu.gov.cn/fzzs/zsxm/content/post_8882702.html">沙湾珠宝产业园</a><a href="#offSource" data-offref="www.fuzhou.gov.cn/zfxxgkzl/szfbmjxsqxxgk/szfbmxxgk/fzsrmzfbgt/zfxxgkml/xzfggzhgfxwj_2570/202401/P020240131312956044113.pdf#page=4">福州市制造业链主企业计划</a><a href="#offSource" data-offref="www.scentregroup.com/business-solutions/brandspace/brandspace-assets/brandspace-retail-pop-up">Scentre Group · Westfield</a></div></details>
+<p>蔚然拟与沙湾古镇街铺、长隆周边酒店合作，邀请顾客到园试戴、看工艺、定制专款。买手在选品厅比价签样，数美协助改样，钻汇云核对库存与交期。</p><div class="answerFine62"><span>经营判断</span><strong>园区靠定制和选品吸引到访，靠异地补配、商户补货与买手续驻延长收益。</strong></div><nav class="wrTags wrLocal" aria-label="park · 章节重点"><a href="#earn62">客流与成交</a><a href="#rent61">招商续租</a><a href="#tripPick60">八处引流</a></nav><div class="caseNote62" id="case62park"></div></div><div class="linkbox"><a href="#city60">查看园区利润、复购与招商测算　↗</a></div><details class="use58"><summary>园区招商先看没接下的订单</summary><p>钻汇盘点可用时段、样品与机器。蔚然把过去几次因缺工序、交期或渠道丢掉的订单归类，优先邀请能解决缺口的工厂或采购团队短驻。</p><p>一个选样位用来试柜，暂借工作台验证规格。三次采购均有继续对接的需求再谈长期入驻。只有收费主体、租期和交付都独立的新增租服才进入园区账。</p><div><a href="#offSource" data-offref="www.panyu.gov.cn/fzzs/zsxm/content/post_8882702.html">沙湾珠宝产业园</a><a href="#offSource" data-offref="www.fuzhou.gov.cn/zfxxgkzl/szfbmjxsqxxgk/szfbmxxgk/fzsrmzfbgt/zfxxgkml/xzfggzhgfxwj_2570/202401/P020240131312956044113.pdf#page=4">福州市制造业链主企业计划</a><a href="#offSource" data-offref="www.scentregroup.com/business-solutions/brandspace/brandspace-assets/brandspace-retail-pop-up">Scentre Group · Westfield</a></div></details>
 <div class="floor">
 <div class="atlas">
 <div class="legend"><span>点选位置或横滑场景图</span><span>功能示意</span></div>
@@ -3728,40 +3883,49 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 <details><summary>场地核验与扩容条件</summary><p>逐间核对可用面积、租约、时段和许可，优先共用现有空间。建议连续四周可用档期利用率超过八成、有付费客户候场且连续两轮经营贡献为正，再增加班次或开第二厅。</p></details>
 </div></section>
 <section class="pad tint" id="sample" data-name="一笔订单" data-desc="从一颗南红到一年的配饰委托"><div class="inner">
-<div class="head"><div class="cap">首季提案　/　沙湾开市日</div><h2>一颗南红，三家门店怎么卖</h2><p>邀请一家新中式服装品牌带样衣到园，三家店分别试搭吊坠、胸针和包挂。库存智能体按实物号锁定南红主件，按款号合并底托需求。第二店实付补订后，再谈季度采购。</p><div class="answerFine62"><span>经营判断</span><strong>第二家店实付补货，才说明第一家店的畅销有机会复制。</strong></div></div><details class="use58"><summary>让第二家店成为采购验证人</summary><p>只给三店共用的底托定一个材质规格。每家自行签款、报价和返修条款。首店试戴，第二店用自己的钱补货，第三店换人交付。</p><p>如果新款退掉，按原订单核老款是否保留。只换款就冲回原款，两个都退则全部冲回。确认跨店平销后再发季度商品目录。</p><div><a href="#offSource" data-offref="www.alibabagroup.com/en-US/document-1491183631886974976">阿里巴巴犀牛智造</a><a href="#offSource" data-offref="www.xometry.com/production-order-rfq/">Xometry</a><a href="#offSource" data-offref="help.shopify.com/en/manual/b2b/catalogs">Shopify B2B</a></div></details>
+<div class="head"><div class="cap">首季提案　/　沙湾开市日</div><h2>一颗南红，三家门店怎么卖</h2><p>邀请一家新中式服装品牌带样衣到园，三家店分别试搭吊坠、胸针和包挂。库存智能体按实物号锁定南红主件，按款号合并底托需求。第二店实付补订后，再谈季度采购。</p><div class="answerFine62"><span>经营判断</span><strong>第二家店实付补货，才说明第一家店的畅销有机会复制。</strong></div><nav class="wrTags wrLocal" aria-label="sample · 章节重点"><a href="#styleTabs">换款试戴</a><a href="#steps">三店核验</a><a href="#sampleTab46">看样单</a></nav></div><details class="use58"><summary>让第二家店成为采购验证人</summary><p>只给三店共用的底托定一个材质规格。每家自行签款、报价和返修条款。首店试戴，第二店用自己的钱补货，第三店换人交付。</p><p>如果新款退掉，按原订单核老款是否保留。只换款就冲回原款，两个都退则全部冲回。确认跨店平销后再发季度商品目录。</p><div><a href="#offSource" data-offref="www.alibabagroup.com/en-US/document-1491183631886974976">阿里巴巴犀牛智造</a><a href="#offSource" data-offref="www.xometry.com/production-order-rfq/">Xometry</a><a href="#offSource" data-offref="help.shopify.com/en/manual/b2b/catalogs">Shopify B2B</a></div></details>
 <div class="samplegrid">
 <div><div class="jewel"><img loading="lazy" decoding="async" src="media/7a65d5a1467439.webp" alt="从左至右为南红主件与花丝、绣面、瓷面三种设计示意"><div id="dots"></div></div><small class="caption">点击图上序号换款　·　首饰概念示意，材质及结构以签样为准</small><div id="styleTabs" class="tabs"></div><div id="styleCard" aria-live="polite"><noscript><h3>同一颗主件，换成吊坠</h3><p>给成衣店配一条短链，顾客按领型试戴。花丝工坊确认纹样许可和工时，门店只补卖得动的链长与底托。</p></noscript></div></div>
 <div class="orderbox"><div class="issue">三店试销与总部采购</div><div id="steps"><noscript><div class="step"><i>01</i><div><h4>确定采购任务</h4><p>品牌带样衣、上一季滞销单和采购负责人来。蔚然给出三种搭配和一份当季开发计划。</p></div></div><div class="step"><i>02</i><div><h4>三店试销与异店对照</h4><p>三家店共用底托，分款签样、独立结算。选择相近门店对照平日搭配购买率和退货率，剔除开市日促销影响。</p></div></div><div class="step"><i>03</i><div><h4>凭独立补单扩店</h4><p>第二店实付补货、备厂按样交付、扣除退换和当地服务成本后仍盈利，再由总部指定下一批试点店。</p></div></div><div class="step"><i>04</i><div><h4>总部按季验收</h4><p>蔚然拟向总部提交常销款、限定款及下一季供货安排。总部逐季签样和采购，年度框架以实际订单兑现。</p></div></div></noscript></div><p class="tip">主件按实物编号售出。可量产的是底托、配件和工艺标准。天然石材逐件确认，不承诺复制同一颗。</p></div></div>
 </div></section>
 <section id="operate" class="pad" data-name="商品经营" data-desc="从首发试销到常年供货"><div class="inner">
-<div class="head"><div class="cap">商品经营</div><h2>达播拓客，<span class="readLine62">自播与门店做日销</span></h2><p>小红书用穿搭内容引起兴趣，抖音、快手由达人首发，视频号与店铺自播持续讲款。本地推广引导到园试戴。经顾客同意，私域智能体按购买记录提示补配与换季需求，店员确认后联系。</p><div class="answerFine62"><span>经营判断</span><strong>达人带来首购，自播验证平日需求，私域跟进下一次实付。</strong></div><div class="caseNote62" id="case62operate"></div></div><details class="use58"><summary>把达播流量留给下一笔订单</summary><p>蔚然主号用选品日历集中获客，KOC 比较佩戴，垂类达人首发，门店号接到店预约，自播回答尺寸与售后。每个平台共用款号和来源码。</p><p>达播成交先过退货期。自播测试同款平日销售，私域凭原单追后续增购；同一人、同一单只计一次。连续两期只有迁单的账号合并排期。</p><div><a href="#offSource" data-offref="static.cninfo.com.cn/finalpage/2026-03-28/1225044874.PDF">潮宏基</a><a href="#offSource" data-offref="www.sej.co.jp/recruit/we-are-sej/">日本 7-Eleven</a><a href="#offSource" data-offref="www.befriends.com.cn/befriends">交个朋友</a></div></details><div id="territory52"><div class="principle"><strong>让顾客带朋友来沙湾，让连锁买手带着下一季的采购单回来</strong><p id="lead52"></p></div><a href="#tap52" class="finish">全平台内容与客户转化</a></div>
+<div class="head"><div class="cap">商品经营</div><h2>达播拓客，<span class="readLine62">自播与门店做日销</span></h2><p>小红书用穿搭内容引起兴趣，抖音、快手由达人首发，视频号与店铺自播持续讲款。本地推广引导到园试戴。经顾客同意，私域智能体按购买记录提示补配与换季需求，店员确认后联系。</p><div class="answerFine62"><span>经营判断</span><strong>达人带来首购，自播验证平日需求，私域跟进下一次实付。</strong></div><nav class="wrTags wrLocal" aria-label="operate · 章节重点"><a href="#tap52">内容获客</a><a href="#workTabs">日常经营</a><a href="#orders53">订单来源</a></nav><div class="caseNote62" id="case62operate"></div></div><div class="wrStudy" id="buyLab62">
+ <div class="wrCap">首季试营提案　/　日常自购</div>
+ <h3>她买下第一件后，为什么愿意再买？</h3>
+ <p class="wrIntro">同一件白衬衫，先请顾客自己选。她想要上班能戴的耳钉、能叠戴的戒指，还是能从衣领换到包带的珍珠扣？蔚然建议先试女性日常自购，由顾客的选择决定主推款。</p>
+ <div class="wrTabs" id="tryTabs62" role="group" aria-label="切换试营业态与判断依据"></div>
+ <div id="tryCard62" aria-live="polite"></div>
+ <div class="wrBottom"><b>首季给钻汇的交付</b>一份按款号可追溯的实销与退换清单、一套主备厂能复做的样件、一张能核到回款的跨店补单。首季试款沿用原测算，候选款不另计收入。</div>
+ <nav class="wrTags" aria-label="试款关联业务"><a href="#steps">看三店试销</a><a href="#sampleWork46">核对样单</a><a href="#pace62">看元衡调度</a></nav>
+</div>
+<details class="use58"><summary>把达播流量留给下一笔订单</summary><p>蔚然主号用选品日历集中获客，KOC 比较佩戴，垂类达人首发，门店号接到店预约，自播回答尺寸与售后。每个平台共用款号和来源码。</p><p>达播成交先过退货期。自播测试同款平日销售，私域凭原单追后续增购；同一人、同一单只计一次。连续两期只有迁单的账号合并排期。</p><div><a href="#offSource" data-offref="static.cninfo.com.cn/finalpage/2026-03-28/1225044874.PDF">潮宏基</a><a href="#offSource" data-offref="www.sej.co.jp/recruit/we-are-sej/">日本 7-Eleven</a><a href="#offSource" data-offref="www.befriends.com.cn/befriends">交个朋友</a></div></details><div id="territory52"><div class="principle"><strong>让顾客带朋友来沙湾，让连锁买手带着下一季的采购单回来</strong><p id="lead52"></p></div><a href="#tap52" class="finish">全平台内容与客户转化</a></div>
 <div class="tabs" id="workTabs"></div><div class="feature" id="work"><noscript><figure class="shot"><figcaption>01　／　选品订货</figcaption></figure><div class="words"><h3>按季度采购清单组织选品</h3><p><b>机会</b>向连锁总部、企业礼赠部门和驻华买手办公室征集一年要开发的品类。每季邀采购决策人到园，按缺款清单反向招工厂。</p><p><b>做法</b>买手日现场看样、改款，确认批次后由钻汇云组货。达人选高辨识度款，自播接常销款，门店试戴，私域做保养和复购。</p><p class="answer"><b>交付</b>交付年度采购日历、常订样册和补货承诺。外部客户按交付买货，独立驻采另约。</p></div></noscript></div>
 <details class="more"><summary>常销品入选与补货依据</summary><div id="flow"><noscript><div class="step"><i>01</i><div><h4>珍珠两用扣的全平台推广</h4><p>同一枚珍珠胸针，小红书展示通勤搭配，工坊短片介绍花丝镶嵌，达人直播演示更换底夹做包挂。预约按门店分派，批量询价直接转采购经理。</p></div></div><div class="step"><i>02</i><div><h4>本地推邀约到店，自播接续试戴</h4><p>向周边顾客展示试戴场次和门店位置。到店后由店员对比轻重、扣位和面料承重，未能到店的顾客可在自播间查看佩戴效果。</p></div></div><div class="step"><i>03</i><div><h4>企微回访与门店补货</h4><p>经顾客同意，原店推送养护、换件和当季限定饰面。蔚然按店汇总购买与退款，用实销样品、补货周期和报价向总部提报下一季。</p></div></div><div class="step"><i>04</i><div><h4>由常销系列孵化品牌</h4><p>蔚然签主创许可、统一质检和包装。新品牌用常销款养研发，限定款保留工艺辨识度。原厂继续接生产订单，首发渠道按约保护。</p></div></div></noscript></div></details></div></section>
 <section id="scale" class="pad night" data-name="非遗与百业" data-desc="十个行业的采购机会"><div class="inner">
-<div class="head"><div class="cap">非遗与百业　/　十个行业</div><h2>让非遗进入品牌的采购清单</h2><p>从客户已有的季度预算切入。箱包换绣面，成衣换盘扣，成熟规格和生产工序继续沿用。蔚然组织授权、试销和换季企划，争取全年品类委托。</p><div class="answerFine62"><span>经营判断</span><strong>先把一种成熟工艺做成品牌能反复采购的部件，再扩大产品线。</strong></div></div><details class="use58"><summary>非遗进入成熟行业的最短路径</summary><p>用茶企旧罐改一片铭牌、用美妆品牌现成内芯试一款随身盒。先解决替换和适配，再决定哪个图样值得持续授权。</p><p>作者授权与可交工时分别确认。金工件由两厂复产，手工饰面限量。主理人、器物和内容可以分开授权，同一份包价只确认一次。</p><div><a href="#offSource" data-offref="www.tongren.gov.cn/2025/0306/332459.shtml">依文集团</a><a href="#offSource" data-offref="www.popmart.com/sg/news/8fc736c6-32f6-4817-82d5-30f00875c940">泡泡玛特</a><a href="#offSource" data-offref="www.ikea.com/global/en/newsroom/social-responsibility/ikea-launches-mavinn-made-with-social-businesses-and-celebrating-traditional-craftsmanship-230511/">宜家</a></div></details>
+<div class="head"><div class="cap">非遗与百业　/　十个行业</div><h2>让非遗进入品牌的采购清单</h2><p>从客户已有的季度预算切入。箱包换绣面，成衣换盘扣，成熟规格和生产工序继续沿用。蔚然组织授权、试销和换季企划，争取全年品类委托。</p><div class="answerFine62"><span>经营判断</span><strong>先把一种成熟工艺做成品牌能反复采购的部件，再扩大产品线。</strong></div><nav class="wrTags wrLocal" aria-label="scale · 章节重点"><a href="#sectors">行业选型</a><a href="#deal">开发案例</a><a href="#mix53">组合孵化</a></nav></div><details class="use58"><summary>非遗进入成熟行业的最短路径</summary><p>用茶企旧罐改一片铭牌、用美妆品牌现成内芯试一款随身盒。先解决替换和适配，再决定哪个图样值得持续授权。</p><p>作者授权与可交工时分别确认。金工件由两厂复产，手工饰面限量。主理人、器物和内容可以分开授权，同一份包价只确认一次。</p><div><a href="#offSource" data-offref="www.tongren.gov.cn/2025/0306/332459.shtml">依文集团</a><a href="#offSource" data-offref="www.popmart.com/sg/news/8fc736c6-32f6-4817-82d5-30f00875c940">泡泡玛特</a><a href="#offSource" data-offref="www.ikea.com/global/en/newsroom/social-responsibility/ikea-launches-mavinn-made-with-social-businesses-and-celebrating-traditional-craftsmanship-230511/">宜家</a></div></details>
 <div id="sectors" class="choices"></div><div id="deal" class="deal" aria-live="polite"><noscript><figure class="shot"><figcaption>新中式服装　／　产品构想</figcaption></figure><div class="words"><span class="tag">拟邀　服装品牌商品总监</span><h3>服装连锁的季度配饰采购</h3><p><b>先试</b>按领型和面料开发盘扣、胸针、腰饰，先选三店试穿。</p><p><b>再谈</b>蔚然承接全年配饰企划、首发陈列和店员培训。每季按净售调整采购，滞销先改面再退场。</p><div class="pill">总部只按正式采购验收。原配件换款只认净变化。</div></div></noscript></div><div class="follow"><span>左右滑动切换行业</span><a id="toPilot" href="#agree">带入首季试营</a></div>
 <details class="more"><summary>五类独立服务机会</summary><div id="options"><noscript><div class="step"><i>01</i><div><h4>停产款备件</h4><p>核模具、商标许可和历史维保义务。保修期外的老客户可独立购买配件与维修。</p></div></div><div class="step"><i>02</i><div><h4>住客异地补配</h4><p>凭购买记录补一只杯或另买一块茶席。酒店已代付或已包含的物品不重复收费。</p></div></div><div class="step"><i>03</i><div><h4>工艺产能预约</h4><p>品牌为明确的独占工时和锁期权付费。可抵货款的预付只冲货款。</p></div></div><div class="step"><i>04</i><div><h4>婚摄与剧组租样</h4><p>权利人书面允许后按天出租，交接记录品相和损坏责任。押金单列。</p></div></div><div class="step"><i>05</i><div><h4>海外驻华开发</h4><p>海外团队只委托季度调研、材料筛选和样品验收时，可独立购买开发服务。</p></div></div></noscript></div><p class="tip">先找独立付款人。包内服务、押金和可抵货款的订金不另计。这五项暂未计入经营展望。</p></details>
 </div></section>
 <section id="network" class="pad" data-name="产业协作" data-desc="跨区域采购与履约分工"><div class="inner">
-<div class="head"><div class="cap">产业协作　/　跨区域交付</div><h2>在各地接单，<span class="readLine62">由沙湾统一交付</span></h2><p>海外买手确认到岸价和交期，蔚然组织双语签样和小批试产。当地门店反馈缺色、退换和实销，沙湾工厂据此改款补货。每笔订单由一名项目经理跟到底。</p><div class="answerFine62"><span>经营判断</span><strong>外地团队负责接单和售后，沙湾保留开发、打样和持续供货能力。</strong></div><div class="caseNote62" id="case62network"></div></div><details class="use58"><summary>先用现有项目找到买家，再决定是否落地</summary><p>拟以番禺宾馆接待采购团，东方博物馆把关出处，大理验证老师和工序，成都复测主播与货盘。每站递交下一位客户、一份签样或一份补单。</p><p>境外先由已有经销商负责交付和售后，核回款、滞销与地区权利。取得持续订单再评估共同运营或渠道收购，资本另立项。</p><div><a href="#offSource" data-offref="ie.mofcom.gov.cn/zhxx/art/2025/art_dfd5a6d5c810444cafe8bf9ecde4ccba.html">广交会</a><a href="#offSource" data-offref="hoshinoresorts.com/ja/hotels/kaibeppu/activities/14946/">星野集团 · 界 别府</a><a href="#offSource" data-offref="investor.pandoragroup.com/static-files/b5ac18eb-7d0f-4bdb-b5f2-c37fa4bd150e#page=10">潘多拉与中国经销商</a></div></details>
+<div class="head"><div class="cap">产业协作　/　跨区域交付</div><h2>在各地接单，<span class="readLine62">由沙湾统一交付</span></h2><p>海外买手确认到岸价和交期，蔚然组织双语签样和小批试产。当地门店反馈缺色、退换和实销，沙湾工厂据此改款补货。每笔订单由一名项目经理跟到底。</p><div class="answerFine62"><span>经营判断</span><strong>外地团队负责接单和售后，沙湾保留开发、打样和持续供货能力。</strong></div><nav class="wrTags wrLocal" aria-label="network · 章节重点"><a href="#routeTabs">城市协作</a><a href="#group57">经营能力</a><a href="#v58b">异地开店</a></nav><div class="caseNote62" id="case62network"></div></div><details class="use58"><summary>先用现有项目找到买家，再决定是否落地</summary><p>拟以番禺宾馆接待采购团，东方博物馆把关出处，大理验证老师和工序，成都复测主播与货盘。每站递交下一位客户、一份签样或一份补单。</p><p>境外先由已有经销商负责交付和售后，核回款、滞销与地区权利。取得持续订单再评估共同运营或渠道收购，资本另立项。</p><div><a href="#offSource" data-offref="ie.mofcom.gov.cn/zhxx/art/2025/art_dfd5a6d5c810444cafe8bf9ecde4ccba.html">广交会</a><a href="#offSource" data-offref="hoshinoresorts.com/ja/hotels/kaibeppu/activities/14946/">星野集团 · 界 别府</a><a href="#offSource" data-offref="investor.pandoragroup.com/static-files/b5ac18eb-7d0f-4bdb-b5f2-c37fa4bd150e#page=10">潘多拉与中国经销商</a></div></details>
 <div id="routeTabs" class="tabs"></div><div id="route"><noscript><div class="network"><figure class="shot"><figcaption>一组茶器，从番禺走进酒店客房</figcaption></figure><div class="routeList"><div class="node"><i></i><h4>番禺宾馆｜接采购任务</h4><p>拟邀商品负责人带客房耗用和住客反馈到场，确定试点门店和价带。</p></div><div class="node"><i></i><h4>东方博物馆、大理｜文化与材料</h4><p>核图样授权。拟在大理鹿野瓦屋试用织物，在三塔苑征集体验意见，蔚然协调陶瓷与五金配套。</p></div><div class="node"><i></i><h4>沙湾｜样品变订单</h4><p>数美确认器型版本，商户配货，工厂试产。钻汇云分店建档、仓检发货。</p></div><div class="node"><i></i><h4>酒店与住客｜两类复订</h4><p>酒店按消耗补货，住客可独立下单补配。蔚然拟用说唐·在地承接预约、元衡核对门店和样号。</p></div></div></div><div class="principle"><strong>后续采购机会</strong><p>扩到第二家酒店时，沿用合格件和包装，只更换授权图样。先确认新店的采购人和订单。</p></div></noscript></div>
 <small>各条合作路径均为拟议安排。场地、机构、授权、境外客户与系统接入均待逐项确认。</small>
 </div></section>
 <section id="moat" class="pad" data-name="长期经营价值" data-desc="检验异地复订、替代生产和业务交接">
-<div class="inner"><div class="head"><div class="cap">长期经营价值</div><h2>下一季，<span class="readLine62">谁还能把订单做下去</span></h2><p>钻汇留存经授权的客户档案、畅销款号和工艺标准。更换主播后看日销，换到第二家店看补单，换一家工厂看交付。交接智能体据此列出缺失凭证，接任人能独立履约后再扩张。</p><div class="answerFine62"><span>经营判断</span><strong>换人能续单、换厂能复做，客户和款式才有长期经营价值。</strong></div></div><details class="use58"><summary>把能力留下来，换人也能继续经营</summary><p>创作者入选后由商品、渠道及工厂负责人共同带教。每季保留原稿和许可、可复做规格、跨店销售及退换原因，所有数据按授权边界留存。</p><p>接手老品牌先接保修，再接补货。交接后原客户还能实付、库存能消化、关键团队能续留，才讨论品牌及渠道投资。</p><div><a href="#offSource" data-offref="www.popmart.com/sg/news/8fc736c6-32f6-4817-82d5-30f00875c940">泡泡玛特</a><a href="#offSource" data-offref="www.lvmhprize.com/fr/discover-the-prize">LVMH 青年设计师奖</a><a href="#offSource" data-offref="shoukei.smrj.go.jp/case/ca034.html">京都三木盛进堂</a></div></details>
+<div class="inner"><div class="head"><div class="cap">长期经营价值</div><h2>下一季，<span class="readLine62">谁还能把订单做下去</span></h2><p>钻汇留存经授权的客户档案、畅销款号和工艺标准。更换主播后看日销，换到第二家店看补单，换一家工厂看交付。交接智能体据此列出缺失凭证，接任人能独立履约后再扩张。</p><div class="answerFine62"><span>经营判断</span><strong>换人能续单、换厂能复做，客户和款式才有长期经营价值。</strong></div><nav class="wrTags wrLocal" aria-label="moat · 章节重点"><a href="#barrier46">交接测试</a><a href="#control46">老客去重</a><a href="#agreements">权责边界</a></nav></div><details class="use58"><summary>把能力留下来，换人也能继续经营</summary><p>创作者入选后由商品、渠道及工厂负责人共同带教。每季保留原稿和许可、可复做规格、跨店销售及退换原因，所有数据按授权边界留存。</p><p>接手老品牌先接保修，再接补货。交接后原客户还能实付、库存能消化、关键团队能续留，才讨论品牌及渠道投资。</p><div><a href="#offSource" data-offref="www.popmart.com/sg/news/8fc736c6-32f6-4817-82d5-30f00875c940">泡泡玛特</a><a href="#offSource" data-offref="www.lvmhprize.com/fr/discover-the-prize">LVMH 青年设计师奖</a><a href="#offSource" data-offref="shoukei.smrj.go.jp/case/ca034.html">京都三木盛进堂</a></div></details>
 <div class="stress46"><div class="chest46"><div class="caph46">四项经营连续性测试</div><div id="barrier46"><noscript><button type="button" data-opt="0" aria-pressed="false">换主播</button><button type="button" data-opt="1" aria-pressed="false">换工厂</button><button type="button" data-opt="2" aria-pressed="false">换城市</button><button type="button" data-opt="3" aria-pressed="false">换团队</button></noscript></div></div><div id="verdict46" aria-live="polite"><noscript><span class="eyebrow46">渠道验收</span><h3>更换主播后的日常净销</h3><p>原达人首发后，换主播、换普通营业日，给相近客群同样的价盘。记录自然询盘、去重新客、退货和实际回款。</p><div class="clause46"><b>下一季可复用</b><p>留存获许可的卖点素材、尺码问题和门店复购记录。下一季少花一次重复试错的费用。</p></div><div class="clause46"><b>未达标处置</b><p>若只有首发靠补贴成交，保留短期活动，暂不孵化。</p></div></noscript></div></div>
 <div class="principle"><strong>经营档案按季交付钻汇</strong><p>在授权范围内，蔚然按季导出采购联系人、样品版本、工艺许可、供应商报价及未结售后清单。原商户保留老客关系，作品权利按许可执行。</p></div>
 <details><summary>老客迁移与内部交易核对规则</summary><div id="control46"><noscript><div class="step"><i>01</i><div><h4>先留可比基线</h4><p>取试营前同店、同品类、同周期与相似未试门店，剔除闭店、节庆、临时补贴和价格变化。缺少可比信息，结果只叫观察值。</p></div></div><div class="step"><i>02</i><div><h4>老客与新客分开</h4><p>同一购买人原款保留只计原款，换新只计最终净成交，新增看价差。整单退回同时冲销旧款和新款，回收与退款分开核。</p></div></div><div class="step"><i>03</i><div><h4>一批货只认一次</h4><p>按采购母单、款号批次、交付明细和退款核对。门店转售用于验证动销，内部设计、加工和仓发不再加到全链销售。</p></div></div><div class="step"><i>04</i><div><h4>扩张暂停条件</h4><p>相近店铺轮换试营。若连续两轮没有改善净售、回款或复做效率，先停该项扩张，保留既有客户服务。</p></div></div></noscript></div></details>
 </div></section>
 <section id="stages" class="pad tint" data-name="五年蓝图" data-desc="一期做深沙湾，二期全国，三期全球"><div class="inner">
-<div class="head"><div class="cap">三至五年经营目标</div><h2>从沙湾试销<span class="readLine62">到全国复订、海外供货</span></h2><p>前三年用跨店补货争取年度委托，选出能持续复订的角色与常销系列。第四、五年向其他城市输出展陈、短剧和货盘，再按海外买手的实单安排供货。</p><div class="answerFine62"><span>经营判断</span><strong>用首笔实收验证需求，用第二家店的净收益决定扩张。</strong></div></div><div id="timeHomeFine62"><div class="fBox62" id="goYears62"><div class="fineTag62">五年经营路径　/　按年查验</div><h3>下一步投在哪里，取决于哪一笔订单</h3><div id="yearsFine62" role="group" aria-label="五年经营进程"></div><div id="yearCard62" aria-live="polite"></div></div></div><details class="use58"><summary>全国复制看两条不同的证据</summary><p>第一年在沙湾取得真实复购。第二至第三年，一条看采购总部向不同门店连续下单，一条看直营样店换店长后仍能盈利。</p><p>第四至第五年优先复制经营者已回本、具备带教人员的门店。海外按实际买断、跨季补货与当地售后逐级推进。只有真实跨区需求才能新增仓点。</p><div><a href="#offSource" data-offref="www.sec.gov/Archives/edgar/data/1815846/000141057825000858/mnso-20241231x20f.htm">名创优品</a><a href="#offSource" data-offref="biz.dominos.com/about-us/franchising/">Domino’s</a><a href="#offSource" data-offref="www1.hkexnews.hk/listedco/listconews/sehk/2025/0424/2025042400910_c.pdf">周大福</a></div></details><details id="what52"><summary>三个阶段的经营任务与扩展条件</summary><div id="program52" class="tab46"></div><div id="programView52" class="board46"></div></details>
+<div class="head"><div class="cap">三至五年经营目标</div><h2>从沙湾试销<span class="readLine62">到全国复订、海外供货</span></h2><p>前三年用跨店补货争取年度委托，选出能持续复订的角色与常销系列。第四、五年向其他城市输出展陈、短剧和货盘，再按海外买手的实单安排供货。</p><div class="answerFine62"><span>经营判断</span><strong>用首笔实收验证需求，用第二家店的净收益决定扩张。</strong></div><nav class="wrTags wrLocal" aria-label="stages · 章节重点"><a href="#goYears62">逐年查验</a><a href="#what52">扩张条件</a><a href="#basis51">分年测算</a></nav></div><div id="timeHomeFine62"><div class="fBox62" id="goYears62"><div class="fineTag62">五年经营路径　/　按年查验</div><h3>下一步投在哪里，取决于哪一笔订单</h3><div id="yearsFine62" role="group" aria-label="五年经营进程"></div><div id="yearCard62" aria-live="polite"></div></div></div><details class="use58"><summary>全国复制看两条不同的证据</summary><p>第一年在沙湾取得真实复购。第二至第三年，一条看采购总部向不同门店连续下单，一条看直营样店换店长后仍能盈利。</p><p>第四至第五年优先复制经营者已回本、具备带教人员的门店。海外按实际买断、跨季补货与当地售后逐级推进。只有真实跨区需求才能新增仓点。</p><div><a href="#offSource" data-offref="www.sec.gov/Archives/edgar/data/1815846/000141057825000858/mnso-20241231x20f.htm">名创优品</a><a href="#offSource" data-offref="biz.dominos.com/about-us/franchising/">Domino’s</a><a href="#offSource" data-offref="www1.hkexnews.hk/listedco/listconews/sehk/2025/0424/2025042400910_c.pdf">周大福</a></div></details><details id="what52"><summary>三个阶段的经营任务与扩展条件</summary><div id="program52" class="tab46"></div><div id="programView52" class="board46"></div></details>
 <div class="horizon"><div id="yearOpts"></div><div id="horizonBody" aria-live="polite"><noscript><div><svg class="netchart" viewBox="0 0 360 208" role="img" aria-label="沙湾与原创、商户和市场的拟议连接，金线为当前阶段重点"><g fill="none"><path class="lit" d="M180 102C100 102 180 35 47 35"/><path class="lit" d="M180 102C100 102 180 101 47 101"/><path class="lit" d="M180 102C100 102 180 167 47 167"/><path class="lit" d="M180 102C260 102 180 24 313 24"/><path class="lit" d="M180 102C260 102 180 77 313 77"/><path class="lit" d="M180 102C260 102 180 129 313 129"/><path class="" d="M180 102C260 102 180 181 313 181"/></g><circle cx="180" cy="102" r="44"/><circle cx="180" cy="102" r="39"/><text x="180" y="96">沙湾</text><text x="180" y="116" class="mini">元衡协同</text><g opacity="1"><rect x="4" y="18" width="86" height="34" rx="17"/><text x="47" y="40">原创工坊</text></g><g opacity="1"><rect x="4" y="84" width="86" height="34" rx="17"/><text x="47" y="106">商户工厂</text></g><g opacity="1"><rect x="4" y="150" width="86" height="34" rx="17"/><text x="47" y="172">采购团队</text></g><g opacity="1"><rect x="270" y="7" width="86" height="34" rx="17"/><text x="313" y="29">合作门店</text></g><g opacity="1"><rect x="270" y="60" width="86" height="34" rx="17"/><text x="313" y="82">区域两地</text></g><g opacity="1"><rect x="270" y="112" width="86" height="34" rx="17"/><text x="313" y="134">海外买手</text></g><g opacity="0.46"><rect x="270" y="164" width="86" height="34" rx="17"/><text x="313" y="186">品牌网络</text></g></svg><small>金线为本阶段重点　·　阶段可随经营结果调整</small></div><div><h3>以跨店复订争取年度委托</h3><p>沙湾保持研发、货盘与履约总负责，两地贡献复订。海外从首个季度开发任务起步，争取独立采购单。</p><p>留下可续期的品类委托、可复做工艺库、自有系列和异地销售网络。换人换店仍能交付，才继续拓城。</p><div class="yhtip">元衡　/　以品类查净售、回款、授权到期及产能冲突。</div></div></noscript></div></div>
 <details><summary>商品、服务与场地收入</summary><p>第一层是可复订的商品。蔚然经营自有系列，承接品牌按季供货，老客户可以单买新配件。第二层是客户单独委托的工作，按实付采购服务、原创授权、市场试验或托管任务验收。第三层是外部团队愿意长期购买的展陈、驻采空间与工坊体验。</p><p>一笔供货只记一次，包在货价里的设计和履约不另算。元衡先用减少错发、缩短改样时间和帮助复订证明价值。独立软件服务有外部验收与续费后再纳入。</p></details><details><summary>沙湾五项常年经营能力</summary><div id="centres"></div></details><div class="suptitle">分期实施安排</div>
 <div class="phaseTabs" id="phaseTabs"></div><div id="phase"><noscript><div class="phasebody"><div class="panelimg"><h3>海外买手续订与在华采购</h3><p>海外接单从沙湾起步。进口商、设计师与当地零售商先试销，验证外币回款、授权边界和售后，再谈固定团队。</p></div><div class="rows"><div class="step"><i>01</i><div><h4>订单出海　｜　代理试销</h4><p>首批按双语规格验收，谈清到岸价、货损与退件责任。当地伙伴提供平日售罄和补货记录。</p></div></div><div class="step"><i>02</i><div><h4>品牌出海　｜　季度委托</h4><p>蔚然承担在华开发、沙湾交付和系列更新。限定区域和渠道独家必须有复订任务与到期安排。</p></div></div><div class="step"><i>03</i><div><h4>当地经营　｜　成熟再落点</h4><p>复订可覆盖常驻成本，具备本地收款、售后与经营团队后，再设点、共创品牌或评估并购。</p></div></div></div></div><p class="gate"><b>阶段交付</b>形成可持续的海外客户和区域经营能力。新增常驻投入与收购另审，国内订单和工厂交付持续运行。</p></noscript></div>
 <div class="principle"><strong>收并购的评估条件</strong><p>优先看握有稳定订单的渠道商与采购公司，其次看有老客的品牌、难替代的工艺、设计团队和关键产能。普通产能先合作。先托管验证客户留存和现金回收，核心客户无法续约、授权不能转移就停止。投资单独筹资、单独决策。</p></div><div class="jump"><a href="#terms">试排合作资源</a><a href="#results">查看五年经营展望</a></div>
 </div></section>
 <section id="terms" class="pad" data-name="合作机制" data-desc="经营授权、审批和退出"><div class="inner">
-<div class="head"><div class="cap">合作机制</div><h2>日常经营交给蔚然，<span class="readLine62">重大事项由钻汇审批</span></h2><p>智能体按授权读取业务凭证，生成工作单。蔚然核准日常执行，钻汇保留客户、资产及重大事项审批权。馆藏影像、角色、商品与海外用途分别授权。</p><div class="answerFine62"><span>经营判断</span><strong>钻汇保留重大事项审批权。授权终止时，客户、样册和未结订单逐项交接。</strong></div></div><details class="use58"><summary>资本按经营结果进入</summary><p>经营资金用于签样、交付和正常回款。授权、专项投资、民营企业联投、产业基金、接班并购，逐项核对独立出资与风控条件。</p><p>先取得经营委托，再核客户是否随业务保留。投资前写明关键人员、权利转移和终止安排。投后前百日先稳住客户及售后，再整合系统、供应与门店。</p><div><a href="#offSource" data-offref="www.lvmhprize.com/fr/discover-the-prize">LVMH 青年设计师奖</a><a href="#offSource" data-offref="shoukei.smrj.go.jp/case/ca034.html">京都三木盛进堂</a><a href="#offSource" data-offref="marriott.gcs-web.com/node/32966">万豪与 City Express</a></div></details>
+<div class="head"><div class="cap">合作机制</div><h2>日常经营交给蔚然，<span class="readLine62">重大事项由钻汇审批</span></h2><p>智能体按授权读取业务凭证，生成工作单。蔚然核准日常执行，钻汇保留客户、资产及重大事项审批权。馆藏影像、角色、商品与海外用途分别授权。</p><div class="answerFine62"><span>经营判断</span><strong>钻汇保留重大事项审批权。授权终止时，客户、样册和未结订单逐项交接。</strong></div><nav class="wrTags wrLocal" aria-label="terms · 章节重点"><a href="#arms">试排资源</a><a href="#agreements">经营授权</a><a href="#agenda">会谈记录</a></nav></div><details class="use58"><summary>资本按经营结果进入</summary><p>经营资金用于签样、交付和正常回款。授权、专项投资、民营企业联投、产业基金、接班并购，逐项核对独立出资与风控条件。</p><p>先取得经营委托，再核客户是否随业务保留。投资前写明关键人员、权利转移和终止安排。投后前百日先稳住客户及售后，再整合系统、供应与门店。</p><div><a href="#offSource" data-offref="www.lvmhprize.com/fr/discover-the-prize">LVMH 青年设计师奖</a><a href="#offSource" data-offref="shoukei.smrj.go.jp/case/ca034.html">京都三木盛进堂</a><a href="#offSource" data-offref="marriott.gcs-web.com/node/32966">万豪与 City Express</a></div></details>
 <div class="engine"><div class="suptitle">首批可用资源　/　拟议范围</div><div id="arms"><noscript><button data-arm="0" aria-pressed="false"><b>采购负责人</b><span>有权确认价带、试店和开发任务</span></button><button data-arm="1" aria-pressed="false"><b>场地与商户</b><span>有可用时段与授权货盘</span></button><button data-arm="2" aria-pressed="false"><b>数美与工厂</b><span>可打样，主备厂可复做</span></button><button data-arm="3" aria-pressed="false"><b>钻汇云</b><span>可组货、质检、分店发货</span></button><button data-arm="4" aria-pressed="false"><b>门店与渠道</b><span>可试卖并核实补单</span></button><button data-arm="5" aria-pressed="false"><b>元衡试接</b><span>可取得许可范围的经营凭证</span></button></noscript></div><div id="nextMove" aria-live="polite"></div><p class="tip">仅推演可启动的工作，不代表资源已授权。下方经营纪要可带入这一组讨论条件。</p></div>
 <div class="twins"><div><span class="cap">蔚然职责</span><h3>提交团队和经营计划</h3><p>进场前提交经营总经理及核心岗位名单、同类项目可核验记录和首季预算。进场后每周处理交付异常，按月提交利润、库存及未来十三周资金安排。</p></div>
 <div><span class="cap">钻汇权限</span><h3>审批投入，核验经营结果</h3><p>指定交接负责人，确认客户保护名单、资产和数据权限。钻汇可按单查验合同、收款及库存记录，发现重大异常可按约暂停投入、缩减授权或收回经营权。</p></div></div>
@@ -3770,14 +3934,14 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 <div class="z50" id="hall50">
 <div class="cap">联合经营　/　五年展望</div>
 <h2>五年经营测算与资金安排</h2>
-<p>先看项目公司经营结果，再看钻汇系收益和全产业带动。全链成交按实付扣退，同一批货只计一次。短剧、手办与授权沿用现有业务分类，未签项目不额外增加测算。</p><div class="answerFine62"><span>经营判断</span><strong>全链利润包含各经营主体的贡献。钻汇三家扩展收益单列，资金峰值另核。</strong></div><p id="original52" class="zsmall"></p>
+<p>先看项目公司经营结果，再看钻汇系收益和全产业带动。全链成交按实付扣退，同一批货只计一次。短剧、手办与授权沿用现有业务分类，未签项目不额外增加测算。</p><div class="answerFine62"><span>经营判断</span><strong>全链利润包含各经营主体的贡献。钻汇三家扩展收益单列，资金峰值另核。</strong></div><nav class="wrTags wrLocal" aria-label="results · 章节重点"><a href="#opLedgerSW">项目利润</a><a href="#cashTable62">资金月表</a><a href="#challenge52">压力测试</a></nav><p id="original52" class="zsmall"></p>
 <nav class="vPaths" aria-label="测算索引"><span class="vPathTitle">测算索引</span><a href="#scope51">经营主体</a><a href="#zhValue">钻汇收益</a><a href="#valueSW">产业带动</a><a href="#finance51">资金需求</a><a href="#orders53">订单来源</a><a href="#agree">提请审议</a></nav><div class="scope51" id="scope51">
 <a href="#zhValue" id="zhJump"><div><b>钻汇系 · 经营收益与资产价值</b><span id="zhJumpStat"><noscript>基础经营税后 6,004.74 万元　·　协同经营税后 8,558.84 万元</noscript></span></div><i>↓</i></a><div id="scenario51" class="zbar" role="group" aria-label="后四年市场拓展节奏"></div>
 <div class="zbar" id="scopeSW" aria-label="经营主体"></div>
 <div class="zbar" id="periodSW" aria-label="经营年度"></div>
 <div class="zpanel" id="head51" aria-live="polite"><noscript><div class="zut"><span>项目统筹 · 全产业</span><em>前五年累计 · 亿元</em></div><div class="znum"><div><span>对外成交</span><b>141.90</b></div><div><span>全链税后</span><b>14.48</b></div><div><span>五账经营现金</span><b>7.64</b></div></div><div class="zend">建议 / 计划条件　·　测算至第 3 批<br>蔚然两账合计用款峰值 6,198 万元，含 500 万元安全垫。</div></noscript></div>
 <div id="drivers52" class="basis52"><noscript><p class="zsmall">全产业对外成交按最终交付扣退。税后含商户、工厂、加盟商等。现金只汇总项目公司、蔚然独立业务及钻汇系三家。</p></noscript></div>
-<div id="vizHome62"><div id="reportViz62"></div></div><div id="traceHomeFine62"><details class="boxFine62" id="drill62"><summary>从经营结果查回原业务与测算依据</summary><div class="drillFineBody62"><div id="drillTabs62" role="group" aria-label="按经营结果反查"></div><h4 id="drillTitle62"></h4><p id="drillNote62"></p><div id="sourceList62"></div></div></details></div>
+<div id="vizHome62"><div id="reportViz62"></div></div><div id="traceHomeFine62"><details class="boxFine62" id="drill62"><summary>从经营结果查回原业务与测算依据</summary><div class="drillFineBody62"><div id="drillTabs62" role="group" aria-label="按经营结果反查"></div><h4 id="drillTitle62"></h4><p id="drillNote62"></p><div id="sourceList62"></div><nav class="wrTags " aria-label="其他查验入口"><a href="#opLedgerSW">结算与利润</a><a href="#cashTable62">每月资金</a></nav></div></details></div>
 <div class="row51"><div class="zbar" id="basis51" role="group" aria-label="统计口径"></div><span id="tableUnitSW">单位　亿元</span></div>
 <div class="hintRow62">点选年份，查看当期明细</div><div id="years51"><noscript><div class="zrow zh"><span>累计</span><span>对外成交</span><span>全链税后</span><span>五账现金</span></div><button type="button" class="zrow rbar51" data-i52="0" aria-pressed="false"><span>首年</span><span>8.52</span><span>0.65</span><span>0.07</span><i aria-hidden="true" style="width:5.883480865051338%"></i></button><button type="button" class="zrow rbar51" data-i52="1" aria-pressed="false"><span>前二年</span><span>27.04</span><span>2.36</span><span>0.81</span><i aria-hidden="true" style="width:18.677322075227885%"></i></button><button type="button" class="zrow rbar51" data-i52="2" aria-pressed="false"><span>前三年</span><span>55.72</span><span>5.19</span><span>2.11</span><i aria-hidden="true" style="width:38.483436484215346%"></i></button><button type="button" class="zrow rbar51" data-i52="3" aria-pressed="false"><span>前四年</span><span>94.19</span><span>9.24</span><span>4.41</span><i aria-hidden="true" style="width:65.05006155383835%"></i></button><button type="button" class="zrow rbar51" data-i52="4" aria-pressed="true"><span>前五年</span><span>141.90</span><span>14.48</span><span>7.64</span><i aria-hidden="true" style="width:97.99999999999999%"></i></button></noscript></div>
 <details id="opLedgerSW"><summary>项目公司七项结算与全链利润核对</summary><div id="opDetailSW"><noscript><p>前五年累计　·　万元</p><div class="zrow zh"><span>业务</span><span>结算流水</span><span>税后</span><span>经营现金</span></div><div class="zrow"><span>原有经营项目</span><span>183,574.2</span><span>21,381</span><span>20,109.5</span></div><div class="zrow"><span>商品与专项服务拓展</span><span>71,365.7</span><span>11,869.3</span><span>11,449.4</span></div><div class="zrow"><span>渠道运营与品牌孵化</span><span>22,571.1</span><span>5,368.7</span><span>2,959.6</span></div><div class="zrow"><span>品类经营与跨业开发</span><span>82,553.7</span><span>6,129.6</span><span>4,426.4</span></div><div class="zrow"><span>漫剧、品牌及其订单</span><span>106,101.8</span><span>10,112.5</span><span>6,678.8</span></div><div class="zrow"><span>联合经营与直营业务</span><span>65,549.3</span><span>12,987.1</span><span>9,383.4</span></div><div class="zrow"><span>园区运营专项</span><span>49,637.8</span><span>3,591.2</span><span>3,554.7</span></div><div class="zrow"><span>项目公司</span><span>581,353.7</span><span>71,439.4</span><span>58,561.8</span></div><p>原有业务沿用主体账。新增运营合同拟由项目公司承接，合作货主与加盟商的利润单列。结算流水含按合同取得的服务款及内部履约结算，不能与对外成交相加，也不等同于到账金额。最终营业收入须按合同及实际履约确认。</p><div class="fold51"><span>项目公司税后</span><b>7.14 亿元</b></div><div class="fold51"><span>钻汇系三家税后</span><b>6,004.7 万元</b></div><div class="fold51"><span>蔚然独立业务税后</span><b>1.20 亿元</b></div><div class="fold51"><span>商户、工厂及其他参与方税后</span><b>5.53 亿元</b></div><div class="fold51"><span>合计 · 全链税后</span><b>14.48 亿元</b></div><p>经营现金按主体余额变化加回各自设备及押金支出。项目公司 5.86 亿元、钻汇系三家 6,741.2 万元、蔚然独立业务 1.11 亿元。五账合计 7.64 亿元。上游独立企业未纳入五账现金。</p></noscript></div></details>
@@ -3830,7 +3994,7 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 </div>
 
 <div id="path51"><noscript><div class="zstory"><b>第五年 · 经营重点</b><p>按海外实销分色补货，优先续做有利润、回款稳的系列。</p><small>当年全产业成交 47.71 亿元，五账经营现金流 3.23 亿元。扩展前核对异地店净销、工时和应收。</small></div></noscript></div>
-<div class="zline" id="finance51"><noscript><strong>蔚然运营额度 7,000 万元</strong>五年内第 8 月用款最高 6,198 万元。若回款晚 15 天，资金缺口 428 万元，先缓开新柜和专版备货，落实预付或缩单后再签约。<br>前 8 个月先用现有渠道试样，第 9 个月起分批扩展。商户和工厂的存货、账期及周转另核。</noscript></div><div class="yhCash62"><b>资金智能体　·　审批建议</b><span id="yhFinance62"></span><a href="#pace62">回到总控　›</a></div><button id="offTry" type="button">保存本次试算与五年明细</button><div id="financeBar58"  class="house57"></div><div id="orders53" class="story53"><div class="cap">经营构成　/　当前情景</div>
+<div class="zline" id="finance51"><noscript><strong>蔚然运营额度 7,000 万元</strong>五年内第 8 月用款最高 6,198 万元。若回款晚 15 天，资金缺口 428 万元，先缓开新柜和专版备货，落实预付或缩单后再签约。<br>前 8 个月先用现有渠道试样，第 9 个月起分批扩展。商户和工厂的存货、账期及周转另核。</noscript></div><div class="yhCash62"><b>资金智能体　·　审批建议</b><span id="yhFinance62"></span><a href="#pace62">回到总控　›</a></div><button id="offTry" type="button">保存本次试算与五年明细</button><div id="financeBar58"  class="house57"></div><nav class="wrTags " aria-label="资金明细"><a href="#cashTable62">看 60 个月用款</a><a href="#challenge52">压力测试</a></nav><div id="orders53" class="story53"><div class="cap">经营构成　/　当前情景</div>
 <div id="bridge53"><noscript><h4>前五年累计 · 产业经营</h4><div class="fold51"><span>十二类付费业务</span><b>3.04 亿元</b></div><div class="fold51"><span>五类年度经营</span><b>3.00 亿元</b></div><div class="fold51"><span>补交与升级差价</span><b>2.07 亿元</b></div><div class="fold51"><span>漫剧内容与品牌</span><b>8.95 亿元</b></div><div class="fold51"><span>产业带单</span><b>1.80 亿元</b></div><p class="zsmall">五类小计已并入整体成交。补交只接已确认需求，升级只计实收差价。产业带单含矩阵签收与独立跨品采购。原合同引流仅登记来源。</p></noscript></div>
 <details id="funnel53"><summary>八个客源与九类孵化业务逐项看</summary>
 <div id="time53" class="b53 three53"></div>
@@ -3852,9 +4016,18 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 <details class="zdet"><summary>七类商品的经营任务</summary>
 <div class="zbar yrs51" id="switch51" role="group" aria-label="年度"></div>
 <div class="hintRow62">点选品类，查看成交构成</div><div id="rows51"></div><div id="line51" class="zstory"></div></details>
+<details class="zdet" id="cashTable62"><summary>五年逐月用款与回款压力</summary>
+ <div class="wrCash">
+ <p>项目公司与蔚然独立业务合计，含 500 万元安全垫。金额单位为万元。三种回款情景分别测算，点峰值可查看对应年度。</p>
+ <div id="monthPeek62"></div>
+ <div id="monthEntry62"><div id="monthYear62" class="wrTabs" role="group" aria-label="按年查看运营资金占用"></div>
+ <div id="monthMonth62" aria-live="polite"></div><div id="monthGrid62"></div></div>
+ <small>底色标出各情景的全期峰值，超额另注。资金占用与税后利润分开看。商户和工厂自行承担的备货周转另核。</small>
+ <nav class="wrTags"><a href="#money58">分批投入计划</a><a href="#challenge52">测需求变化</a><a href="#offTry">保存试算</a></nav>
+ </div></details>
 <details class="zdet" id="challenge52"><summary>采购、渠道或回款未达计划</summary>
 <div id="stress51"></div><div class="zbar" id="risk52" role="group" aria-label="经营条件复核"></div>
-<div id="riskResult52" aria-live="polite"><noscript><div class="zlabel51">当前情景 · 用款条件</div><div class="fold51"><span>正常回款</span><b>6,198 万元 · 第 8 月</b></div><div class="fold51"><span>晚 15 天</span><b>7,428 万元 · 第 17 月</b></div><div class="fold51"><span>晚 30 天</span><b>9,719 万元 · 第 44 月</b></div><div class="fold51"><span>五账同月峰值</span><b>7,163 万元</b></div><div class="fold51"><span>常规货盘库存需求</span><b>3,420 万元</b></div><div class="fold51"><span>常规货主周转需求</span><b>1,908 万元</b></div><p class="zsmall">后两项为常规货盘独立条件。漫剧新增供货按先付与次月结算，供应商可承接额度另核。优先核对可用库存和供货账期。收款延迟时先保已收订金的合同。</p></noscript></div></details>
+<div id="riskResult52" aria-live="polite"><noscript><div class="zlabel51">当前情景 · 用款条件</div><div class="fold51"><span>正常回款</span><b>6,198 万元 · 第 8 月</b></div><div class="fold51"><span>晚 15 天</span><b>7,428 万元 · 第 17 月</b></div><div class="fold51"><span>晚 30 天</span><b>9,719 万元 · 第 44 月</b></div><div class="fold51"><span>五账同月峰值</span><b>7,163 万元</b></div><div class="fold51"><span>常规货盘库存需求</span><b>3,420 万元</b></div><div class="fold51"><span>常规货主周转需求</span><b>1,908 万元</b></div><p class="zsmall">后两项为常规货盘独立条件。漫剧新增供货按先付与次月结算，供应商可承接额度另核。优先核对可用库存和供货账期。收款延迟时先保已收订金的合同。</p></noscript></div><nav class="wrTags " aria-label="资金压力条件"><a href="#cashTable62">看资金月表</a><a href="#control46">退换与抵扣</a><a href="#money58">分批资金</a></nav></details>
 </div>
 
 
@@ -3904,7 +4077,7 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 <a class="return47" href="#agree">审议首季试营　→</a>
 </div></section>
 <section class="pad" id="agree" data-name="提请审议" data-desc="明确经营授权、资源交接与验收日"><div class="inner">
-<div class="head"><div class="cap">提请审议</div><h2>首季试营，提请确认三件事</h2><p>建议先试营 13 周。按实付复订、交付质量和回款决定是否放量。</p><div class="answerFine62"><span>经营判断</span><strong>首季以真实订单试营，到第 13 周再决定哪些业务继续投入。</strong></div></div><div id="decisionHomeFine62"><div class="fBox62" id="decisionsFine62"><div class="fineTag62">本次拟议事项　/　首季授权</div><div id="goDecide62" role="group" aria-label="拟议事项"></div><div class="commitLine62"><span>勾选仅记录已讨论事项。首季预算、授权范围和验收日须另行确认。</span><button type="button" id="reviewFine62">填写会谈纪要　↗</button></div></div></div><div id="contract57" class="house57"></div><div id="gateList52"></div>
+<div class="head"><div class="cap">提请审议</div><h2>首季试营，提请确认三件事</h2><p>建议先试营 13 周。按实付复订、交付质量和回款决定是否放量。</p><div class="answerFine62"><span>经营判断</span><strong>首季以真实订单试营，到第 13 周再决定哪些业务继续投入。</strong></div><nav class="wrTags wrLocal" aria-label="agree · 章节重点"><a href="#pilotName">试营日程</a><a href="#agenda">核对纪要</a><a href="#terms">授权边界</a></nav></div><div id="decisionHomeFine62"><div class="fBox62" id="decisionsFine62"><div class="fineTag62">本次拟议事项　/　首季授权</div><div id="goDecide62" role="group" aria-label="拟议事项"></div><div class="commitLine62"><span>勾选仅记录已讨论事项。首季预算、授权范围和验收日须另行确认。</span><button type="button" id="reviewFine62">填写会谈纪要　↗</button></div></div></div><div id="contract57" class="house57"></div><div id="gateList52"></div>
 <div class="linkbox"><a href="#terms">核对授权与资源</a><span id="armed"></span></div><div id="extension" class="extension" hidden></div><div id="yhMemo62" hidden><h4>元衡核验任务</h4><div id="yhLines62"></div><a href="#pace62">继续安排　›</a></div><details class="owner46"><summary>选填 · 元衡核验任务</summary><div id="toDo46"></div><small>仅记录待办事项。</small></details><div class="meeting">
 <div><div id="agenda"></div><p class="tip">勾选表示已讨论。离开前请保存纪要。</p></div>
 <div class="memo"><div class="cap">首季试营日程</div><h3 id="pilotName">首季试营安排</h3><div id="schedule"><noscript><div class="step"><i>01</i><div><h4>第 1—4 周　交接与启动</h4><p>核清唐卡原作、非标珠玉及非遗配饰的来源、授权和底价。邀买手带缺款表到园，洽谈古镇街铺和长隆周边酒店试营。</p></div></div><div class="step"><i>02</i><div><h4>第 5—8 周　经营与交付</h4><p>达人直播拓客，自播与店播接日销。园区举办首发展和婚嫁试戴日，私域按款号跟进。数美协助改样，钻汇云组织同规格报价。</p></div></div><div class="step"><i>03</i><div><h4>第 9—13 周　验收与放量</h4><p>核到园净实付、直播退货、私域第二单与跨店补单。换人、换厂试交，核到期货款和工位利润。达标业务分批扩场。</p></div></div></noscript></div><p class="memoBoundary">蔚然按月报告，钻汇按季验收。整改后仍未达标，可按约收回授权。开馆、境外设点和收购另行审议。</p><div class="act"><button class="btn" id="preview">预览纪要</button><button class="btn blank" id="saveNote">保存纪要</button></div></div>
@@ -3912,13 +4085,18 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 </div></section>
 </main>
 <footer><div class="inner"><div class="brand"><svg viewBox="0 0 42 42" fill="none" aria-hidden="true"><rect x="2" y="2" width="38" height="38" rx="4.7" fill="#a03224"/><path d="M8 17V8h9m8 0h9v9m0 8v9h-9m-8 0H8v-9M6.5 21 21 6.5 35.5 21 21 35.5Zm5 0 9.5-9.5 9.5 9.5-9.5 9.5Z" stroke="#fff4dc" stroke-width="1.35" stroke-linejoin="round"/><circle cx="21" cy="21" r="3.3" fill="#ffe9bf"/></svg>钻汇<i>×</i>蔚然</div><div class="act"><button id="saveFront">保存离线版</button></div></div></footer>
-<nav class="dock" aria-label="章节切换"><div><button id="pinBack62" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4 3 8l4.5 4M4 8h8.4a4.2 4.2 0 0 1 0 8.4H10"/></svg>返回原位</button><a id="back" href="#home" aria-label="上一章节">上章</a><button id="navOpen2"><span id="current">01 / 15</span><strong id="here">合作愿景</strong></button><a id="next" href="#why">下一章</a></div></nav>
-<dialog id="menu"><div class="dialog-top"><b>提案目录</b><button data-close="menu" aria-label="关闭目录">关闭 ×</button></div><button id="fromMenu62" type="button">董事长全屏演示</button><div class="tour"><button id="quick">董事长汇报 · 9 项</button><button id="all">完整经营 · 15 章</button></div><div class="cnLinks"><a href="#drama54">短剧与手办</a><a href="#city60">园区经营</a><a href="#direction62">短中长期</a><a href="#group57">六大能力</a><a href="#zhValue">钻汇收益</a><a href="#results">五年测算</a></div><div id="chairList62"></div><div id="menuItems"></div></dialog>
+<nav class="dock" aria-label="章节切换"><div><button id="pinBack62" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4 3 8l4.5 4M4 8h8.4a4.2 4.2 0 0 1 0 8.4H10"/></svg>返回原位</button><a id="back" href="#home" aria-label="上一章节">上章</a><button id="navOpen2"><span id="current">01 / 15</span><span class="wrMenuBtn">目录</span><strong id="here">合作愿景</strong></button><a id="next" href="#why">下一章</a></div></nav>
+<dialog id="menu"><div class="dialog-top"><b>提案目录</b><button data-close="menu" aria-label="关闭目录">关闭 ×</button></div><div class="wrPosition" id="whereAm62"></div><button id="fromMenu62" type="button">董事长全屏演示</button><div class="wrFind">
+ <div class="wrSearch"><label for="find62">查找</label><input type="search" id="find62" autocomplete="off" placeholder="搜收益、现金、试款、加盟…" enterkeyhint="search"><button id="clearFind62" hidden type="button">清空</button></div>
+ <div id="findMatches62" aria-live="polite" hidden></div>
+ <nav id="askLinks62" class="wrTags" aria-label="常看内容"><a href="#ownLens62">钻汇回报</a><a href="#buyLab62">顾客自购</a><a href="#cashTable62">资金月表</a><a href="#opLedgerSW">项目利润</a><a href="#supplyY62">补单演示</a><a href="#decision62">三项审议</a></nav>
+</div>
+<div class="tour"><button id="quick">董事长汇报 · 9 项</button><button id="all">完整经营 · 15 章</button></div><div class="cnLinks"><a href="#drama54">短剧与手办</a><a href="#city60">园区经营</a><a href="#direction62">短中长期</a><a href="#group57">六大能力</a><a href="#zhValue">钻汇收益</a><a href="#results">五年测算</a></div><div id="chairList62"></div><div id="menuItems"></div></dialog>
 <dialog id="slip46"><div class="dialog-top"><b>元衡工作单 · 模拟</b><button data-close="slip46">关闭 ×</button></div><div id="paper46"></div><a id="useTask46" class="finish" href="#agree">把待办带入纪要</a></dialog><dialog id="notes"><div class="dialog-top"><b>经营纪要 · 讨论稿</b><button data-close="notes">关闭 ×</button></div><pre id="memoText"></pre><div class="act"><button class="btn" id="copy">复制文字</button><button id="saveNote2" class="btn blank">保存文本</button></div></dialog>
 <dialog id="offDialog" aria-labelledby="offTitle">
 <div class="dialog-top"><b id="offTitle">保存与转发</b><button data-close="offDialog" aria-label="关闭">关闭 ×</button></div>
 <div class="offBody">
-<div id="wxShareBox"><button type="button" id="wxCopy">复制完整方案链接</button><input type="text" readonly id="wxAddress" aria-label="完整方案地址"><div id="wxNote">微信内可点右上角发送给朋友。此链接从首页打开，不含个人试算和会议记录。</div></div><p class="offKicker">另存离线文件</p>
+<div id="wxShareBox"><div class="wrTabs" id="shareWays62" role="group" aria-label="分享打开位置"><button type="button" data-target="0">董事长汇报</button><button type="button" data-target="1">完整经营</button><button type="button" data-target="2" id="toHere62">当前章节</button></div><button type="button" id="wxCopy">复制完整方案链接</button><input type="text" readonly id="wxAddress" aria-label="完整方案地址"><div id="wxNote">微信内可点右上角发送给朋友。此链接从首页打开，不含个人试算和会议记录。</div></div><p class="offKicker">另存离线文件</p>
 <div id="offKinds" role="group" aria-label="选择文件内容"><button data-kind="0">完整方案</button><button data-kind="1">园区经营</button><button data-kind="2">本次试算</button></div>
 <div class="offCard"><strong id="offName"></strong><p id="offHelp"></p><div id="offNumbers"></div></div>
 <div class="offActions"><button id="offSave">保存 HTML 文件</button><button id="offShare" hidden>系统分享</button></div>
@@ -4770,7 +4948,7 @@ $('quick').onclick=()=>{let dest=keypath.includes(current)?current:(keypath.find
 $('all').onclick=()=>{let dest=current;mode(false);$('menu').close();sections[dest].scrollIntoView?.();info('已切换为完整方案')}
 $('start').onclick=()=>{mode(false)}
 $('all').setAttribute('aria-pressed','true')
-document.querySelectorAll('.cnLinks a').forEach(a=>a.onclick=()=>{mode(false);$('menu').close()})
+
 
 let current=-1,waiting=false
 function showNav(){
@@ -7341,11 +7519,11 @@ const category58=i=>range58.findLastIndex?range58.findLastIndex(n=>i>=n):range58
 let page58=0,card58=12,store58=0,book58=0,left58=1,right58=0,options58=baseOpt58(),last58=0
 const showOptions58=(key,list,idx)=>{write(key,list.map(([j,n])=>'<option value="'+j+'">'+n+'</option>').join(''));$(key).value=idx}
 const explain58=idx=>{let t=refs58[idx];return mline('实务依据',t[1])+mline('落到沙湾',t[2])+mline('何时收手',t[3])+'<a class="link58" href="#offSource" data-offref="'+esc(t[4])+'">'+t[0]+' · '+t[5]+'</a>'}
-const hop58=(p,i)=>{page58=p;if(i!==undefined){card58=i;if(i>=12&&i<15)store58=i-12}show();window.jumpSpot62?.('joint57')}
+const hop58=(p,i)=>{page58=p;if(i!==undefined){card58=i;if(i>=12&&i<15)store58=i-12}show();window.jumpSpot62?.(['v58a','v58b','money58','v58d'][p])}
 const by58=i=>{let z=cards58[i][1];return z.map(v=>D58[v-1]).join(' · ')}
 const locate58=()=>({franchise58:1,capitalPlan58:2,cases58:3})[window.location?.hash?.slice(1)]
 page58=locate58()??0
-window.addEventListener('hashchange',()=>{let p=locate58();if(p!=null)hop58(p)})
+
 /* 联合项目导读。映射 cards58 的原序号，不参与测算，不占用项目排期。 */
 const caseBrief62=[
  ['!glasses','眼镜连锁','停产镜架试装','异店验收后补件'],
@@ -7573,14 +7751,14 @@ click54('cat58',i=>card58=range58[i])
 click54('shops58',i=>{store58=i;card58=i+12})
 click54('join58',i=>{if(i){card58=store58+12;page58=0}else options58.on^=1<<(12+store58)})
 click54('action58',i=>{if(i)page58=2;else if(card58<12)options58.on^=1<<card58;else if(card58<15){store58=card58-12;page58=1}else{page58=3;book58=books58[card58]}})
-click54('links58',i=>{card58=matches58(left58,right58)[i];window.jumpSpot62?.('joint57')})
+click54('links58',i=>{card58=matches58(left58,right58)[i];window.jumpSpot62?.('card58')})
 click54('permit58',i=>options58.proof=i)
 click54('ref58',i=>book58=[0,4,12,18,24][i])
 click54('money58',i=>options58.fund=[5000,5600,7000,7100,9000][i])
 click54('sc58',i=>options58.kind=i)
 click54('shock58',i=>options58.rate=i?.8:1)
-click54('cross58',i=>{card58=i;page58=0;window.jumpSpot62?.('joint57')})
-for(let id of ['top58','financeBar58'])click54(id,i=>{page58=i;window.jumpSpot62?.('joint57')})
+click54('cross58',i=>{card58=i;page58=0;window.jumpSpot62?.('card58')})
+for(let id of ['top58','financeBar58'])click54(id,i=>{page58=i;window.jumpSpot62?.(['v58a','v58b','money58','v58d'][i])})
 for(let [id,fn]of [['pick58',i=>card58=i],['book58',i=>book58=i],['left58',i=>{left58=i;right58=0}],['right58',i=>right58=i]])$(id).onchange=e=>{fn(+e.target.value);show()}
 
 
@@ -7999,6 +8177,35 @@ function zhCSV(x,lines,round){
 const zhKeys={knob:'渠道覆盖系数（%）',verify:'新线索有效率（%）',area:'另行可租面积（㎡）',seats:'样品间席位（个）',service:'可用余量比例（%）',renew:'续订水平系数（%）',cost:'成本水平系数（%）',days:'额外回款天数',term:'未来收益期（年）',discount:'折现率（%）',keep:'净租保留比例（%）',save:'候选费用可省比例（%）',credit:'回款提速试算（天）',own:'独立采购权（有 1／无 0）',advance:'买断客户预付（%）'}
 /* Annual views use the existing V62 ledgers and monthly balance series. */
 const refreshViz62=(()=>{
+ // 仅呈现现有逐月三组用款结果。逐月数据和峰值均从同一次计算取得。
+ let fiscal62=0,seriesData62=null
+ function monthDraw62(){
+  if(!seriesData62)return
+  const {values,pp,cap}=seriesData62
+  const amount=n=>Number(n).toLocaleString('zh-CN',{maximumFractionDigits:1})
+  const periods=['按期回款','晚收 15 天','晚收 30 天']
+  const host=$('monthGrid62')
+  if(!host)return
+  $('monthYear62').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',String(j===fiscal62)))
+  const delta=n=>(n>cap?'缺口 ':'余量 ')+amount(Math.abs(cap-n))
+  let start=fiscal62*12
+  const rows=values.slice(start,start+12)
+  $('monthPeek62').innerHTML=pp.map(([n,m],j)=>'<button type="button" data-month="'+m+'" aria-label="查看'+periods[j]+'第'+m+'个月的峰值"><span>'+periods[j]+'</span><strong>'+amount(n)+'</strong><small'+(n>cap?' class="wrRisk"':'')+'>'+delta(n)+'</small><b>第 '+m+' 月　↘</b></button>').join('')
+  $('monthPeek62').onclick=e=>{
+   const m=e.target.closest('[data-month]')?.dataset.month
+   if(!m)return
+   fiscal62=Math.floor((+m-1)/12)
+   monthDraw62()
+   window.jumpSpot62?.('monthEntry62')
+  }
+  $('monthMonth62').textContent='第 '+(start+1)+' 至 '+(start+12)+' 个月　·　额度 '+amount(cap)+' 万元'
+  host.innerHTML='<table><thead><tr><th scope="col">月次</th>'+periods.map(n=>'<th scope="col">'+n+'</th>').join('')+'</tr></thead><tbody>'+rows.map((r,i)=>'<tr><th scope="row">'+(start+i+1)+'</th>'+r.slice(0,3).map((v,j)=>'<td class="'+(pp[j][1]===start+i+1?'wrPeak ':'')+(v>cap?'wrRisk':'')+'">'+amount(v)+(v>cap?'<small>超 '+amount(v-cap)+'</small>':'')+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+ }
+ if($('monthYear62')){
+  $('monthYear62').innerHTML=Array.from({length:5},(_,i)=>'<button type="button" data-y="'+i+'">第'+(i+1)+'年</button>').join('')
+  $('monthYear62').onclick=e=>{let v=e.target.closest('[data-y]');if(v){fiscal62=+v.dataset.y;monthDraw62()}}
+ }
+
  let view=0
  const picked=[0,0,0],yn=['首年','第二年','第三年','第四年','第五年']
  const fmt=(v,d=2)=>Number(Math.abs(v)<.5*Math.pow(10,-d)?0:v).toLocaleString('zh-CN',{minimumFractionDigits:d,maximumFractionDigits:d})
@@ -8025,6 +8232,7 @@ const refreshViz62=(()=>{
   const host=$('reportViz62')
   if(!host)return
   const years=yn.map((_,i)=>getSW(x,i,false)),monthly=x.cross58.monthPeaks62
+  seriesData62={values:monthly,pp:x.cross58.pp,cap:info.cap};monthDraw62()
   const series=(name,unit,total,a,desc)=>({name,unit,total,a,desc})
   const money=(name,k,desc)=>series(name,'亿元',w.whole[k]/1e4,years.map(u=>u.whole[k]/1e4),desc)
   let related=null
@@ -8442,9 +8650,20 @@ $('batchSW').onclick=e=>{const b=e.target.closest('[data-i52]');if(b){options58.
  const labelsOff=['沙湾全产业联合经营方案','园区经营','经营试算']
  let offKind=0
 let publicRoot=(typeof location!=='undefined'&&location.protocol.indexOf('http')===0)?location.origin+location.pathname:''
-const boardPublic62=publicRoot?publicRoot+'?view=shawan62d':''
+const boardPublic62=publicRoot?publicRoot+'?view=shawan62e':''
  window.duoShare62=want=>{publicRoot=boardPublic62+(want?'&mode=chair#chair':'');if($('wxAddress'))$('wxAddress').value=publicRoot;if($('wxCopy'))txt('wxCopy',want?'复制董事长汇报链接':'复制完整方案链接')}
  window.duoShare62(false)
+ window.setReadingLink62=(k,id,chair,name)=>{
+  if(!$('shareWays62'))return
+  const isBoard=k===0||k===2&&chair
+  publicRoot=boardPublic62+(isBoard?'&mode=chair':'')+(k===2?'#'+id:k===0?'#chair':'')
+  $('shareWays62').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(k===i)))
+  $('wxAddress').value=publicRoot
+  $('wxAddress').setAttribute('aria-label','所选提案链接')
+  txt('wxCopy',['复制董事长汇报链接','复制完整方案链接','复制「'+name+'」链接'][k])
+  txt('wxNote',(k===2?'从「'+name+'」打开。':k===0?'从董事长汇报开篇进入。':'从完整经营首页进入。')+'复制后可发给微信好友，不含个人试算和会议记录。')
+ }
+
  const cleanShare=$('wxCopy')
 if(cleanShare&&$('wxAddress')){ $('wxAddress').value=publicRoot;$('wxAddress').onclick=e=>e.target.select() }
 if(cleanShare)cleanShare.onclick=async()=>{
@@ -8463,7 +8682,7 @@ if(cleanShare)cleanShare.onclick=async()=>{
 let wxTemplate=null,wxPending=null
 function getTemplateWX(){
  if(wxTemplate)return Promise.resolve(wxTemplate)
- if(!wxPending)wxPending=fetch('./v62-offline.html?view=shawan62d',{credentials:'same-origin'}).then(res=>{if(!res.ok)throw new Error();return res.text()}).then(v=>{
+ if(!wxPending)wxPending=fetch('./v62-offline.html?view=shawan62e',{credentials:'same-origin'}).then(res=>{if(!res.ok)throw new Error();return res.text()}).then(v=>{
   if(!v.includes('<meta name="weiran-copy" content="">')||!v.includes('data:image/webp;base64,'))throw new Error()
   wxTemplate=v;return v
  }).finally(()=>{wxPending=null})
@@ -8785,6 +9004,7 @@ function bindPilot62(){
  const select=(id,n)=>$(id).querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)))
  $('chairImg62').src=img.p14
  const routes=[
+ ['日常自购','她挑一件上班戴的首饰，门店愿不愿再进一批？','拟先在小红书请穿搭博主用同一件白衬衫，试搭耳钉、叠戴戒指与珍珠扣。把愿意试戴的顾客约到园区，用平日实付选款。','设计师帮她搭配，商户讲清材质、工费和售后。对照素面和工艺版，看她愿意为何种设计多付钱。','顾客换季添购另记一单。第二家店按同一款号实付补货后，钻汇云再合并底托采购，蔚然据此向品牌争取下一季开发。'],
  ['非遗专场','唐卡原作与南红，分两种方式经营','蔚然核清原作来源与展售许可。抖音、快手、视频号用达人导赏拓客，小红书做工艺解读。自播逐件展示编号、品相与售后条件。','藏家预约到园看原作，南红顾客试戴后选配件。商户成交即同步扣减现货，按原单处理退换。','经顾客同意，私域跟进新作预览、改款和补配。原作只交付一次，以第二次实付判断复购。'],
  ['文旅到园','让来古镇看手艺的人，到钻汇完成一件定制','拟与沙湾古镇街铺和长隆周边酒店合作。古镇试饰面，酒店约亲子场，本地推直接预约园区工坊和首发日。','园区按预约安排工位。顾客当场试戴、选材、确认交期，可现场带走或寄送到家。','留存获准使用的款号和尺寸，离园后可补配、换色。统计到园实付与异地复购，转介绍和原订单分开。'],
  ['文博 IP','用一段沙湾飘色故事，验证一个手办系列','拟拍文博短剧，讲清巡游中的人物如何凌空而立。由主理人和师傅展示支撑结构，邀请观众来园看实物。','先核题材、造型与衍生授权。数美试制可拆底座，门店明款试售，按退货和实付补单筛选角色。','第二家店再订同一角色后，再谈系列手办、巡展和海外授权。片中露出与商品销售分开核算。'],
@@ -8795,6 +9015,19 @@ function bindPilot62(){
   let r=routes[i]
   write('marketExample62','<h3>'+r[1]+'</h3>'+['客户来源','现场成交','下一笔订单'].map((t,j)=>'<div><b>'+t+'</b><p>'+r[j+2]+'</p></div>').join(''))
  }
+ const tryList62=[
+  ['找顾客','先找到愿意为自己买单的人','小红书先做一组通勤穿搭。邀约审美不同的小型穿搭博主，用同一件衬衫、相近价位展示三种搭法。保留一组普通门店日销作对照。','内容收藏多、预约少，就换穿搭场景。有人试戴却不买，店员记下价格、重量和材质顾虑。只把留款、试戴与实付记在对应渠道。','抖音、快手、视频号沿用胜出的穿搭主题做达人首发和自播。婚庆按预约定制，唐卡原作另做专场。'],
+  ['选设计','一件首饰先过佩戴这一关','同一价带比较设计师原创、复古造型与经许可的文博纹样。数美先做三维建模和 3D 打印试样，再用实物核查耳钉重量、戒圈尺寸和底夹拉力。','当面讲清材质、工费、保养与售后。顾客因压耳、勾衣或色差退货，按款号回交设计师，修好再试。','穿搭内容有成交、换一位店员也能卖，才让主理人和工厂共同开发下一组。明星同款与跨界联名先核授权。'],
+  ['验工艺','同款做两个版本，顾客会为哪道工艺加价？','以珍珠扣为例，保留同一底夹、珠径与用途，分别展示素面和花丝饰面。师傅说明工序，店员让顾客看衣领上的实戴效果。','分店记录两版的实付、退换和返工。只有工艺版多收的款能覆盖新增工费、损耗、授权与售后，才排入常销系列。','喜欢工艺但只愿体验的顾客，可预约工坊。独立付费才记体验收入，套装内服务不再计一次。'],
+  ['看复购','顾客添购和采购补单，分开验收','经本人同意留存尺码和款号。换季邀请她带外套回店试新饰面。顾客另付费买新件才算复购，免费换夹、退换和原单补发归原单。','元衡按款号核对来源、退款和到账。第二家店独立实付补货后，钻汇云合并共用底托，两厂对照签样复做。','蔚然带着平日净销、跨店补货与交付记录，向连锁总部争取下一季配饰企划、上新与补货委托。']
+ ]
+ function trialPanel62(i){
+  select('tryTabs62',i)
+  let a=tryList62[i]
+  write('tryCard62','<h4>'+a[1]+'</h4>'+['怎么试','看什么','下一步'].map((k,j)=>'<div><b>'+k+'</b><p>'+a[j+2]+'</p></div>').join(''))
+ }
+ putToggle('tryTabs62',tryList62.map(a=>a[0]),trialPanel62);trialPanel62(0)
+
  putToggle('marketChoices62',routes.map(r=>r[0]),route);route(0)
  putToggle('boardTest62',yhPresets.map(r=>r[0]),i=>pick('yhScenes62',i))
  window.duoTask62=(jobs,sel)=>{
@@ -8851,7 +9084,7 @@ function bindPilot62(){
    document.body.classList.toggle('podium62',on)
    $('stageLeave62').hidden=!on
    $('fromMenu62').textContent=on?'退出全屏演示':'董事长全屏演示'
-   if(on||active)go(slides[i].id,true)
+   if(on||active){const ar=active;go(slides[i].id,!ar);if(ar)try{history.replaceState(history.state,'','#'+slides[i].id)}catch(_){}}
    if(!on && stageFS&&document.fullscreenElement){
      try{document.exitFullscreen?.()?.catch(()=>{})}catch(e){}
    }
@@ -8888,7 +9121,7 @@ function bindPilot62(){
  // 用原表中的款号示意图讲解同一订单，模拟动作不计增收。
  const walk=[
   ['选款','女装买手为什么愿意再试一次','试戴胸针概念图','原店反映胸针会拉扯薄衫。蔚然请买手带样衣和退件来园，把夹力、重量和可接受的零售价写进同一份开发任务。','核实采购权限，登记原款、退件和原有供货关系。','season','看首季开发'],
-  ['改样','改底夹，留住已获认可的饰面','珍珠两用扣设计示意','数美保留原饰面，为薄衫改轻量底夹，另给包挂加防刮垫。两家工厂按同一版图纸报交期、起订量与返工责任，买手分用途签样。','留下两种接口的版号、试戴记录和主备厂报价。','job46','查签样与产能'],
+  ['改样','改底夹，留住已获认可的饰面','珍珠两用扣设计示意','数美保留原饰面，为薄衫改轻量底夹，另给包挂加防刮垫。两家工厂按同一版图纸报交期、起订量与返工责任，买手分用途签样。','留下两种接口的版号、试戴记录和主备厂报价。','showPearl','查签样与产能'],
   ['复订','第二家店为何愿意自己付钱','箱包店试挂同款饰面','蔚然把同一饰面交给箱包店试挂。门店按款号登记平日实销。钻汇云收到独立补单后，合并底托采购，分店发货，对照签收、退款和到账。','调拨、赠样和换货不计新单。实付补单须能回查原始订单。','operate','看渠道复购'],
   ['续季','把合格样品带到下一季订货会','p14','采购总部拿到退换原因、补货周期和备厂复做结果，蔚然据此争取下一季开发委托。钻汇可安排买手驻园选样，云端留存交付记录，数美依授权复用接口。','续季看有偿委托与独立结算。已有供货价覆盖的服务不重复计费。','moat','看长期经营能力']
  ]
@@ -8962,9 +9195,7 @@ function bindPilot62(){
  putToggle('drillTabs62',metrics,drillShow62)
  function drillJump62(i){
   drillShow62(i)
-  if(active)go('returns62',true)
-  $('drill62').open=true
-  requestAnimationFrame(()=>requestAnimationFrame(()=>$('drill62').scrollIntoView({block:'start',behavior:'instant'})))
+  go('drill62',true)
  }
  function watchMetrics62(){
   const d=window.reportStats62,r=window.fineData62
@@ -8976,11 +9207,9 @@ function bindPilot62(){
   const data='<div><span>'+title+'</span><strong>'+fmt(d.full.n,2)+' <small>万元</small></strong><b>五年累计税后</b></div><div><p>'+detail+'</p><p>含基础税后 '+fmt(d.group.n,2)+' 万元。'+(Math.abs(d.extra.n)<.005?'本情景未计扩展贡献。':'另计独立外单与节约税后贡献 '+fmt(d.extra.n,2)+' 万元。')+'<strong>三家收益单列，不重复计入全链。</strong></p></div><button type="button" data-earn62>查收益来源　↗</button>'
   for(const id of ['digestHome62','digestBoard62']){
    const el=$(id);el.innerHTML=data;el.querySelector('button').onclick=()=>{
-    if(active){go('mandate62',true)}
-    if(!$('ownLens62').querySelector('[data-owview="0"][aria-pressed="true"]'))$('ownLens62').querySelector('[data-owview="0"]')?.click()
-    const visit=()=>{const el=$('ownLens62');const q=el.querySelector('details.owCloudFine62');if(q)q.open=true;el.scrollIntoView({block:'start',behavior:'instant'});showNav()}
-    if(!active){go('ownLens62',true)}
-    requestAnimationFrame(()=>requestAnimationFrame(visit))
+
+    if(!$('ownLens62').querySelector('[data-owview="0"][aria-pressed="true"]')){routing62=true;try{$('ownLens62').querySelector('[data-owview="0"]')?.click()}finally{routing62=false}}
+    go('ownLens62',true)
    }
   }
   for(const [id,ii] of [['deckKpi62',[0,1,2]],['benefit62',[3,3,3]],['cashKpi62',[4,4,4]]]){
@@ -9060,14 +9289,38 @@ function bindPilot62(){
   idxD=-1;current=-1
   swapLabel()
  }
+ // 原有内容可能放在两种视图的共用插槽中，按实时归属定位。
+ const tabMap62={joint57:0,v58a:0,franchise58:1,v58b:1,capitalPlan58:2,money58:2,v58c:2,cases58:3,v58d:3}
+ const pane62=()=>['v58a','v58b','v58c','v58d'].findIndex(id=>!$(id).hidden)
+ const liveSlide62=id=>$(id)?.closest?.('article.brief62')
+ let routing62=false
  function revealTarget(id){
-  if(id==='money58'&&$('v58c').hidden)pick('tab58',2)
-  if(id==='v58b'&&$('v58b').hidden)pick('tab58',1)
-  if(id==='joint57'&&$('v58a').hidden)pick('tab58',0)
-  let a=$(id)
-  if(!a)return
-  let p=a.parentElement
-  while(p){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}
+   const node=$(id)
+   const tab=node?.closest?.('#v58a,#v58b,#v58c,#v58d')
+   const k=tabMap62[id]??tabMap62[tab?.id]
+   if(Number.isInteger(k)&&k!==pane62()){
+    routing62=true
+    try{pick('tab58',k)}finally{routing62=false}
+   }
+   let a=$(id)
+   while(a){if(a.tagName==='DETAILS')a.open=true;a=a.parentElement}
+ }
+ function atTarget62(id){
+   if(['franchise58','capitalPlan58','cases58','v58b','money58','v58c','v58a','v58d'].includes(id))return $('tab58')
+   if(id==='steps')return $('steps').closest('.orderbox')||$('steps')
+   if(id==='monthEntry62')return $('monthEntry62')
+   const dest=$(id)
+   if(!dest)return null
+   const det=dest.closest('details')
+   if(det&&dest!==det&&dest.getBoundingClientRect().top-det.getBoundingClientRect().top<108)return det
+   return dest
+ }
+ function spotlight62(el){
+   if(!el)return
+   if(el.matches('article,section'))return
+   el.classList.remove('wrLand')
+   el.classList.add('wrLand')
+   setTimeout(()=>el.classList.remove('wrLand'),1600)
  }
 
  // Return to the same control and viewport line, even when data above it has reflowed.
@@ -9107,7 +9360,7 @@ function bindPilot62(){
     if(el?.closest('dialog,footer,#header,.dock'))el=null
   }
   const part=el?.closest?.('main [id],#reportDeck62 [id]')
-  return {a:anchor62(el),b:anchor62(part),c:anchor62(chapter),y:scrollY,x:scrollX,active,section:chapter?.id||'home',back:returnTo,last:lastAnchor,
+  return {a:anchor62(el),b:anchor62(part),c:anchor62(chapter),y:scrollY,x:scrollX,active,pane:pane62(),section:chapter?.id||'home',back:returnTo,last:lastAnchor,
     label:chapter?.dataset?.item||chapter?.dataset?.name||'阅读位置',url:location.href}
  }
  function paintPin62(){
@@ -9131,6 +9384,7 @@ function bindPilot62(){
  function cancelPin62(){run62++;origin62=null}
  ;['pointerdown','touchstart','wheel','keydown'].forEach(evt=>window.addEventListener(evt,cancelPin62,{capture:true,passive:true}))
  function see62(e){
+   if(routing62)return
    if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
    const el=e.target.closest?.('a,summary,button,select,textarea,input,[role=button],[data-portfolio],[data-stage],label')
    if(!el||el===pinButton||el.closest('#pinBack62')||el.hasAttribute('data-offref'))return
@@ -9168,6 +9422,7 @@ function bindPilot62(){
    head62=where
    if(p.active&&onStage)useStage62(Math.max(0,slides.findIndex(s=>s.id===p.section)))
    display(p.active)
+   if(!p.active&&p.pane>=0&&p.pane!==pane62())revealTarget(["v58a","v58b","v58c","v58d"][p.pane])
    returnTo=p.back;lastAnchor=p.last;boardY=null
    if(p.a?.id)revealTargetPosition62(p.a.id)
    paintPin62();swapLabel()
@@ -9208,27 +9463,127 @@ function bindPilot62(){
  paintPin62()
 
 
+ // 目录是另一种读法的索引，切换列表时不离开原文。
+ const listExtra62=[
+ ['buyLab62','女性自购与首批试款','耳钉、叠戴戒指、穿搭、设计师、试戴、3D 打印、工费、非遗溢价'],
+ ['ownLens62','钻汇从经营中得到什么','园区、钻汇云、数美万物、基础收益、增量与长期价值'],
+ ['opLedgerSW','项目公司与全链利润','七项结算、收入边界、现金流、税后利润'],
+ ['cashTable62','逐月资金占用','五年 60 个月、晚收 15 天和 30 天、缺口、压力测试'],
+ ['challenge52','需求和回款压力','需求承压、暂缓、抵扣、五账和两账'],
+ ['basis51','分年经营表','当年与累计、成交、利润、现金'],
+ ['money58','资金分批启用','投入计划、运营额度、备货、团队和回款'],
+ ['zhPath','三家分年收益','利润、回款、资金峰值与现金'],
+ ['zhLines','钻汇新增业务','付费客户、可用面积、产能、报价'],
+ ['scene61','园区情景测算','轻量试营、联动经营、扩区、客流与现金'],
+ ['earn62','园区消费和复购','客户到访、客流变现、招商、商户续租、离园复购'],
+ ['tripPick60','周边客源与邀约','沙湾古镇、长隆、八处客源、引流到园'],
+ ['offTrack','园区回款','运营资金何时收回、设备支出'],
+ ['pace62','元衡智能体调度','排期、工厂、商户、获客、异常与授权'],
+ ['supplyY62','南红补单演示','交付、排产、在途、回款'],
+ ['sampleWork46','三类试营样单','老客转渠道、工厂直供、异店复订'],
+ ['steps','三店签样与补单','异店对照、三店试销、总部委托'],
+ ['pieceWalk62','珍珠扣验证','从顾客反馈到改样、试销、复购'],
+ ['direction62','短中长期项目','50 个方向、全国、海外、三批次'],
+ ['group57','六大能力','品牌、传媒、供应链、商业运营、AI 数智、投资管理'],
+ ['priority59','三批落地','首批业务排序、准入、达播、自播、私域'],
+ ['joint57','联合项目','39 个项目、业务分类与组合'],
+ ['franchise58','门店加盟','门店、店型与首店回本'],
+ ['cases58','行业借鉴','同业案例、行业经验'],
+ ['drama54','文博短剧、漫剧与手办','人物、衍生品、IP 授权与海外'],
+ ['mix53','品牌与非遗孵化','模式、人、器物、工艺和 IP'],
+ ['tap52','全平台获客','KOL、KOC、小红书、矩阵、达播、自播、私域'],
+ ['mediaTab52','渠道转化','短视频、首发、试戴和复购'],
+ ['source52','唐卡与非标货盘','非遗、珠玉、原作、非标联播'],
+ ['staff46','经营交接','人员、库存、资金、客户保护'],
+ ['suite46','元衡与钻汇云、数美','系统和数据权限'],
+ ['control46','原有客户如何核对','原订单、转渠道、内部抵销、换款、退款与去重'],
+ ['what52','分期验收','三阶段经营目标与扩张条件'],
+ ['pilotName','首季试营日程','13 周验收与首季安排'],
+ ['agenda','会后纪要','面谈记录、确认事项、责任人、时间']
+ ]
+ const idxBook62=slides.map((s,i)=>[s.id,'汇报 '+n2(i+1)+'　'+s.dataset.item,s.dataset.ask]).concat(sections.map((s,i)=>[s.id,'经营 '+n2(i+1)+'　'+s.dataset.name,s.dataset.desc]),listExtra62)
+ const stripWord62=s=>String(s).replace(/[\s·、，／・]/g,'').toLowerCase()
+ const menu62=$('menu')
+ function catalogue62(board){
+   menu62.dataset.view=board?'brief':'full'
+   $('quick').setAttribute('aria-pressed',String(board))
+   $('all').setAttribute('aria-pressed',String(!board))
+   menu62.scrollTop=0
+ }
+ function lookup62(){
+  const word=stripWord62($('find62').value)
+  const out=$('findMatches62')
+  menu62.classList.toggle('wrFinding',!!word)
+  out.hidden=!word;$('clearFind62').hidden=!word
+  out.replaceChildren()
+  if(!word)return
+  const hit=idxBook62.filter(([id,t,d])=>$(id)&&stripWord62(t+d).includes(word))
+  const top=document.createElement('p')
+  top.textContent=hit.length?'找到 '+hit.length+' 处，点击直达':'试试「资金」「客户」「工厂」或「首季」'
+  out.append(top)
+  for(const [id,t,d] of hit){
+   const link=document.createElement('a'),a=document.createElement('b'),b=document.createElement('small')
+   link.href='#'+id;a.textContent=t;b.textContent=d;link.append(a,b);out.append(link)
+  }
+  menu62.scrollTop=0
+ }
+ function openIndex62(want){
+   if(!menu62.open){
+    if(!menuSpot62)menuSpot62=readSpot62()
+    menu62.showModal()
+   }
+   $('find62').value='';lookup62();catalogue62(want)
+   $('whereAm62').textContent=active?'汇报 '+n2(getPos()+1)+'　'+slides[getPos()].dataset.item:'经营 '+n2(Math.max(0,current)+1)+'　'+sections[Math.max(0,current)].dataset.name
+ }
+ $('find62').oninput=lookup62
+ $('clearFind62').onclick=()=>{$('find62').value='';lookup62();$('find62').focus()}
+ $('navOpen').onclick=$('navOpen2').onclick=()=>openIndex62(active)
+ $('quick').onclick=()=>catalogue62(true)
+ $('all').onclick=()=>catalogue62(false)
+ menu62.addEventListener('close',()=>{menuSpot62=null})
+ // 分享只允许两个版本起点、当前议题或原章节，过滤试算参数和纪要。
+ const shareWays62=$('shareWays62')
+ if(shareWays62){
+  const setupShare62=()=>{
+   const part=active?slides[getPos()]:sections[Math.max(current,0)]
+   const k=active?0:1
+   $('toHere62').textContent='当前'+(active?'议题':'章节')
+   window.setReadingLink62?.(k,part.id,active,active?part.dataset.item:part.dataset.name)
+   shareWays62.onclick=e=>{
+     const b=e.target.closest('button[data-target]')
+     if(b)window.setReadingLink62?.(+b.dataset.target,part.id,active,active?part.dataset.item:part.dataset.name)
+   }
+  }
+  for(const id of ['openOff','saveFront','offTry','offParkSave'])$(id)?.addEventListener('click',setupShare62,true)
+ }
+
  function go(id,user=false){
   id=id||'home'
-  const want=isSlide(id)
-  if(!want&&!inFull(id)&&!['reportAtlas62','reportViz62'].includes(id))return
+  const member=liveSlide62(id)
+  const want=!!member||isSlide(id)
+  if(!want&&!inFull(id))return
   if(user)addSpot62(id)
   if(active&&!want)returnTo=slides[getPos()].id
-  if(active&&!want)boardY=Math.min(0,slides[getPos()].getBoundingClientRect().top-($('header').offsetHeight+8))
-  const restoreBoard=(!active&&want&&id===returnTo&&boardY!=null&&stageMark===onStage)?boardY:null
-  if(want)boardY=null
-  stageMark=onStage
- 
+  boardY=null;stageMark=onStage
   if(!active&&want)lastAnchor=sections[Math.max(0,current)].id
   const change=active!==want
   display(want)
-  if(want&&onStage)useStage62(slides.findIndex(a=>a.id===id))
+  if(want&&onStage)useStage62(Math.max(0,slides.indexOf(member||$(id))))
   revealTarget(id)
-
-  const dest=id==='v58b'||id==='money58'?$('tab58'):$(id)
-  function place(){if(dest){if(restoreBoard!=null)window.scrollTo({top:scrollY+dest.getBoundingClientRect().top-($('header').offsetHeight+8)-restoreBoard,behavior:'instant'});else dest.scrollIntoView({block:'start',behavior:'instant'});showNav()}}
+  const token=run62
+  function place(){
+   if(token!==run62)return
+   const dest=atTarget62(id)
+   if(!dest||!dest.getClientRects().length)return
+   const edge=$('header').getBoundingClientRect().bottom
+   const big=dest.matches('section,article.brief62')
+   const y=id==='home'||id==='chair'?0:scrollY+dest.getBoundingClientRect().top-Math.max(edge,0)-(big?1:12)
+   window.scrollTo({top:Math.max(0,y),behavior:'instant'})
+   showNav()
+  }
   place()
-  if(change||!user)requestAnimationFrame(()=>{if((location.hash.slice(1)||'home')===id)place()})
+  requestAnimationFrame(()=>{place();if(token===run62)spotlight62(atTarget62(id))})
+  if(change||!user){setTimeout(place,142);document.fonts?.ready?.then(place)}
  }
  document.addEventListener('click',e=>{
   if(e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
@@ -9236,16 +9591,25 @@ function bindPilot62(){
   if(!a||a.hasAttribute('download')||a.hasAttribute('data-offref'))return
   if(a===top&&!active&&returnTo&&resumeReport62()){e.preventDefault();return}
   const id=a.hash.slice(1)
-  if(isSlide(id)||inFull(id)||a===top){
-   e.preventDefault();go(id,true)
+  if(isSlide(id)||inFull(id)||liveSlide62(id)||a===top){
+   e.preventDefault()
+   const pop=a.closest('dialog')
+   if(pop?.open&&pop.id!=='menu')pop.close()
+   if(pop?.id==='menu')$('find62').blur()
+   go(id,true)
   }
  },true)
- $('quick').onclick=()=>{if(!active&&returnTo&&resumeReport62())return;go(active?'chair':(returnTo||'chair'),true)}
- $('all').onclick=()=>{if(!active){$('menu').close();return};go(lastAnchor||'home',true);returnTo='';swapLabel()}
  window.addEventListener('hashchange',()=>{if(!skipHash62)go(location.hash.slice(1))})
- if(!location.hash&&/(?:^|[?&])mode=chair(?:&|$)/.test(location.search))go('chair')
- else if(isSlide(location.hash.slice(1)))go(location.hash.slice(1))
- else{swapLabel();if(location.hash&&inFull(location.hash.slice(1)))revealTarget(location.hash.slice(1))}
+ const first62=location.hash.slice(1)
+ const asChair62=/(?:^|[?&])mode=chair(?:&|$)/.test(location.search)
+ const sharedItems62=['reportAtlas62','reportViz62',...siblings.map(p=>p[0])]
+ if(isSlide(first62))go(first62)
+ else if(first62&&inFull(first62)){
+   if(asChair62&&sharedItems62.some(k=>$(k)?.contains($(first62))))display(true)
+   go(first62)
+ }else if(asChair62)go('chair')
+ else swapLabel()
+
 })()
 
 
