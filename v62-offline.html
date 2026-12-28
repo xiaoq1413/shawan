@@ -4033,6 +4033,38 @@ html body .boardB .btB button[data-mpick]{min-width:54px}
 html body :is(#home,#chair) .reviewED .enED span{font-size:clamp(10px,3.1vw,13px)!important}
 html body :is(#home,#chair) .reviewED .enED a strong{font-size:clamp(16px,5vw,21px)!important}
 }
+</style><style>html body #summaryB :is(.gSheet,.mInside){border-top:1px solid #b99163;padding:18px 0 12px;scroll-margin-top:80px}
+html body #summaryB .gHdr{display:flex;align-items:baseline;flex-wrap:wrap;justify-content:space-between;gap:5px;margin:0 0 9px}
+html body #summaryB .gHdr b{font:700 20px/1.45 var(--edSerif,serif)!important;color:#37261a!important}
+html body #summaryB .gHdr span{font:500 13px/1.5 var(--edSans)!important;color:#805630!important}
+html body #summaryB .gHint{padding:10px 13px;border-left:2px solid #a57948;background:#faf6ed;margin:12px 0;font:400 15px/1.75 var(--edSans)!important;color:#4b3927}
+html body #summaryB .gHint b{display:block;font:650 16px/1.55 var(--edSans)!important;color:#842e1e!important;margin-bottom:3px}
+html body #summaryB .mDetail .gHint{padding:0!important;margin:0 0 10px;border:none;background:none}
+html body :is(#summaryB,#cashB) .gBar{display:flex;gap:6px;margin:14px 0 5px}
+html body :is(#summaryB,#cashB) .gBar a,html body #summaryB .btB button[data-gyear]{display:flex;justify-content:center;align-items:center;min-height:43px;background:#fffdf8!important;border:1px solid #d9c6af!important;color:#8a3020!important;border-radius:4px;flex:1;font:600 14px/1.4 var(--edSans)!important;padding:6px;cursor:pointer}
+html body #summaryB .btB button[data-gyear]{min-width:68px;white-space:nowrap!important}
+html body #summaryB .btB button[data-gyear][aria-expanded=true]{background:#f7ebe0!important;border-color:#b07150!important}
+html body #summaryB .mInside .mPicker .bPick{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+html body #summaryB .mDetail .btB table{width:100%!important}
+html body #summaryB .mDetail .btB td{white-space:nowrap!important;vertical-align:middle}
+html body #summaryB .mDetail .btB td:first-child{white-space:normal!important}
+html body #summaryB .boardB .btB tr.mActiveRow>td:first-child{white-space:normal!important}
+html body #summaryB .mDetail .qnote{white-space:normal!important}
+html body #summaryB .mMetric{margin:10px 0!important}
+html body #summaryB :is(.qline,.qnote){font-size:15px!important;white-space:normal!important}
+html body #summaryB .mDetail .mDetail{border-left:none;padding:5px 0}
+@media(max-width:720px){
+html body #summaryB .gHdr b{font-size:18px!important}
+html body #summaryB .gHint,html body #summaryB :is(.qline,.qnote){font-size:14px!important;line-height:1.7!important}
+html body #summaryB .gHint b{font-size:15px!important}
+html body #summaryB .gHdr span{font-size:12px!important}
+html body :is(#summaryB,#cashB) .gBar a,html body #summaryB .btB button[data-gyear]{font-size:13px!important;padding:3px 2px!important;min-width:51px}
+html body #summaryB .mInside .mPicker .bPick{gap:3px!important}
+html body #summaryB .mInside .mPicker .bPick button{font-size:clamp(11px,3.05vw,14px)!important;letter-spacing:-.01em!important;min-height:42px!important}
+html body #summaryB .mMetric>div{padding-left:4%}
+html body #summaryB .mMetric>div:first-child{padding-left:0}
+html body #summaryB .mDetail .btB :is(td,th){font-size:clamp(11px,3.2vw,14px)!important;padding:8px 2px!important}
+}
 </style></head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -4103,7 +4135,7 @@ html body :is(#home,#chair) .reviewED .enED a strong{font-size:clamp(16px,5vw,21
 <div class="dcap62">07　经营结果　/　五年测算<a href="#basis51">分年测算与依据</a></div>
 <h2>第一年靠什么盈利，五年能走多远</h2>
 <div id="focusTalkA62" class="focusTalk62"></div><div id="boardScenario62" class="dswitch62" role="group" aria-label="五年拓展节奏"></div>
-<p class="dnote62">切换经营范围将重算可用订单。下方主表按七项业务测算，原排期另列备查。</p>
+<p class="dnote62">五年规划按三批业务测算。首期七项试营，逐月复核成交与资金。切换经营范围可对照不同排期。</p>
 <div id="ownerGainSlotFine62"></div><div id="vizSlot62"></div>
 <div id="traceSlotFine62"></div><div class="dsum62"><div class="dmicro62" id="benefitLabel62"></div><div class="wrSource">点选下方数字，查测算依据</div><div class="ddigits62" id="benefit62"></div><p id="benefitNote62" class="dnote62"></p></div>
 <div class="dlinks62"><a href="#zhValue">钻汇收益与溢出</a><a href="#challenge52">调整需求与退款条件</a></div>
@@ -4192,7 +4224,7 @@ main noscript{display:contents}main noscript button[aria-pressed=true],main nosc
 <details><summary>查看本批业务排序与启动条件</summary><div id="rank60"><noscript><p class="rankDesc">本批共 11 组业务。先核扣退利润、回款和人手。组内原评分按业务关联度 30%、利润潜力 25%、放量速度 20%、资金占用 15%、团队负荷 10% 评分。占款越少、共用人手越多，得分越高。按前置条件确定最早批次。</p><details class="rankItem"><summary><b>100 分</b>自播、商户店播与电商</summary><p>把达播试出的款放入自播、商户店播和电商货架。日常渠道组合按一个订单来源归集。 剔除跨平台迁单，平日实收覆盖主播、投流、售后再加班次。</p><small>关联、利润、速度、资金、团队各项满分 5 分，依次为 5 / 5 / 5 / 5 / 5。本组五年净成交 19.75 亿元。</small></details><details class="rankItem"><summary><b>95 分</b>达人直播与垂类专场</summary><p>按品类约已有合作基础的达人，先选可退换现货。达播打开新客，商户原客单列。 复核达人档期、退货后贡献与到账，再排第二场。</p><small>关联、利润、速度、资金、团队各项满分 5 分，依次为 5 / 5 / 5 / 4 / 4。本组五年净成交 5.18 亿元。</small></details><details class="rankItem"><summary><b>95 分</b>私域复购与会员定制</summary><p>按原单区分保修、改制和另购。企微、社群与小程序承接付费补配、礼赠和私人委托。 过退货期、首单到账且另有付款，才确认复购。</p><small>关联、利润、速度、资金、团队各项满分 5 分，依次为 5 / 4 / 5 / 5 / 5。本组五年净成交 2.16 亿元。</small></details><details class="rankItem"><summary><b>95 分</b>买手订货与商户复订</summary><p>把商户可售库存按买方缺款重组。现货试单、买手预订和跨店补货共用规格表。 区分买断和代销。同一批货只保留一次外部成交。</p><small>关联、利润、速度、资金、团队各项满分 5 分，依次为 5 / 5 / 5 / 4 / 4。本组五年净成交 7.37 亿元。</small></details><details class="rankItem"><summary><b>94 分</b>唐卡原作与非标珠玉</summary><p>唐卡、和田玉、南红分件编号，预约赏鉴与达人专场共用库存。优先寄售，售出同步下架。 逐件核来源、品相、货权和底价，复制、拍摄与图样开发分别取得许可。</p><small>关联、利润、速度、资金、团队各项满分 5 分，依次为 5 / 5 / 4 / 5 / 4。本组五年净成交 6.09 亿元。</small></details><details class="rankItem"><summary><b>91 分</b>非遗系列与小批补货</summary><p>以可替换绣面和通用底扣试销。由数美校准尺寸，钻汇云组织同规格报价，按实付补货。 两厂同图复做，第二家店独立验收付款后，再增加款色。</p><small>关联、利润、速度、资金、团队各项满分 5 分，依次为 5 / 5 / 4 / 4 / 4。本组五年净成交 3.35 亿元。</small></details><details class="rankItem"><summary><b>91 分</b>老店联营与专柜试销</summary><p>使用合作店既有柜位，以真实平日客流试新款。先验证店员独立销售。 扣除原渠道分流和退货。老店复订后再谈新开。</p><small>关联、利润、速度、资金、团队各项满分 5 分，依次为 5 / 5 / 4 / 4 / 4。本组五年净成交 4.33 亿元。</small></details><details class="rankItem"><summary><b>91 分</b>企业礼赠与预订采购</summary><p>收集企业节庆、会务与员工礼赠清单，用同一批可复做的器物组合礼盒。 核决策人、定样、预付和交期，定制包装按订金开工。</p><small>关联、利润、速度、资金、团队各项满分 5 分，依次为 5 / 5 / 4 / 4 / 4。本组五年净成交 3.34 亿元。</small></details><details class="rankItem"><summary><b>90 分</b>全平台种草与园区消费</summary><p>小红书、抖音、快手与视频号共用一套实拍，达人测评与素人体验分组。从内容首发、古镇街铺和长隆周边吸引顾客到园。 元衡按授权核对到店、净购和会员首单。只看最终成交，不按曝光计收。</p><small>关联、利润、速度、资金、团队各项满分 5 分，依次为 5 / 3 / 5 / 5 / 5。本组五年净成交 0.89 亿元。</small></details><details class="rankItem"><summary><b>86 分</b>钻汇云组货与工厂直供</summary><p>合并商户缺货单，同规询价、厂端直发。云仓、复检在供货价内的部分统一抵销。 锁定货权、可用工位、质检标准和账期。第三方服务须另有验收。</p><small>关联、利润、速度、资金、团队各项满分 5 分，依次为 5 / 4 / 4 / 4 / 4。本组五年净成交 5.55 亿元。</small></details><details class="rankItem"><summary><b>86 分</b>品牌定制与原厂小单</summary><p>收取经确认的试制款，沿用现有模具做小批品牌定制。 样费可抵货款时冲回。量产前确认最低批量和返工责任。</p><small>关联、利润、速度、资金、团队各项满分 5 分，依次为 5 / 4 / 4 / 4 / 4。本组五年净成交 3.41 亿元。</small></details></noscript></div></details>
 <details><summary>六大能力在这一批具体做什么</summary><div id="matrix59"><noscript><div class="steps59"><b>品牌管理</b><span><em>珍珠两用扣主品牌</em>　用同一颗珠托验证胸针与包挂，凭独立补单决定常备款。</span></div><div class="steps59"><b>IP 传媒</b><span><em>工艺师带教 · 待选</em>　核查唐卡画师的作品来源、拍摄许可与可授课时间。<br><em>镜链达人实测</em>　邀请垂类达人演示试戴，记录每场退货和到账。</span></div><div class="steps59"><b>供应链</b><span><em>数美付费打版</em>　数美先为广绣饰扣改图留样。独立对外设计另行验收。<br><em>钻汇云联合采购</em>　钻汇云归集店播、买手和会员缺款，按同一规格核价。<br><em>外观样比选</em>　先核备用工厂资质和档期，只有付费订单才转产。<br><em>首饰工坊试制</em>　确认技艺人产能和返工时段，按实收预订安排试制。</span></div><div class="steps59"><b>商业运营</b><span><em>驻园采购与招商</em>　邀有决策权的买手携采购单进园，先补齐真实订单所缺工序。<br><em>达播首发与自播</em>　同一件货共用实物编号，达播试新客，自播验证平日成交。<br><em>试戴邀约与复购</em>　古镇内容引导预约到店，企微凭原单跟进异地复购。<br><em>珠宝买手选样会</em>　借用园区现成时段，集中完成看样、试播、议价和交付。<br><em>珠宝试销柜</em>　优先测试合作店原有柜位，独立加盟另作评估。<br><em>新款付费试销</em>　用同价对照核验非遗系列的试销、退款和另购。</span></div><div class="steps59"><b>AI 数智</b><span><em>元衡 · 经营决策</em>　元衡按母单核对净交、退款和银行实收，列出待核差异。<br><em>招商与产业研究</em>　从丢单原因筛出缺失工序，给招商组一份定向邀约名单。<br><em>吱了 · 珠宝获客</em>　只对获准的账号试投，凭净获客成本和首单回款决定续投。<br><em>映川 · 商品内容</em>　同一场拍摄保留工艺、佩戴和保养素材，供达人与自播复用。<br><em>珠宝咨询与售后</em>　按授权区分会员另购、售后和原单换款，避免重复触达。<br><em>工厂接单与排产</em>　按退后销量和买手交期排产，关键工序保留备用工厂。</span></div><div class="steps59"><b>投资管理</b><span>本批沿用现有资源，独立项目另行评审。</span></div></noscript></div></details>
 <div class="blue59">
-<div class="topline59"><span>原业务库五年对照（亿元）</span><a href="#results">分年结果</a></div>
+<div class="topline59"><span>五年基础规划试算（亿元）</span><a href="#results">分年结果</a></div>
 <div id="opt59" class="nav59" aria-label="切换全盘测算范围"></div><div id="tot59" aria-live="polite"><noscript><div class="fig59"><div>净成交<b>141.90</b></div><div>全链税后利润<b>14.48</b></div><div>五账现金流<b>7.64</b></div></div><small>第 8 个月预计用款最高，蔚然两账共需 6,198 万元，含安全垫。晚收 15 天预计缺 428 万元，须推迟扩张。<br>各批包含持续经营和复订，五年累计按对外订单估算并扣除预计重合。全链利润包含商户和工厂收益。</small></noscript></div>
 </div></div>
 <div class="agenda59 city60" id="city60">
@@ -6159,7 +6191,7 @@ function applyStudio62(ip,shift,cfg,W,C,mask,test){
  ip.use=high.bank[0].req;ip.useM=high.t
 }
 
-let profitPickQ=2
+let profitPickQ=0
 let trafficPick62=2
 const trafficNames62=['只计支出','保守','常态','放量']
 // 新增复播货盘独立计价。原模型已扣投流和跟单，此处只比较订单贡献和边际税费。
@@ -8352,6 +8384,16 @@ let note57='',memo52='',concept52='',medium52=''
      return {s:a[0]+b.rows.reduce((s,w)=>s+w.gm,0)+c.gm+d.gm+u.gm+e.gm,n:a[1]+list.reduce((s,q)=>s+q.profit,0),c:a[2]+list.reduce((s,q)=>s+q.cf,0),cap:a[3]+b.before+c.capital+d.added+u.capex+e.capex,five:u.five}
     })
     
+root.p.gOps=cc.m.map((j,i)=>{
+ const b=n.m[i],s=r.m[i],p=cc.park.m[i],h=ip.m[i],z=ip.studio.m[i],sum=(a,k)=>a.reduce((s,v)=>s+(v[k]||0),0)
+ return [
+ [sum(b.rows,'gm'),b.profit,b.fix,sum(b.rows,'ad'),b.staff,b.dep,b.before,0],
+ [p.gm,p.profit,p.fixed,p.content,p.crew+p.crew62,p.dep,p.capex,0],
+ [s.gm,s.profit,s.fix,sum(s.rows,'ad'),s.staff,s.dep,s.capital,0],
+ [h.gm-z.gm,h.profit-z.profit,h.fixed,0,h.staff,h.dep,h.added,h.crew],
+ [j.gm,j.profit,j.fixed,j.acq,j.staff,j.depr,j.capex,0]
+ ].map(v=>v.map(a=>a||0))
+})
 cc.monthPeaks62=cc.m.map(r=>r.peaks.slice());delete cc.m;delete r.m;delete n.m;delete ip.m
     ip.audit60=audit60(root.base,root.ledger,n,r,ip,cc);cache.set(ck,[n,r,ip,root.p])
   }
@@ -10092,8 +10134,149 @@ function bPhase(x,Q,mode=bMode,lag=bLead){
  })
  return {mode,lag,rs,peak,at,hit:net>=0?hit:0,start,end,safe,isolated,rev:agg('rev'),cost:agg('cost'),n:agg('n'),ar:agg('ar'),up:agg('up'),months,people,fixed,trace}
 }
+const gPlan={"m":[{"s":426.342201,"n":-910.458669,"c":-956.988844,"cap":195.881593,"five":1711.395363,"src":[12.299213,324.200016,25.248664,64.594308,0,0,0],"staff":[43,3,0,0,0,11,3,0],"ad":[0.997215,0,2.19,0],"need":[1563.197867,1569.347474,1572.202903],"stock":167.511912,"ring":96.359735,"fx":[6.5,0,0,0,28.99366],"raw":[416.06875,36,0,0,171.48,0,0],"qty":[0,0,6,0,0],"tr":[0,0,0]},{"s":1071.129947,"n":-450.045067,"c":-637.859079,"cap":4.5156,"five":2567.299512,"src":[303.306904,511.185554,50.28905,185.348438,0,21,0],"staff":[43,3,0,0,0,14,4,0],"ad":[1.731933,0,4.224,0],"need":[2251.226033,2296.604182,2326.248675],"stock":266.199186,"ring":152.005261,"fx":[6.5,0,0,0,44.013703],"raw":[624.103125,96,0,0,257.22,0,0],"qty":[0,2,10,0,0],"tr":[0,0,0]},{"s":1983.450598,"n":-281.916293,"c":-504.47244,"cap":0.6943,"five":3436.690366,"src":[739.372157,849.605872,92.145932,302.326637,0,0,0],"staff":[43,3,0,0,0,16,7,0],"ad":[3.182246,0,5.893,0],"need":[2977.506459,3111.171767,3203.540311],"stock":442.24328,"ring":252.631087,"fx":[6.5,0,0,0,68.49635],"raw":[1040.171875,156,0,0,428.7,0,0],"qty":[0,4,14,0,0],"tr":[0,0,0]},{"s":2877.068194,"n":-152.765015,"c":-451.929485,"cap":10.4952,"five":4217.159508,"src":[1126.87195,1228.495771,117.504051,387.196421,0,17,0],"staff":[43,3,0,0,0,17,7,0],"ad":[4.058615,0,6.988,0],"need":[3708.5843,3976.424208,4187.201924],"stock":592.123645,"ring":352.046767,"fx":[6.5,0,0,0,66.665219],"raw":[1248.20625,360,0,0,761.7,0,0],"qty":[1,6,34,0,0],"tr":[4.5,3.6,41.6768]},{"s":5425.945214,"n":342.877101,"c":-281.434156,"cap":0.4028,"five":4967.973199,"src":[1765.645509,2964.390393,234.493413,452.415899,0,9,0],"staff":[43,3,0,0,0,17,8.5,0],"ad":[9.227881,0,6.988,0],"need":[4463.119794,4866.003555,5195.279839],"stock":1403.078572,"ring":782.998113,"fx":[6.5,0,0,0,74.241039],"raw":[1456.240625,486,144,972.426541,972.18,60,418.32],"qty":[1,8,49,60,2],"tr":[4.5,3.6,41.6768]},{"s":6959.029812,"n":595.704019,"c":28.127936,"cap":0,"five":5555.972316,"src":[2514.229203,3578.373072,291.626993,550.000545,0,24.8,0],"staff":[43,3,0,0,0,18,8.5,0],"ad":[11.317862,0,7.718,0],"need":[5076.83352,5723.969445,6244.134549],"stock":1721.50513,"ring":952.500783,"fx":[6.5,0,0,0,87.037668],"raw":[1664.275,654,216,1253.89634,1044.12,90,478.08],"qty":[2,10,63,90,3],"tr":[4.5,3.6,41.6768]},{"s":8550.043098,"n":860.092687,"c":315.670491,"cap":24.088,"five":5756.035218,"src":[3299.986568,4400.835271,239.427031,609.794229,0,0,0],"staff":[43,3,0,0,0,18,8.5,0],"ad":[9.009717,0,7.718,0],"need":[5317.282266,6241.48347,7068.062804],"stock":2103.929796,"ring":1175.787906,"fx":[6.5,0,0,0,77.675185],"raw":[1872.309375,774,432,1591.46099,1412.46,120,537.84],"qty":[2,12,77,180,4],"tr":[4.5,3.6,41.6768]},{"s":9851.575778,"n":1079.009793,"c":359.909024,"cap":0,"five":5706.439094,"src":[3854.469667,4937.934874,427.791283,605.379954,0,26,0],"staff":[43,3,0,0,0,18,8.5,0],"ad":[15.199277,0,7.718,0],"need":[5315.195046,6473.35245,7534.925878],"stock":2352.444745,"ring":1318.511774,"fx":[6.5,0,0,0,78.700984],"raw":[2080.34375,780,552,1802.360498,1527.6,180,597.6],"qty":[2,12,78,230,6],"tr":[4.5,3.6,41.6768]},{"s":11122.421461,"n":1267.125167,"c":550.896605,"cap":4.95,"five":5540.198647,"src":[4166.695383,5684.108894,485.446002,656.370787,129.800395,0,0],"staff":[43,3,3,0,0,18,8.5,0],"ad":[17.963069,11.409711,7.718,0],"need":[5208.123503,6491.499134,7717.115002],"stock":2707.860862,"ring":1520.283122,"fx":[6.5,5.76,0,0,88.828096],"raw":[2288.378125,954,768,2035.077194,1786.94,210,657.36],"qty":[3,14,93,320,7],"tr":[4.5,3.6,41.6768]},{"s":12478.652514,"n":1502.10019,"c":732.853981,"cap":0,"five":5193.783424,"src":[4791.876045,6300.556231,483.800195,755.652265,134.767779,12,0],"staff":[43,3,3,0,0,18,8.5,0],"ad":[19.868329,11.748708,7.718,0],"need":[4931.428151,6402.166752,7794.794669],"stock":2989.637836,"ring":1684.474302,"fx":[6.5,5.76,0,0,80.566032],"raw":[2496.4125,1080,984,2139.417596,1967.88,270,717.12],"qty":[4,16,100,410,9],"tr":[4.5,3.6,41.6768]},{"s":13238.986491,"n":1623.101917,"c":939.366459,"cap":0,"five":4548.084883,"src":[5215.283297,6733.944814,499.289256,641.319864,140.149261,9,0],"staff":[43,3,3,0,0,18,8.5,0],"ad":[21.31704,12.422851,7.718,0],"need":[4357.889824,6019.566844,7594.459433],"stock":3221.608315,"ring":1802.428734,"fx":[6.5,5.76,0,0,78.442313],"raw":[2704.446875,1170,1200,2159.781025,1926.62,300,776.88],"qty":[4,17,112,500,10],"tr":[4.5,3.6,41.6768]},{"s":14206.711681,"n":1791.578022,"c":1015.712668,"cap":0,"five":3674.103212,"src":[5485.571187,7296.058498,486.253453,733.410638,183.617905,21.8,0],"staff":[43,3,3,0,0,18,8.5,0],"ad":[17.809698,14.835224,7.718,0],"need":[3549.332104,5325.769939,7070.180807],"stock":3527.469423,"ring":1961.723172,"fx":[6.5,5.76,0,0,90.082161],"raw":[2912.48125,1302,1392,2269.136455,1877.1,360,896.4],"qty":[5,19,120,580,12],"tr":[0,3.6,0]}],"y":[{"s":88191.35699,"n":7266.40385,"c":1109.853161,"cap":241.027493,"five":5756.035218,"src":[33275.607083,44809.689259,3433.315322,5943.809986,588.33534,140.6,0],"staff":[43,3,3,0,0,18,8.5,0],"ad":[131.682884,50.416493,80.309,0],"need":[5317.282266,6491.499134,7794.794669],"stock":3527.469423,"ring":1961.723172,"fx":[78.0,23.04,0,0,863.742409],"wave":[52336.187482,35855.169508,0],"goods":[21666.867386,8282.641375,5561.697629,14548.653933,14218.551966,1803.37333,5167.192839],"seats":[12,9,4,5],"cost":[3438.524584,278.783333,1.813167,4085.731285,67.821113],"cn":0,"os":0,"market":0},{"s":185191.998961,"n":17133.408614,"c":6282.156407,"cap":1781.713333,"five":4844.211433,"src":[108358.04944,45597.444479,10349.428336,10759.116241,5371.866819,2905.794886,1850.29876],"staff":[45,6,7,13,20,23,13,2],"ad":[353.213434,245.591408,114.516,48.758914],"need":[4364.358125,6462.671082,8711.360706],"stock":2654.045603,"ring":1495.690445,"fx":[156,161.28,291.72,334.5,1326.782757],"wave":[96180.381206,88480.35084,531.266915],"goods":[38936.236446,11484.202332,9025.468546,27127.288946,45081.144383,4773.389665,7783.031775],"seats":[13,10,4,4],"cost":[3477.724155,0,3.499833,3811.755759,73.617504],"cn":0,"os":0,"market":0},{"s":288072.965502,"n":28701.838547,"c":13587.788171,"cap":1209.976667,"five":5974.628577,"src":[156216.253152,61580.646795,16811.81199,13003.353884,12319.980333,14032.120177,14108.799171],"staff":[58,9,13,24,39,28,15,4],"ad":[592.374581,382.929393,143.304,203.751652],"need":[5621.671396,7045.916473,9803.026523],"stock":3231.500539,"ring":1866.127843,"fx":[234.0,299.52,538.56,1118.666042,1607.878042],"wave":[131609.806144,152594.558467,3868.60089],"goods":[54196.440381,15486.415085,12866.590979,39076.168988,66381.366213,7705.9368,10603.367165],"seats":[18,13,5,4],"cost":[4778.993625,140,14.463167,5054.339641,90.238431],"cn":5,"os":2,"market":194.277804},{"s":386525.518195,"n":41201.234709,"c":23530.042894,"cap":293.053333,"five":4811.437254,"src":[174986.016133,80798.364298,27139.879155,14864.659689,23716.905256,31877.471697,33142.221968],"staff":[75,15,21,39,54,33,17,7],"ad":[901.251791,555.412338,168.96,301.424499],"need":[4611.239077,7109.633902,9688.5581],"stock":3410.111853,"ring":1961.723172,"fx":[390.0,483.84,875.16,3012.366,1861.231695],"wave":[156300.765159,221898.085092,8326.667945],"goods":[63102.383067,18355.339878,15685.074549,47490.004891,79523.280922,11159.892306,11748.163882],"seats":[23,17,7,5],"cost":[6515.246649,122,28.799833,6929.495338,122.989766],"cn":9,"os":4,"market":420.772494},{"s":478924.044495,"n":53198.075162,"c":33320.845714,"cap":229.616667,"five":1637.150994,"src":[186331.858203,87278.196172,38590.946931,16464.085777,40210.782658,56685.501984,53362.67277],"staff":[85,21,31,58,66,38,19,10],"ad":[1240.802188,776.487921,193.368,375.263811],"need":[1507.771466,4833.443427,8681.46202],"stock":3383.837976,"ring":1961.723172,"fx":[546.0,714.24,1301.52,5891.20512,2091.76276],"wave":[171539.792629,294068.9156,13315.336265],"goods":[65803.789486,19536.265879,16938.300373,51078.806945,88777.881988,13879.79422,11676.548979],"seats":[24,18,9,8],"cost":[7581.678757,140,37.233167,8329.570449,145.996683],"cn":14,"os":6,"market":514.287935}],"total":{"s":1426905.884143,"n":147500.960883,"c":77830.686347,"cap":3755.387493}},gCopy={"years":[{"title":"从试款到补货","action":"首季试营七项，蔚然用达播选款、自播验日销，再把常销款送进老店和企业采购清单。","gate":"按款核退款后利润、二次补货和到账，逐项决定是否加投。"},{"title":"复制门店续单","action":"把沙湾试柜款铺到同一区域的连锁门店，钻汇云合并补货，蔚然按复订量增配跟单员。","gate":"第二家店能独立卖出并补货，回款覆盖下批采购后再扩店。"},{"title":"国内补货海外试单","action":"国内按区域买手订单排产，海外从在华选样转向季度订货，增配双语跟单和质检。","gate":"分市场核实到岸成本、退换损耗与尾款，再定海外备货量。"},{"title":"孵化主理人品牌","action":"数美把复订款开发成主理人系列，蔚然用漫剧试推衍生款，按预售订单安排首批生产。","gate":"核清图样权属，分开核算授权费与货款，系列盈利后再扩款。"},{"title":"分区扩连锁","action":"以区域样店带动配饰加盟角，按签约地区拓展内容授权，跨业订单单独配置产能。","gate":"样店回本再拓店，授权按到账扩区，跨业备货须留足周转金。"}],"months":[{"title":"现货试播","action":"七项试营先共用商户现货，达人演示珍珠扣的不同戴法，自播接答疑，园区约试戴。","gate":"核对货权、可售数与账号授权，缺货款暂停投放。"},{"title":"平日验款","action":"自播在平日复卖同款，店员记录试戴未买的原因，数美按退换反馈改底夹。","gate":"按款扣除退货、佣金和投流费，亏损款先改样。"},{"title":"首季验收","action":"七项逐笔对账，蔚然回访首批买家，钻汇云按商户补单核库存和工厂交期。","gate":"核原单交付、新增利润和到期实收，达标项才增场。"},{"title":"外部账号复播","action":"请外部达人复播首季盈利款，跟单员分账号记录新客，安排自播承接复购。","gate":"剔除老客重单，新增毛利能覆盖投放和跟单费才续排。"},{"title":"老店试柜","action":"把平日畅销的轻珠宝放进老店试柜，店员逐款登记售出、退换与缺码。","gate":"按终端实销补货，寄柜未售的货不计成交。"},{"title":"机构采购签样","action":"向企业采购人送审礼赠套装，数美确认材质与刻字，钻汇云核交期并分批交货。","gate":"签样、预付款到账后再排产，留足履约款。"},{"title":"联名小批预售","action":"邀主理人用非遗饰面开发联名款，先向会员预售，缩减低效场次的投放。","gate":"核清授权期限和分成，按实付订单锁料。"},{"title":"商户合单补货","action":"蔚然把预算加给能带来补单的店播，钻汇云汇总同款需求，按仓检余量分批发货。","gate":"复检积压先调班，交期无保障时暂停接急单。"},{"title":"外商到园选样","action":"安排双语跟单接待在华外商，数美留样报价，另向服饰买手试推可拆卸珠宝配件。","gate":"外商核币种和收款节点，跨业试单单独核成本。"},{"title":"门店二次订货","action":"按门店售罄款邀买手复订，把首店销售记录交给第二家店选款，优先保障老店补货。","gate":"核对两店独立订单与回款，调拨不算复订。"},{"title":"企业续订排产","action":"回访已验收的企业客户，按节庆批次确认续单，钻汇云预留仓检班次与备厂档期。","gate":"前批逾期先催收，新增备料以可用资金为限。"},{"title":"年度锁单复盘","action":"按款汇总门店、企业和会员复购，蔚然据实收排次年播期，钻汇云据签单安排产能。","gate":"核清待退款和应收账期，保留周转资金后再增岗。"}]}
+// Daily cash ledger. The fixed five-year benchmark is never used to generate revenue.
+const gNames=['区域日常经营','商品与专项服务','渠道与品牌孵化','园区经营','跨业开发','内容与产业订单','联合开发与连锁']
+const gLanes=['合作账号日销','达人专场与走播','联名共创','联营门店','境内企业采购','境外买手','自主系列']
+const gExtra=['渠道与孵化','园区独立订单','跨业开发','原创内容与带单','联合开发与连锁']
+let gYear=-1
+const gSum=(a,k)=>mSum(a,z=>z[k]||0),gMax=(a,k)=>Math.max(0,...a.map(o=>o[k]||0))
+function gAggregate(a){
+ const z={}
+ for(const k of ['rev','n','cost','flow','pay','rec','ad','add','boost','core','market','extra','outAd','hubAd','cap','dep','salary','onboard','clients','live','walk','buyer','partner','shows','creator','doors','batches','overseas','brand','direct','retail','units','lead','newBuy','reorder','buyerNew','adGain','leadOS','series','hcCost','hubFees','capLess','netAdd','reserveCost','fiscal'])z[k]=gSum(a,k)
+ for(const k of ['team','staff','crew','extraStaff','need','draw','fresh','hold','committed','safe','local','slots','stores','accounts','full','spaces','cashNeed','mktStaff','avgUnit','standalone','perMonth','payroll','freshHeads'])z[k]=gMax(a,k)
+ const end=a.at(-1)||{}
+ for(const k of ['ar','balance','payOpen','capCum','disp'])z[k]=end[k]||0
+ for(const k of ['channels','segments','laneN','sectorN','qty','required'])z[k]=(a[0]?.[k]||[]).map((v,i)=>mSum(a,r=>r[k][i]))
+ z.peakAt=a.find(r=>r.need===z.need)?.m||1
+ return z
+}
+function gBridge(x,Q,p,k){
+ const rows=[],years=[],sum=mSum,loss=k.path===2?.8:1,lag=k.path===3?15:0
+ const extended=k.future?60:12,pass=Q.phase>1&&k.path!==0&&k.path!==3&&p.n>0&&p.end>=0&&p.people>0
+ const base=p.start,normal=k.safe
+ const daily=bArr(extended*30+240,()=>({pay:0,rec:0})),prior=x.startB.live
+ const book=(t,n)=>{daily[t].pay+=n}
+ for(let j=0;j<p.trace.length;j++){book(j,p.trace[j].pay);daily[j].rec+=p.trace[j].rec}
+ let yearOpen=0
+ const accepted=[],prices=[44,6,2.4,21.4,24,30,24],limits=[7,7,15,15,30,45,15],span=[3,3,7,7,10,12,7]
+ let balance=0,ar=0,oldStaff=0,committed=base,capCum=0,run=0
+ const tape=(j,v,f,rev,days,prep,n=16)=>{
+   const start=30*j;book(start,f)
+   for(let t=0;t<n;t++){
+    const d=start+(n===1?14:Math.round(4+15*t/(n-1)))
+    book(Math.max(start,d-prep),v/n);daily[d+Math.ceil(days)].rec+=rev/n
+   }
+ }
+ let lastAccounts=0,lastDoors=0
+ for(let j=0;j<extended;j++){
+  const y=Math.floor(j/12),mo=j%12,first=j<3,ss=k.rows[j<12?j:9+j%3],month=j+1
+  if(!mo)yearOpen=balance
+  const r={m:month,year:y+1,live:ss.live,walk:ss.walk,buyer:ss.buyer,lead:ss.lead,newBuy:ss.newBuy,add:ss.add,boost:ss.boost,adGain:ss.adMargin,hubAd:ss.ad,local:ss.people+ss.service+ss.review,spaces:ss.rooms,rev:0,n:0,cap:0,dep:0,hubFees:0,required:[],lines:[],qty:[],channels:[],segments:[],laneN:[],sectorN:[]}
+  // One recurring sales cycle. The three service contracts must be renewed. New film orders use the original six-channel schedule.
+  let core=ss.lines.slice(0,7).map(v=>({...v}))
+  if(j>=12){
+   const film=x.rights.studio.m[j]
+   core[6]=k.path===0||k.path===3?{rev:0,v:0,f:film.fixed,tax:0,count:1}:{rev:film.gm*loss,v:film.cost*loss,f:film.fixed,tax:sum(film.lines,u=>Math.max(0,(u.gm-u.cost)*loss-u.fixed)*.25),count:1}
+  }
+  for(const [i,h] of core.entries()){
+   if(!first)tape(j,h.v,h.f+h.tax,h.rev,k.days[i],p.rs[i].prep,h.count||1)
+   const v={name:p.rs[i].name,rev:h.rev,cost:h.v+h.f+h.tax,n:h.rev-h.v-h.f-h.tax}
+   r.lines.push(v)
+  }
+  r.core=gSum(r.lines,'rev')
+  const go=pass&&j>=3
+  const net=x.data[y],on=(i)=>go&&net.lines[i][0]+net.lines[i][1]>.0001&&prior[i]?.m.some(q=>q>0)
+  const cap=y?gPlan.y[y].cn:0,foreign=y?gPlan.y[y].os:0
+  const carry=(t,key)=>rows[j-t]?.[key]||0
+  const cohort=(val,rate)=>mo===0?Math.floor(val*rate):val
+  // Units recruited from named lead pools. No notional revenues are used to plug a gap.
+  const each=go?1+Math.floor(cap/5):0
+  const accNew=on(0)?Math.floor((y?10:5)*.4*each):0
+  const admit=on(3)&&month>=5?8*each:0
+  if(mo===0){lastAccounts=cohort(lastAccounts,.68);lastDoors=cohort(lastDoors,.8)}
+  lastAccounts=on(0)?lastAccounts+accNew:0;lastDoors=on(3)?lastDoors+admit:0
+  const clients=on(4)&&month>=6?(y?40:20)*each:0
+  r.buyerNew=Math.floor(clients*.3)
+  r.reorder=Math.floor(carry(4,'signed')*.7+1e-6)
+  r.clients=clients;r.leadOS=on(5)&&month>=9?10*(1+Math.floor(foreign/2)):0
+  r.newOS=Math.floor(r.leadOS*.3)
+  const osNum=r.newOS+Math.floor(carry(2,'newOS')*.25)
+  // Head and vertical stream slots require a separate audience. The trial walk-in calendar is excluded.
+  const slots=gPlan.m[mo].qty
+  const heads=on(1)?Math.min(Math.floor(lastAccounts/6),slots[0]*each):0
+  const niche=on(1)?Math.min(lastAccounts,slots[1]*each):0
+  const walks=on(1)?Math.min(lastAccounts*2,Math.max(0,slots[2]*each-ss.walk)):0
+  const joint=on(2)&&month>=7?Math.min(Math.floor(lastDoors/8),Math.floor(lastAccounts/2)):0
+  const brands=on(6)&&month>12?Math.floor(Math.min(carry(6,'joint'),carry(3,'joint'))/3):0
+  r.joint=joint
+  let qty=[lastAccounts,walks+heads*8+niche*3,joint*15,lastDoors,r.buyerNew+r.reorder,osNum,brands]
+  if(!on(4))qty[4]=0
+  if(!on(5))qty[5]=0
+  // A channel's gross candidates can exceed demand. Apply the available annual purchase book by category once.
+  if(mo===0)for(let i=0;i<7;i++)accepted[i]=0
+  for(const [i,w] of [core[0].rev,core[1].rev,0,0,core[2].rev,0,0].entries())accepted[i]+=w
+  const guard=bArr(7,i=>Math.max(0,sum(net.lines[i])-accepted[i]-(i===0||i===1||i===4?sum(bArr(11-mo,n=>k.rows[j+n+1<12?j+n+1:9+(j+n+1)%3]),rr=>rr.lines[i===4?2:i].rev):0)))
+  const reserve=guard.map((v,i)=>Math.floor(v/(12-mo)/prices[i]+1e-6))
+  for(const i of [0,2,3,6])qty[i]=Math.min(qty[i],reserve[i])
+  lastAccounts=qty[0];lastDoors=qty[3]
+  const accept=qty.map((v,i)=>Math.min(Math.floor(v*loss+1e-6),reserve[i]))
+  const hh=Math.min(heads,Math.floor(accept[1]/8)),nn=Math.min(niche,Math.floor((accept[1]-hh*8)/3)),ww=Math.min(walks,Math.max(0,accept[1]-hh*8-nn*3))
+  accept[1]=hh*8+nn*3+ww
+  const incl=accept.map((q,i)=>q*prices[i])
+  incl.forEach((v,i)=>accepted[i]+=v)
+  r.signed=accept[4];r.qty=accept;r.channels=incl;r.market=sum(incl)
+  r.accounts=accept[0];r.partner=r.accounts;r.stores=accept[3];r.doors=r.stores;r.head=hh;r.niche=nn;r.walkPlus=ww;r.shows=ww+hh+nn;r.creator=accept[2];r.batches=accept[4];r.overseas=accept[5];r.brand=accept[6];r.series=joint
+  const seats=[Math.ceil(lastAccounts/6)+Math.ceil((heads+niche+walks+joint*15)/64),Math.ceil(lastDoors/12),Math.ceil((qty[4]+qty[5])/10),Math.ceil(brands/4)]
+  r.required=seats;r.teamPacks=each;r.budgetCount=qty;r.domestic=cap;r.foreign=foreign
+  r.mktStaff=sum(seats)+Math.ceil(sum(seats)*18/42)
+  r.onboard=Math.max(0,r.mktStaff-oldStaff)*(389/60)
+  oldStaff=r.mktStaff
+  r.outAd=lastAccounts*.3+(heads+niche+walks)*.15+admit*.2+clients*.04+r.leadOS*.06
+  // Allow for the full cost of the additional team including overhead, and a one-time joining cost.
+  const staffing=r.mktStaff*(4601.5/60/12),fixed=staffing+r.onboard+r.outAd
+  r.hcCost=staffing
+  const share=qty.map((v,i)=>v*prices[i]),den=sum(share)
+  for(const [i,rev]of incl.entries()){
+    const u=prior[i],tx=u.trade,netRate=u.rate*(1-u.cst-.015),varCost=rev*(1-tx-netRate)
+    const overhead=den?fixed*share[i]/den:(i===0?fixed:0)
+    const residual=rev*netRate-overhead,bonus=.03*Math.max(0,residual)
+    const tax=.25*(Math.max(0,residual-bonus)+tx*rev),cost=varCost+overhead+bonus+tax
+    if(!first)tape(j,varCost,overhead+bonus+tax,rev,limits[i]+lag,span[i],Math.min(16,Math.max(1,accept[i])))
+    r.laneN.push(rev-cost);r.lines.push({name:gLanes[i],rev,cost,n:rev-cost})
+  }
+  // Entire additional portfolios run on their own source schedules. The trial quarter defers their clock by three months.
+  const v=go?x.gOps[j-3]:null
+  r.extraStaff=0;r.crew=0;r.hubFees=0
+  for(let i=0;i<5;i++){
+    const [sale,profit,fix,ad,staff,dep,investment,crew]=v?.[i]||[0,0,0,0,0,0,0,0]
+    const rev=sale*loss,baseCost=sale-profit,locked=Math.min(baseCost,Math.max(dep,fix+ad+dep))
+    const cost=locked+(baseCost-locked)*loss,net=rev-cost
+    r.segments.push(rev);r.sectorN.push(net);r.extraStaff+=staff;r.crew+=crew;r.hubFees+=ad
+    r.cap+=investment;r.dep+=dep
+    if(v)tape(j,(baseCost-locked)*loss,locked-dep+investment,rev,[15,7,30,30,30][i]+lag,[3,2,7,12,7][i],16)
+    r.lines.push({name:gExtra[i],rev,cost,n:net})
+  }
+  r.extra=sum(r.segments);r.ad=r.hubAd+r.outAd+r.hubFees;r.team=r.local+r.mktStaff+r.extraStaff;r.freshHeads=r.team-(rows.at(-1)?.team||0)
+  r.rev=gSum(r.lines,'rev');r.cost=gSum(r.lines,'cost');r.n=r.rev-r.cost
+  r.pay=0;r.rec=0;r.arOpen=ar;r.open=balance;r.low=balance
+  for(let d=30*j;d<30*(j+1);d++){
+   let z=daily[d];balance-=z.pay
+   if(balance<r.low){r.low=balance;r.minDay=d%30+1}
+   balance+=z.rec;r.pay+=z.pay;r.rec+=z.rec;z.net=balance
+  }
+  ar+=r.rev-r.rec;r.ar=ar;r.balance=balance;r.flow=r.rec-r.pay
+  capCum+=r.cap-r.dep;r.capCum=capCum;run+=r.n;r.payOpen=run-balance-ar-capCum
+  r.standalone=Math.max(0,yearOpen-r.low)+normal;r.perMonth=Math.max(0,r.open-r.low)+normal;r.draw=Math.max(0,-r.low);r.need=r.draw+normal;r.fresh=Math.max(0,Math.ceil(r.need/10-1e-8)*10-committed)
+  committed+=r.fresh;r.committed=committed
+  rows.push(r)
+ }
+ for(let i=0;i<extended/12;i++)years.push(gAggregate(rows.slice(i*12,i*12+12)))
+ const all=gAggregate(rows),y1=years[0],qs=bArr(4,i=>gAggregate(rows.slice(3*i,3*i+3)))
+ return {all,rows,years,y1,qs,pass,daily:daily.slice(0,extended*30),firstGap:rows.find(r=>r.fresh>.001)?.m||0,ask:Math.max(p.start,y1.committed),plan:x.data.map(v=>({s:v.s,n:v.n}))}
+}
 let mPath=1,mAd=2,mPick=3,mPage=0
-const mPaths=['守住现量','逐月验证','订单八成','晚收15天']
+const mPaths=['七项续营','分批起量','订单八成','晚收15天']
 const mRoi=[0,6,9,12]
 const mSum=(list,f=t=>t)=>list.reduce((s,t,i)=>s+f(t,i),0)
 function mTotals(rows){
@@ -10232,10 +10415,10 @@ function bPlan(x,m,Q,L){
  const K=mRoi[mAd],mx=mRun(x,Q,p,mPath,K),base=mRun(x,Q,a,1,9),hold=mRun(x,Q,a,0,0)
  const old=Q.budget,r=x.startB
  const oldStaff=mSum(r.base),retry=mSum(r.oldC)-mSum(r.oldCap)
- const risk={n:p.n+oldStaff,cash:p.end+retry}
+ const risk={n:a.n+oldStaff,cash:a.end+retry}
  const recon=p.up,v=p.rs.map(d=>d.n),split=[v[0]+v[1]+v[2]-recon+v[6],v[3],v[4],v[5],recon]
- const {y1,all,years}=mx
- return {p,normal:a,stress,slow,old,oldStaff,retry,risk,split,mx,y1,all,years,baseY:base.y1,holdY:hold.y1,basePeak:base.peak,priorYear:81591.91,priorNet:8221.66}
+ const g=gBridge(x,Q,p,mx),{y1,all,years}=g
+ return {p,g,normal:a,stress,slow,old,oldStaff,retry,risk,split,mx,y1,all,years,baseY:base.y1,holdY:hold.y1,basePeak:base.peak,priorYear:81591.91,priorNet:8221.66}
 }
 
 function bBook(D){
@@ -10279,101 +10462,194 @@ function bFine(D){
 }
 const mMoney=(v)=>bF(v)+' 万元'
 const mCell=(text,value)=>'<div><span>'+text+'</span><strong>'+value+'</strong></div>'
-const mIntro=D=>{
- const k=D.mx
- const mode=k.future?'五年经营计划':'当前仅测首年'
- return '<div class="mHead">'+bCap(mode+'　/　全盘合计',mPaths[mPath]+' · 条件推演')+
-  '<div class="qnumbers mHeadline">'+mCell((k.future?'五年':'首年')+'总营业额',bY(D.all.rev)+'<em>亿元</em>')+mCell((k.future?'五年':'首年')+'总利润（税后）',bF(D.all.n)+'<em>万元</em>')+'</div>'+
-  '<div class="mSub">'+(k.future?'首年营业额 '+bY(D.y1.rev)+' 亿元，税后利润 '+mMoney(D.y1.n)+'。':'尚未启用第三批。')+
-  (k.future?'后四年按首年末常规业务续做，新增项目另审。':'')+'</div>'+
-  (k.peak>D.normal.start?'<div class="mWarning">本情景比原额度多需 '+mMoney(k.peak-D.normal.start)+'，未落实前不得扩量。</div>':'')+'</div>'
+const gTot=gPlan.total,gAdd=m=>bF(m,0),gFmt=n=>bF(n,1).replace(/\.0$/,'')
+const gMetric=(a,b,c)=>'<div class="mMetric">'+[a,b,c].map(([n,v])=>mCell(n,v)).join('')+'</div>'
+
+const gHint=(title,copy)=>'<div class="gHint"><b>'+title+'</b><div>'+copy+'</div></div>'
+const gHeader=(s,a)=>'<div class="gHdr"><b>'+s+'</b><span>'+a+'</span></div>'
+const gCashKw=(v,n=2)=>bF(v,n)+' 万'
+function gCover(D){
+ const a=D.g.y1,b=gPlan.y[0],k=D.g
+ return gHeader('五年基础规划','全产业 · 亿元')+
+ gMetric(['总营业额目标',bY(gTot.s)],['税后总利润目标',bY(gTot.n)],['税后利润率',bF(gTot.n/gTot.s*100)+'%'])+
+ bTip('按最终对外成交扣退、去重。全链税后含商户及工厂，项目公司和钻汇收益在下方分账。')+
+ gHint('首季用达播试款，跨店补货决定扩张','蔚然用达人首发筛出可复播款。钻汇云合并门店订单，数美留样，工厂按季供货。能跨店复订、换主播仍有利润的系列，再独立做品牌。')+
+ '<div class="gBar">'+[['gAnnual62','逐年看增长'],['gStart62','首年逐月'],['gFunds62','投入与回款']].map(([id,t])=>'<a href="#'+id+'">'+t+' ›</a>').join('')+'</div>'
 }
+function gYearDetail(D,i){
+ const u=gPlan.y[i],v=D.g.years[i],b=gPlan.y[i-1],w=D.g.years[i-1],co=gCopy.years[i]
+ const inc=u.src.map((amount,j)=>({j,amount:amount-(b?b.src[j]:0)})).sort((x,y)=>y.amount-x.amount)
+ const basis=i?'比上年增加 '+bY(u.s-b.s)+' 亿，增量最大的是':'首年规模主要来自'
+ const str=[0,1].map(k=>gNames[inc[k].j]+' '+bY(inc[k].amount)+' 亿').join('、')
+ const annualMix=mGrid(['来源 / 亿','当年','较上年'],gNames.map((n,j)=>[n,bY(u.src[j]),b?bS((u.src[j]-b.src[j])/1e4):'—']).concat([['基础规划',bY(u.s),b?bS((u.s-b.s)/1e4):'—']]))
+ const origin= bMore('基础规划的七块业务与资源',annualMix+
+ bRow('专项获客','渠道佣投、跨业获客、园区内容、联合获客分别为 '+u.ad.map(o=>bF(o)).join('、')+' 万元。'+(!i?'另含复投 36 万与走播制作投放 27 万，原成本已列。':''))+
+ bRow('人手与区域','商品专项 '+u.staff[0]+' 岗，渠道、跨业、内容、连锁分别 '+u.staff.slice(1,5).join('、')+' 岗，园区基础与增配 '+gFmt(u.staff[5]+u.staff[6])+' 岗，另配 '+u.staff[7]+' 个制作组。国内、境外拓展单元 '+u.cn+'、'+u.os+' 个。各组按自身峰值列示。')+
+ bRow('蔚然两账','含安全垫，正常需 '+gCashKw(u.need[0])+'，晚收 15 天需 '+gCashKw(u.need[1])+'。五账经营现金 '+gCashKw(u.c)+'，购置与押金 '+gCashKw(u.cap)+'。与分批排期全链测算分开看。'))
+ const data=gHint('第 '+(i+1)+' 年　'+co.title,co.action+' '+co.gate)+
+ bRow('增长来源',basis+str+'。')+origin
+ if(!v)return data+bTip('当前未选第三批，分批排期只测首年。')
+ const goods=v.channels.map((n,j)=>n+([0,1,4].includes(j)?gSum(D.g.rows.slice(i*12,i*12+12).map(v=>v.lines[j===4?2:j]),'rev'):0))
+ const k=D.g,cn=Math.max(0,u.goods[4]-goods[4]),a=cn/24
+ const months=i?12:7,orders=Math.ceil(a),buyers=Math.ceil(orders/3),follow=Math.ceil(orders/(10*months))
+ return data+
+ gMetric(['排期成交 / 亿',bY(v.rev)],['排期税后 / 亿',bY(v.n)],['成交差额 / 亿',bY(u.s-v.rev)])+
+ bRow('订单来源','七项 '+bY(v.core)+' 亿，新增渠道 '+bY(v.market)+' 亿，专项 '+bY(v.extra)+' 亿。'+(w?'比上年增加 '+bY(v.rev-w.rev)+' 亿。':'先执行 90 天试营，验收后再排新增订单。'))+
+ bRow('接单能力','合作账号峰值 '+v.accounts+' 个，联营累计 '+v.doors+' 店月，境内企业 '+v.batches+' 批，境外买手 '+v.overseas+' 批。核心达播 '+v.live+' 场，联名 '+v.creator+' 场。')+
+ bRow('投放与人手','达播投放 '+bF(v.hubAd)+' 万，渠道拓展 '+bF(v.outAd)+' 万，专项获客含佣金 '+bF(v.hubFees)+' 万。合计峰值 '+gFmt(v.team)+' 岗，另需 '+v.crew+' 个制作组。')+
+ bRow('资金安排','不动用往年结余，需备 '+gCashKw(v.standalone)+'。实收 '+bY(v.rec)+' 亿，实付 '+bY(v.pay)+' 亿，年末应收 '+bY(v.ar)+' 亿。')+
+ (cn>.01?bRow('采购缺口','境内采购还差 '+bY(cn)+' 亿元。按每批净额 24 万元折合 '+gAdd(Math.ceil(a))+' 批。要由连锁总部列明分店、款号、单批金额和交期。')+
+ bMore('补足采购差额需要多少客户和人手',bTip('假设每家一年独立验收 3 批，需另有 '+gAdd(buyers)+' 家等量客户。按'+(i?'全年 12 个月':'第 6 至 12 月')+'交付、每人月跟进 10 批，至少再配 '+gAdd(follow)+' 名一线跟单。按交付后 30 天收款，月均新增应收约 '+bF(cn/months)+' 万元。')+bTip('这是对履约能力的反推。上述人手、应收和订单尚未纳入排期。老买手、联营柜台与总部采购先核付款主体，避免一批货记两次。')):'')+
+ bMore('核对商品、专项及全成本',mGrid(['商品 / 亿','规划','排期','差额'],gLanes.map((n,j)=>[n,bY(u.goods[j]),bY(goods[j]),bY(u.goods[j]-goods[j])]))+
+ bTip('首期轻珠宝、实物走播和小批补货并入对应商品。此表只看七类商品，与七块业务交叉，不重复汇总。')+
+ mGrid(['业务 / 万','净成交','税后'],[['起盘七项',v.core,v.n-mSum(v.laneN)-mSum(v.sectorN)],...gLanes.map((n,j)=>[n,v.channels[j],v.laneN[j]]),...gExtra.map((n,j)=>[n,v.segments[j],v.sectorN[j]]),['合计',v.rev,v.n]])+
+ bTip('含税总成本 '+bF(v.cost)+' 万元，含折旧 '+bF(v.dep)+' 万元。购置与投入另付 '+bF(v.cap)+' 万元。首期七项中内容委托按六类合同假设测算，专项已剔除同一笔。'))
+}
+function gAnnual(D){
+ const g=D.g,a=g.all
+ const link=(i)=>'<button type="button" data-gyear="'+i+'" aria-expanded="'+(gYear===i)+'">'+(i+1)+' 年 '+(gYear===i?'⌃':'⌄')+'</button>'
+ const data=gPlan.y.flatMap((z,i)=>{
+  const u=g.years[i]
+  return [[link(i),bY(z.s),bY(z.n),u?bY(u.rev):'—'],...(i===gYear?['<tr class="mActiveRow"><td colspan="4"><div class="mDetail">'+gYearDetail(D,i)+'</div></td></tr>']:[])]
+ })
+ const alive=g.years.length===5
+ return '<div id="gAnnual62" class="gSheet">'+gHeader('五年增长从哪里来','点年份查账 · 亿元')+
+ bTip('左侧为三批业务的基础规划，右侧为“'+mPaths[mPath]+'”条件下的预计成交。两者均待签单验证。')+
+ mGrid(['年度','规划成交','规划税后','排期成交'],data.concat([['五年',bY(gTot.s),bY(gTot.n),alive?bY(a.rev):'—']]))+
+ (alive?bRow('差额待核','按排期五年成交 '+bY(a.rev)+' 亿、税后 '+bY(a.n)+' 亿。距规划分别差 '+bY(gTot.s-a.rev)+' 亿、'+bY(gTot.n-a.n)+' 亿。未签意向和并购估值不计入。'):'')+
+ bMore('分年对照利润与现金',mGrid(['年份','规划税后','排期税后','排期净现金'],g.years.map((v,i)=>[(i+1)+' 年',bY(gPlan.y[i].n),bY(v.n),bY(v.flow)]).concat([[alive?'累计':'首年',bY(alive?gTot.n:gPlan.y[0].n),bY(a.n),bY(a.flow)]]))+bTip('单位亿元。排期净现金已扣资本支出，不含融资与分红。汇总前保留原始精度。'))+
+ (alive?gGaps(D):'')+'</div>'
+}
+function gGaps(D){
+ const a=D.g.all
+ const goods=gLanes.map((n,i)=>({name:n,v:a.channels[i]+([0,1,4].includes(i)?mSum(D.g.rows,v=>v.lines[i===4?2:i].rev):0),base:mSum(gPlan.y,v=>v.goods[i])}))
+ const remain=mSum(gPlan.y,v=>v.src[0]+v.src[1]-mSum(v.goods)),film=mSum(D.g.rows,v=>v.lines[6].rev)
+ const others=[{name:'独立服务等',v:a.core-film-mSum(goods,v=>v.v)+a.market,base:remain}]
+ const extra=gExtra.map((name,i)=>({name:i===3?'含品牌短剧':name,v:a.segments[i]+(i===3?film:0),base:mSum(gPlan.y,v=>v.src[i+2])}))
+ const out=goods.concat(others,extra).sort((x,y)=>y.base-y.v-x.base+x.v),main=out[0]
+ return bMore('还差哪些订单才能达到规划',bRow('先补哪一项',main.name+'差额最大，约 '+bY(main.base-main.v)+' 亿。先核终端买家、真实交期和回款，再评估是否扩大团队。')+
+ mGrid(['对外 / 亿','规划','排期','差额'],out.map(z=>[z.name,bY(z.base),bY(z.v),bY(z.base-z.v)]).concat([['五年合计',bY(gTot.s),bY(a.rev),bY(gTot.s-a.rev)]]))+
+ bRow('如何补单','蔚然先从付费复订门店找总部采购人，争取下一季框架订单。数美留样、钻汇云核两家工厂的交期，门店分批验收。框架额度不计收入，按实付和验收补入。')+bTip('区域与商品专项按七类商品和其他服务拆开。品牌短剧归入内容，完整承接专项延后三个月，超出第五年的进度留到下一周期。'+
+ '只有付款人与订单均独立才合计。采购后在同一体系零售，仅记最终成交。'))
+}
+function gTests(D){
+ const g=D.g,k=D.mx
+ return '<div class="mChoice">'+bPick(mPaths,'mpath',mPath)+
+ bTip(['按第三月产能续做，七项以外的新增渠道与专项暂缓。','按季复核。默认假定复订、供货及追加周转获批，未获批可切换“七项续营”。','首期和拓展按八成兑现，按实收调整下轮复订。专项变动支出随单，固定、投放和购置支出保留。','回款推迟 15 天，冻结拓展、加岗和加投。继续履约所需额度另审。'][mPath])+
+ bMore('试算达播加投回报　·　当前'+(k.roi?k.roi+' 倍':'不加投'),'<div class="mAdTitle">多投 1 元，带来多少扣退后净成交</div>'+bPick(['不追加','6 元','9 元','12 元'],'mad',mAd)+
+ bTip('只测七项中的达播增投。基础投放每月 3 万元，追加依次为 3、6、9 万元，新增成交不超过当月基础达播净销的 15%。每元需带回 '+(Number.isFinite(k.threshold)?bF(k.threshold):'待核')+' 元净成交才能覆盖投费。')+
+ bTip('首年追加 '+bF(g.y1.add)+' 万元，净增成交 '+bF(g.y1.boost)+' 万元，扣增投后的经营贡献 '+bS(g.y1.adGain)+' 万元，未扣奖金与所得税。若低于保本线，次月停加。与基础规划三档投流不重计。'))+'</div>'
+}
+function gMonth(D,i){
+ const g=D.g,r=g.rows[i],z=gPlan.m[i],co=gCopy.months[i],before=g.rows[i-1],a=D.mx.rows[i]
+ const val=before?'，较上月 '+bS(r.rev-before.rev)+' 万':''
+ const test=g.pass||i<3
+ const why=before&&i===3?'七项较上月 '+bS(r.core-before.core)+' 万，渠道新增 '+bF(r.market)+' 万，专项新增 '+bF(r.extra)+' 万。':''
+ return '<div class="mDetail">'+gHint('第 '+r.m+' 月 · '+(test?co.title:'维持七项经营'),(test?co.action+co.gate:'复核已排订单、退换与余款，暂缓新渠道。'))+
+ bRow('营业额','本月 '+bF(r.rev)+' 万'+val+'。'+why+'基础规划当月 '+bF(z.s)+' 万，差 '+bF(z.s-r.rev)+' 万。')+
+ bRow('预计排量','达播 '+r.live+' 场、非标走播 '+r.walk+' 场、买手 '+r.buyer+' 单。'+(g.pass&&i>=3?'另排合作账号 '+r.accounts+' 个，专场与增排走播 '+r.shows+' 场，联营 '+r.stores+' 店，境内企业 '+r.batches+' 批，海外 '+r.overseas+' 批。':''))+
+ bRow('投放与拓客','达播投放 '+bF(r.hubAd)+' 万，其中加投 '+bF(r.add)+' 万，预计增销 '+bF(r.boost)+' 万。渠道拓展 '+bF(r.outAd)+' 万，专项获客含佣 '+bF(r.hubFees)+' 万。')+
+ bRow('谁来承接','首期团队 '+gFmt(r.local)+' 岗，渠道 '+gFmt(r.mktStaff)+' 岗，专项 '+gFmt(r.extraStaff)+' 岗。'+(i?'比上月'+(r.freshHeads>=0?'增加':'减少')+gFmt(Math.abs(r.freshHeads))+' 岗。':'')+'共用或短租 '+r.spaces+' 个核心棚位。')+
+ bRow('收支安排','实收 '+bF(r.rec)+' 万，实付 '+bF(r.pay)+' 万，月末应收 '+bF(r.ar)+' 万。'+(r.fresh>.001?'开月前另批 '+gAdd(r.fresh)+' 万，累计额度至 '+gAdd(r.committed)+' 万。':'沿用 '+gAdd(r.committed)+' 万周转上限。'))+
+ bMore('查看本月订单和成本',mGrid(['业务 / 万','净成交','总成本','税后'],r.lines.filter(z=>z.rev||z.cost).map(v=>[v.name,v.rev,v.cost,v.n]).concat([['合计',r.rev,r.cost,r.n]]))+
+ bTip('已含货品、佣金、履约、售后、人工、场地、营销、税费与折旧。投资与购置另付 '+bF(r.cap)+' 万，折旧 '+bF(r.dep)+' 万。')+
+ (i>=3&&g.pass?bTip('外部增排头部 '+r.head+' 场、垂类 '+r.niche+' 场、走播 '+r.walkPlus+' 场。联名 '+r.creator+' 场。境内接洽 '+r.clients+' 家，本期拟首签 '+r.buyerNew+'、续订 '+r.reorder+' 批，按交付能力取低。'):'')+
+ bTip('首期七项中的配套业务按独立合同验收。按预计数量与单价核验。')+
+ mGrid(['服务','数量','单位','单价 / 元'],a.lines.slice(3,6).flatMap(u=>u.items.filter(v=>v.q).map(v=>[v.name,gAdd(v.q),v.unit,gAdd(v.price)]))))+
+ bMore('核对七项的复播、排班与回款',mExplain(D,a))+'</div>'
+}
+function gMonthly(D){
+ const g=D.g,y=g.y1,rs=g.rows.slice(0,12),m=mPage
+ const hdr=[['月','营业额','税后利润','净现金'],['月','起盘七项','新增渠道','产业专项'],['月','营销 / 万','岗位','达播场次'],['月','实收','实付','所需周转'],['月','规划成交','排期成交','差额']]
+ const val=(r,t)=>[[r.rev,r.n,r.flow],[r.core,r.market,r.extra],[r.ad,gFmt(r.team),gAdd(r.live)],[r.rec,r.pay,r.need],[t.s,r.rev,t.s-r.rev]][m]
+ const data=rs.flatMap((z,i)=>[['<button type="button" data-mpick="'+i+'" aria-pressed="'+(mPick===i)+'">'+(i+1)+' 月 '+(mPick===i?'⌃':'⌄')+'</button>',...val(z,gPlan.m[i])],...(mPick===i?['<tr class="mActiveRow"><td colspan="4">'+gMonth(D,i)+'</td></tr>']:[])])
+ return '<div class="mInside" id="gStart62">'+gHeader('首年逐月推演','全盘 · 万元')+gTests(D)+
+ gMetric(['营业额',bF(y.rev)],['税后利润',bF(y.n)],['全年净现金',bF(y.flow)])+
+ bTip('首季 '+bF(D.p.rev)+' 万，后九个月 '+bF(y.rev-D.p.rev)+' 万。与全年规划 '+bY(gPlan.y[0].s)+' 亿元相差 '+bY(gPlan.y[0].s-y.rev)+' 亿元。')+
+ '<div class="mPicker">'+bPick(['营业利润','业务起量','团队投流','周转资金','对照规划'],'mpage',m)+'</div>'+
+ bTip(['点月份看单量、收付和逐项利润。','七项、外部新增渠道和专项按订单分别归属。','营销含达播投放、渠道拓展及专项获客佣投。岗位按全时当量，全年行列峰值。','先付后收，含 500 万安全垫。已滚入前期余额，全年行列最高值。','基础规划为三批全盘。排期由订单、成本和正式接入时间推算，缺口暂缓入账。'][m])+
+ mGrid(hdr[m],data.concat([['全年',...val(y,gPlan.y[0])]]))+
+ bMore('逐季看起量和投放',mGrid(['季度','成交 / 万','营销 / 万','岗位峰值'],g.qs.map((r,i)=>[(i+1)+' 季',r.rev,r.ad,gFmt(r.team)]))+
+ bRow('增量核验','同款留一组不加投的场次。扣退款、老客重合和渠道佣金后，新增贡献为正才买下一轮流量。已满产时先查供货量，避免多投却挤掉原订单。')+
+ bRow('投流顺序','首季先测达播。用同款对照场看扣退净增量，复播能盈利才加投。店播与私域接复购，用独立小票确认第二次成交。')+
+ bRow('分工','蔚然用吱了排达人、拍剪投与回访。钻汇调商户常销款，数美签样，钻汇云合批。元衡按款号复核库存、利润和回款。'))+
+ gRules(D)+'</div>'
+}
+function gRules(D){
+ return bMore('打开排量公式与成本假设',
+ bRow('达播与补货','每场 10 万元，退货 25%、分流 20% 后留 6 万。第 4 月起按上月 90% 复播，另约 20 场，受库存与每棚 32 场限制。小批补货每单 10 万，按上月 70% 复订、新线索 20 家签 25%。连续两月棚位利用率达 85% 且能覆盖成本，增 1 棚、4 岗。')+
+ bRow('合作账号','每组首年每月接洽 5 个账号，次年起 10 个，按 40% 上线、跨年续约 68%。每号每月 20 天 × 日均 50 笔净单 × 550 元，剔重 20% 后 44 万元。头部、垂类和走播逐场核，单场分别按 48、18、6 万元。')+
+ bRow('联营与品牌','第 5 月起每组每月试 8 店，跨年留 80%，每店月净销 21.4 万。第 7 月起每 8 店及 2 个账号共同支持 1 个联名系列，每月 15 场，每场 75 件 × 500 元，扣退重后留 2.4 万。次年起，前两季都复测的系列每 3 个试做 1 个自有系列，每月 400 件 × 600 元，需独立预售。')+
+ bRow('境内外采购','第 6 月起每组每月接洽 20 家企业，次年起 40 家。按 30% 首签，每隔 4 个月按实交批次的 70% 续订，每批净额 24 万。第 9 月起每组月询 10 家外商，30% 首采，隔两月追 25% 复订，每批 30 万。')+
+ bRow('专项预算','合作账号每月 0.3 万元，独立专场及增排走播每场 0.15 万元。每家新试柜 0.2 万元。按境内外有效采购线索每条 400、600 元核拓客费。达人佣金和渠道执行费随成交另计。')+
+ bRow('区域扩张','以沙湾 1 组为起点。每核实 5 个国内拓展单元、2 个海外单元，各增加 1 个对应拓客组。各类月接单上限按全年剩余需求扣已排七项、分摊至余月，再与可交付整单取低。未成交不得补记。')+
+ bRow('新增团队','每 6 账号、64 场、12 家店、10 个采购批次、4 个自有系列各配 1 岗，支持岗按一线 18/42 增配。按基础模型每 60 岗年综合固定费 4,601.5 万、开办 389 万折算。渠道人员为运营与协调岗，合作方播场及工厂履约按单结算。')+
+ bRow('产业专项','沿用基础方案渠道、园区、跨业、内容、联合开发的逐月订单与成本，整体延后 3 个月，期外订单不提前。先扣已计的品牌短剧。默认假设预算、授权与订单能按期落实，首季未通过则选择七项续营。')+
+ bRow('跨年成本','第 2 年起仅七项中的前六项按首年末季产能续做。短剧按六项合同节奏另算。新增渠道沿用原结算率、供货贡献率及直接成本，另扣坏账附加、正贡献奖金 3% 和估计所得税 25%。专项沿用原税后成本，八成测试保留固定与获客开支。')+
+ bTip('以上是排期假设，均待签约和报价验证。达播、自播和联营共用订单号比对，内部调货、代工转付和已有顾客不重计。投资退出、未签估值及带动效应均未加回。'))
+}
+function gFunds(D){
+ const k=D.g,y=k.y1,n=k.firstGap
+ return '<div id="gFunds62" class="gSheet">'+gHeader('资金怎样跟上','先付后收 · 万元')+
+ bRow('首期授权','90 天拟批 '+gAdd(D.p.start)+' 万，含 '+gAdd(D.p.safe)+' 万安全垫。'+(n&&n<=12?'第 '+n+' 月前须再批 '+gAdd(k.rows[n-1].fresh)+' 万。':'首年按当前条件可在首期额度内周转。'))+
+ bRow('首年上限','分批周转至 '+gAdd(y.committed)+' 万，最紧在第 '+y.peakAt+' 月。未获追加额度，暂停扩岗及备货，只接能按期交付的订单。')+
+ bMore('查看每次增批和五年周转',mGrid(['首次 / 增批','当月需要','增批','累计额度'],k.rows.slice(0,12).filter((v,i)=>!i||v.fresh>0).map((v,i)=>[v.m+' 月',v.need,gAdd(i?v.fresh:D.p.start),gAdd(v.committed)]))+
+ mGrid(['年度','当年独立','留存滚动','期末应收'],k.years.map((z,i)=>[i+1+' 年',z.standalone,z.need,z.ar]))+
+ bTip('当年独立按年初可用现金为零，承接跨年应收。留存滚动假设全链现金可统筹、盈余全留存。500 万安全垫只保留一次。各年峰值不能相加。未获各主体书面同意前，分账核实可用额度。')+
+ bRow('资金来源','优先用已收货款周转，先锁退款和到期货款。项目公司、商户、工厂各自核清可用额度与备货责任。超出可动用余额的部分，由双方另议出资或缩减批次，未计贷款到账。')+
+ bRow('付款规则','每月按 30 天。月初先付固定开支和购置，交付前备货，回款不早于验收。新增渠道验收后 7 至 45 天到账，产业专项 7 至 30 天。无分期、借款或股东出资入账。')+
+ bRow('首年核算','税后 '+bF(y.n)+' 万，减应收 '+bF(y.ar)+' 万，加回折旧 '+bF(y.dep)+' 万，减购置等 '+bF(y.cap)+' 万，净现金 '+bF(y.flow)+' 万。各项按未舍入值合计。'))+
+ bTip('原有开支能退出是试营前提。若原基础收支同时延续，计划首季税后 '+bS(D.risk.n)+' 万、净现金 '+bS(D.risk.cash)+' 万，先审合同和人员安排。')+'</div>'
+}
+function bExport(D,round){
+ const {mx:k,g,p}=D
+ const map=(t,a)=>[t,...a.map(v=>typeof v==='number'?round(v):v)]
+ const lines=[
+ ['V62 · 五年基础规划','金额均为万元，按扣退去重后对外净成交。各表不叠加。'],
+ ['规划年度','规划成交','全链税后','五账经营现金','蔚然周转','晚收15天',...gNames],
+ ...gPlan.y.map((v,i)=>map('第'+(i+1)+'年',[v.s,v.n,v.c,v.need[0],v.need[1],...v.src])),
+ map('规划合计',[gTot.s,gTot.n,gTot.c]),['排期试算',mPaths[mPath],'达播加投倍数',k.roi,'未核签单与投放均为假设'],
+ ['排期年度','净成交','税后','全成本','实收','实付','净现金','起盘七项','新增渠道','专项','达播投放','拓展费用','专项获客','岗位峰值','独立峰值','留存峰值','应收','距基础成交差额','距基础利润差额'],
+ ...g.years.map((v,i)=>map('第'+(i+1)+'年',[v.rev,v.n,v.cost,v.rec,v.pay,v.flow,v.core,v.market,v.extra,v.hubAd,v.outAd,v.hubFees,v.team,v.standalone,v.need,v.ar,gPlan.y[i].s-v.rev,gPlan.y[i].n-v.n])),
+ map(k.future?'排期合计':'已测首年',[g.all.rev,g.all.n,g.all.cost,g.all.rec,g.all.pay,g.all.flow]),
+ ['排期月','净成交','全成本','税后','起盘七项','新增渠道','专项','营销合计','达播投放','其中加注','加注增销','投放贡献','拓展费','专项获客','岗位当量','制作组','共用棚位','七项达播','七项走播','买手单','合作账号','头部','垂类','增排走播','联名场','联营店','境内批次','境外批次','自有系列','实收','实付','净现金','累计净额','应收','折旧','购置等','当月需备','累计上限','增批','当年独立需备','原首年目标'],
+ ...g.rows.map(z=>map(z.m,[z.rev,z.cost,z.n,z.core,z.market,z.extra,z.ad,z.hubAd,z.add,z.boost,z.adGain,z.outAd,z.hubFees,z.team,z.crew,z.spaces,z.live,z.walk,z.buyer,z.accounts,z.head,z.niche,z.walkPlus,z.creator,z.stores,z.batches,z.overseas,z.brand,z.rec,z.pay,z.flow,z.balance,z.ar,z.dep,z.cap,z.need,z.committed,z.fresh,z.standalone,gPlan.m[z.m-1]?.s??''])),
+ ['境内采购差额核验','规划 / 万','排期 / 万','差额 / 万','等价批次','客户当量（年3批）','新增跟单下限','月均新增应收 / 万'],
+ ...g.years.map((z,i)=>{const target=gPlan.y[i].goods[4],value=z.channels[4]+10*z.buyer,gap=Math.max(0,target-value),months=i?12:7;return map('第'+(i+1)+'年',[target,value,gap,Math.ceil(gap/24),Math.ceil(gap/72),Math.ceil(gap/240/months),gap/months])}),
+ ['排期明细','业务名','净成交','总成本','税后'],...g.rows.flatMap(z=>z.lines.map(t=>map(z.m,[t.name,t.rev,t.cost,t.n]))),
+ ['首年季度','净成交','成本','税后','实收','实付','净现金','营销'],...g.qs.map((v,i)=>map((i+1)+'季',[v.rev,v.cost,v.n,v.rec,v.pay,v.flow,v.ad])),
+ ['起盘七项日历','达播','走播','买手补单','投放','追加','增量净成交','增投贡献','核心岗位','拓展岗位','复核岗','棚位','说明'],...k.rows.map(z=>map(z.m,[z.live,z.walk,z.buyer,z.ad,z.add,z.boost,z.adMargin,z.people,z.service,z.review,z.rooms,z.why])),
+ ['外部业务','月','计量单位','数量','单价（元）'],...k.rows.flatMap(r=>r.lines.slice(3,6).flatMap(o=>o.items.map(v=>map(v.name,[r.m,v.unit,v.q,v.price])))),
+ ['首期业务','占用峰值','营业额','变动成本','固定及奖','所得税','全成本','税后利润','交付后天数','回收日','最后收款日','季末现金','计量依据','投入说明'],
+ ...p.rs.map(r=>map(r.name,[r.peak,r.rev,r.v,r.f,r.tax,r.cost,r.n,r.days,r.hit||'待回收',r.last||'—',r.cash,r.terms,r.inputs])),
+ ['首年日次','实付','实收','累计净现金'],...g.daily.slice(0,360).map((r,i)=>map(i+1,[r.pay,r.rec,r.net])),
+ ['首季情景','营业额','税后利润','净现金','周转上限'],...[D.normal,D.stress,D.slow].map((r,i)=>map(['计划','兑现八成','回款晚15天'][i],[r.rev,r.n,r.end,r.start])),
+ ['首季利润归属','项目经营','园区选品','补货仓检','研发打样','货主及供应端'],map('税后',D.split),
+ ['下列为基础方案交互条件与收益归属，非增量。固定目标与按批排期均不能与下表相加。']]
+ return lines
+}
+
 const mGrid=(head,body)=>'<div class="mGrid">'+bTable(head,body)+'</div>'
 const mTbl=(rows,names)=>mGrid(['期间','营业额','全成本','税后利润'],rows.map((v,j)=>[names[j],v.rev,v.cost,v.n]))
-const mBrief=D=>{
- const k=D.mx,a=D.all
- return bCap('订单怎样留在沙湾','五年 · 万元')+
-  bRow('第 1 年　试款','蔚然优先找穿搭达人开播，钻汇商户出可补货的现货。达人撤场后，门店能再卖、买手愿再订，才追加投入。')+
-  bRow('第 2 年　复订','换门店、换主播复测同款。钻汇云合批，数美留样，工厂按补货单排产。')+
-  bRow('第 3 年　成系列','从耳钉和手串里选跨季复购款。把款号、规格、返修记录做成连锁买手的选品册。')+
-  bRow('第 4 年　做品牌','由跨店复订支持自有品牌。先签图样权和渠道边界，再推独立系列。')+
-  bRow('第 5 年　复制','用异地采购、独立回款和备厂交付验证复制。投资、并购与海外扩展逐项审批。')+
-  mTbl(k.future?[...k.years,a]:[D.y1],['第 1 年','第 2 年','第 3 年','第 4 年','第 5 年','合计'])+
-  bTip(k.future?'第 2 至 5 年各按首年第四季常规业务重复四季。假设同量订单续签，成本同步延续。短剧只保留团队固定成本，未签新收入、品牌估值、投资收益均不计入。':'未启用第三批，暂不预估后四年。')+
-  bMore('哪些收入可以合计',bTip('按七项业务的对外净成交合计，已扣退款和渠道重复。首饰货款与内部供货、加工结算只算一次。仓检、打样、内容和授权仅计独立外部付费。利润含经营端、商户和工厂，股东分配另议。')+
-   bTip('原有业务库保留作机会清单。尚未核实的存量经营、跨业项目、增店和大客户采购均未接入本表。未签数量、价格、税费和回款周期均为测算条件。'))
-}
-function mControls(D){
- const k=D.mx
- return '<div class="mChoice">'+bPick(mPaths,'mpath',mPath)+
- bTip(['首季按原计划，之后不扩场、不增买手单、不加投。配套服务与内容仍随月度计划变化。','首季按原计划。后续订单、回款和排班达标再扩量，所有数字均可随情景调整。','首季订单按八成向下取整，后续从较低的实销量续算，新线索、新场次与投放效果同步打折。人员与固定支出照付。','全部回款顺延 15 天，维持第三月产能，暂停增投增岗。缺额为继续履约所需，未假设已融资。'][mPath])+
- '<div class="mAdTitle">每追加 1 元投放，预计多收多少净成交</div>'+bPick(['不追加','6 元','9 元','12 元'],'mad',mAd)+
- bTip('仅改变加投回报假设，基础投放已含在每月费用内。'+(mPath===0||mPath===3?'当前情景暂停加投。':'对照同款未加投场次，扣退款和重复订单。'))+'</div>'
-}
+
 function mExplain(D,r){
  const k=D.mx,previous=k.rows[r.m-2],j=r.m-1
  const diff=(x)=>previous?bS(x)+' 万元':'首月'
  const service=mSum(r.lines.slice(3,6),a=>a.rev)
  const split=r.people+r.service+r.review
- const foot=r.gap>.001?'当月低点超当前额度 '+mMoney(r.gap)+'。资金落实后再执行。':'占用最高时，扣安全垫后余 '+mMoney(r.free)+'。'
- return '<div class="mDetail">'+bCap('第 '+r.m+' 月 · '+(r.m<=3?'首季试营':r.m<=6?'复测与补单':r.m<=9?'接单与扩岗':'跨季复订'),previous?'营业额环比 '+diff(r.rev-previous.rev):'首月')+
+ const foot='七项单列，新增渠道及专项看上方全盘。'
+ const pilotFoot=r.gap>.001?'当月低点超当前额度 '+mMoney(r.gap)+'。资金落实后再执行。':'占用最高时，扣安全垫后余 '+mMoney(r.free)+'。'
+ return '<div class="mDetail">'+bCap('七项 · 第 '+r.m+' 月 · '+(r.m<=3?'首季试营':r.m<=6?'复测与补单':r.m<=9?'接单与扩岗':'跨季复订'),previous?'营业额环比 '+diff(r.rev-previous.rev):'首月')+
  bTip(r.why)+(r.m===4?bTip('相较 3 月，达播增减 '+(r.live-previous.live)+' 场。轻珠宝净销变化 '+bS(r.lines[0].rev-previous.lines[0].rev)+' 万元，补货 '+bS(r.lines[2].rev-previous.lines[2].rev)+' 万元，配套与内容 '+bS(service+r.lines[6].rev-mSum(previous.lines.slice(3),v=>v.rev))+' 万元。'):'')+
  bRow('货从哪里卖','轻珠宝达播 '+r.live+' 场，走播 '+r.walk+' 场，合计基础净销 '+mMoney(r.baseLive+r.walk*6)+'。买手补货 '+r.buyer+' 单，共 '+mMoney(r.buyer*10)+'。')+
  bRow('投放带来多少','当月投放 '+mMoney(r.ad)+'，其中追加 '+mMoney(r.add)+'，新增净销 '+mMoney(r.boost)+'。'+(r.add?'经营端扣新增投费后贡献 '+mMoney(r.adMargin)+'，未扣奖金与所得税。':'没有单独增加投放收入。'))+
  bRow('交付与人手',r.rooms+' 个棚位，共 '+r.capacity+' 场，已排 '+(r.live+r.walk)+' 场。核心 '+r.people+' 人，人力 '+mMoney(r.wage)+'。另有开拓 '+r.service+' 岗、复核 '+bF(r.review,1)+' 岗，合计 '+bF(split,1)+' 个全时岗位。')+
- bRow('收付与周转','实收 '+bF(r.rec)+'，实付 '+bF(r.pay)+'，本月净现金 '+bS(r.flow)+'，月末应收 '+bF(r.ar)+' 万元。'+(r.advance>.001?'另有备货预付 '+bF(r.advance)+' 万元。':'')+foot)+
+ bRow('收付与周转','实收 '+bF(r.rec)+'，实付 '+bF(r.pay)+'，七项净现金 '+bS(r.flow)+'，月末应收 '+bF(r.ar)+' 万元。'+(r.advance>.001?'另有备货预付 '+bF(r.advance)+' 万元。':'')+foot)+
  bMore('逐项看收入、成本和利润',mGrid(['业务','营业额','成本含税','税后利润'],r.lines.map((z,i)=>[D.p.rs[i].name,z.rev,z.v+z.f+z.tax,z.rev-z.v-z.f-z.tax]).concat([['当月合计',r.rev,r.cost,r.n]]))+
  bTip('含变动成本 '+bF(r.v)+'、工资及其他固定费用与奖金 '+bF(r.f)+'、所得税 '+bF(r.tax)+' 万元。三项产业配套净销 '+bF(service)+' 万元。'+(j<3?'首季部分税款按季计提、分月分摊。':'')))+
  bMore('核对场次、补单和配套业务量',bTip(j<3?'首季按试营上限排场，受可售货量约束。':r.gate?'达播候选 '+r.retained+' 场复播、'+r.trial+' 场新约、'+r.deferred+' 场递补，按供货上限筛至 '+r.available+' 场，再受棚位限制。补货有 '+r.repeat+' 单续订、'+r.newBuy+' 单新客、'+r.carry+' 单递补，按跟单能力确认。':'按已排产能与可用货量取低，暂停扩张。')+
   mGrid(['外部独立业务','数量','单位','单价 / 元'],r.lines.slice(3,6).flatMap(z=>z.items.map(t=>[t.name,bF(t.q,0),t.unit,bF(t.price,0)])))+
   bTip('按原分月开拓和交付容量试算。签不了独立合同的服务不得重复收费。短剧按已选六项的月度假设计，另核版权、验收与回款。'))+'</div>'
-}
-function mView(D){
- const k=D.mx,t=k.rows[mPick]||k.rows[0],y=D.y1,have=D.normal.start
- const opts=['营业与利润','业务量','团队投流','资金周转']
- const headers=[['月份','营业额','税后利润','净现金'],['月份','达播场','走播场','补货单'],['月份','投放 / 万','核心人数','棚位'],['月份','实收','实付','需备资金']]
- const get=r=>[[r.rev,r.n,r.flow],[String(r.live),String(r.walk),String(r.buyer)],[r.ad,String(r.people),String(r.rooms)],[r.rec,r.pay,r.need]][mPage]
- const note=['净现金为月内实收减实付，未计启动资金。','轻珠宝与非标走播按每场净销 6 万元，买手每单 10 万元。加投带来的净销另列。','人数为共用核心组。选月份可查专项开拓与复核人手，均已计费。','需备资金为月内累计净现金最低点所需垫付加 '+bF(k.safe,0)+' 万安全垫，已考虑上月结余。各月不可相加。']
- const foot=[[y.rev,y.n,y.flow],[String(y.live),String(y.walk),String(y.buyer)],[y.ad,'年末 '+k.rows[11].people,'年末 '+k.rows[11].rooms],[y.rec,y.pay,k.draw+k.safe]][mPage]
- const tbl=mGrid(headers[mPage],k.rows.map((r,i)=>['<button type="button" data-mpick="'+i+'" aria-pressed="'+(mPick===i)+'">'+r.m+' 月 ›</button>',...get(r)]).concat([[mPage===3?'全年 / 峰值':'全年',...foot]]))
- return '<div class="mInside">'+bCap('首年逐月推演','全盘 · 万元')+mControls(D)+
- '<div class="mMetric">'+mCell('首年营业额',bF(y.rev))+mCell('税后利润',bF(y.n))+mCell('全年净现金',bF(y.flow))+'</div>'+
- bTip('前 3 月营业额 '+bF(D.p.rev)+'，后 9 月 '+bF(k.rest.rev)+'。全年按下列 12 个月相加。')+
- '<div class="mPicker">'+bPick(opts,'mpage',mPage)+'</div>'+bTip('点月份看当月订单、投放、人手和收付。')+
- tbl.replace(new RegExp('(<tr><td><button type="button" data-mpick="'+mPick+'"[^]*?</tr>)'),'$1<tr class="mActiveRow"><td colspan="4">'+mExplain(D,t)+'</td></tr>')+
- bTip(note[mPage])+
- bMore('哪几项业务撑起首年',mGrid(['业务','首季','后九个月','全年'],k.by.map((v,i)=>[v.name,D.p.rs[i].rev,v.rev-D.p.rs[i].rev,v.rev]).concat([['全盘合计',D.p.rev,k.rest.rev,y.rev]]))+
-  mTbl(k.qs,['一季度','二季度','三季度','四季度'])+bTip('第 3 月 '+bF(k.rows[2].rev)+' 万元接到第 4 月 '+bF(k.rows[3].rev)+' 万元。原版直接沿用了旧盘后九个月的目标额，本表只计逐月能排出数量的七项业务。'))+
- bMore('什么条件下才加投、加人',bRow('可排场次','一棚每天 2 场、每月 16 天。第 4 月起，达播候选按上月实排的 90% 续播，另约 20 场。未排上的新缺口只递补一半一次。走播维持第 3 月上限。实际按货盘与人手取低。')+
-  bRow('买手补货','上月补单客户按 70% 复订，另约 20 位有效买手，按 25% 签样成交。未接的新单最多一半次月重核。每名跟单最多 10 单，增量贡献盖过岗位成本才增员。')+
-  bRow('加棚条件','连续两个月棚位利用率至少 85%，待接达播贡献能覆盖新增成本，才多用一个棚位。每棚新增 4 人、棚位网络 0.75 万和拍剪外协 1 万元/月。优先共用，最多 6 棚。')+
-  bRow('投放安排','前三个月各试投 3 万元。按季度把每月投放上限提至 6 万、9 万、12 万。每笔只算同款对照场的净增量，受可售库存及基础达播净销 15% 限制。')+
-  bRow('暂停条件','每 1 元新增投放须带来约 '+(Number.isFinite(k.threshold)?bF(k.threshold):'待核')+' 元净增成交才覆盖投费，按经营端贡献率 '+bF(k.margin*100)+'% 反推。未过线则次月停加。整月亏损、回款逾期或资金超限，暂停扩张。')+
-  bTip('复播、转化与投放回报均为试算值。达播看扣退实收，门店复购按新单去重，吱了跟进任务，元衡复核利润与回款。'))+
- bMore('资金怎么接上',bRow('最紧时点','第 '+k.peakMonth+' 月，全盘垫款峰值 '+bF(k.draw)+' 万元。加安全垫后需 '+bF(k.draw+k.safe)+' 万元。首季各项分别备款，全年建议上限 '+bF(k.peak,0)+' 万元。'+(k.peak>have?'较原方案缺 '+bF(k.peak-have,0)+' 万，须先缩量或重新审批。':'按当前收款节奏，无需再加额度。'))+
- bRow('每日顺序','先付工资、费用与预留税款，备货早于交付 0 至 12 天。按 30 天一个月，主要交付在第 5 至 20 天，扩量首批最早当月首日付款。按业务交付后 '+Math.min(...k.days)+' 至 '+Math.max(...k.days)+' 天回款。跨月应收接到下月。')+
- bRow('利润到现金','期初应收按零。年末应收 '+bF(k.rows[11].ar)+' 万，税后利润 '+bF(y.n)+' 万，全年净现金 '+bF(y.flow)+' 万。资金按全盘合计测算，账户间能否调度需书面确认。')+
- bTip('已计原单项变动成本、共用工资、投流、拍剪、租用、开拓、履约、奖金与预估税款。按原模型预估 25% 所得税，不跨主体抵亏。原有合同如不可撤，须先把已锁成本补回。'))+'</div>'
-}
-function bExport(D,round){
- const {mx:k,y1:y,all:a,p}=D
- const map=(title,vs)=>[title,...vs.map(z=>typeof z==='number'?round(z):z)]
- return [['V62 · 五年联合经营计划','全盘对外净成交与税后利润，单位万元。已去重。',mPaths[mPath],'加投净销倍数',k.roi],
- ['经营年度','营业额','全成本','税后利润'],...(k.future?k.years:[y]).map((r,j)=>map('第'+(j+1)+'年',[r.rev,r.cost,r.n])),map(k.future?'五年累计':'首年小计',[a.rev,a.cost,a.n]),
- ['续单假设','后四年按首年第四季度常规业务重复四季，不提前算新客户、并购、估值或短剧新单，保留短剧固定成本。'],
- ['月份','轻珠宝场','走播场','补货单','投放','其中追加','增量净成交','加投贡献（税前奖前）','核心人数','核心人力','开拓岗','复核岗','棚位','可排场','营业额','变动成本','固定与奖金','所得税','全成本','税后利润','期初应收','期初预付','月末预付','实收','实付','净现金','累计净流入','月末应收','垫款峰值','含垫资金','依据'],
- ...k.rows.map(r=>map(r.m,[r.live,r.walk,r.buyer,r.ad,r.add,r.boost,r.adMargin,r.people,r.wage,r.service,r.review,r.rooms,r.capacity,r.rev,r.v,r.f,r.tax,r.cost,r.n,r.arOpen,r.advanceOpen,r.advance,r.rec,r.pay,r.flow,r.balance,r.ar,r.draw,r.need,r.why])),
- ['分项','计量月份','净成交','变动成本','固定与奖金','所得税','税后利润'],
- ...k.rows.flatMap(r=>r.lines.map((v,j)=>map(p.rs[j].name,[r.m,v.rev,v.v,v.f,v.tax,v.rev-v.f-v.v-v.tax]))),
- ['外部业务','月','计量单位','数量','单价（元）'],...k.rows.flatMap(r=>r.lines.slice(3,6).flatMap(o=>o.items.map(v=>map(v.name,[r.m,v.unit,v.q,v.price])))),
- ['季度','营业额','全成本','税后利润','实收','实付','净现金','投放','加投增量净销'],...[...k.qs,y].map((z,i)=>map(i===4?'首年合计':(i+1)+'季度',[z.rev,z.cost,z.n,z.rec,z.pay,z.flow,z.ad,z.boost])),
- ['首期周转上限','首季净成交','首季全成本','首季税后','净现金','季末应收'],[p.start,p.rev,p.cost,p.n,p.end,p.ar].map(round),
- ['首期业务','占用峰值','营业额','变动成本','固定与奖金','所得税','全成本','税后利润','交付后天数','回收日','最后收款日','季末现金','计量依据','投入说明'],
- ...p.rs.map(r=>map(r.name,[r.peak,r.rev,r.v,r.f,r.tax,r.cost,r.n,r.days,r.hit||'待回收',r.last||'—',r.cash,r.terms,r.inputs])),
- ['日次','实付','实收','累计净现金'],...k.stock.map((r,i)=>map(i+1,[r.pay,r.rec,r.net])),
- ['首季情景','营业额','税后利润','净现金','周转上限'],...[D.normal,D.stress,D.slow].map((r,i)=>map(['计划','兑现八成','回款晚15天'][i],[r.rev,r.n,r.end,r.start])),
- ['首季利润归属','项目经营','园区选品','补货仓检','研发打样','货主及供应端'],map('税后',D.split),
- ['备查说明','下列为原业务库试算与分账明细，未加到上列五年计划。']]
 }
 
 function paintB(D){
@@ -10382,9 +10658,9 @@ function paintB(D){
  const detail='90 天全盘总营业额 '+bF(p.rev)+' 万元，全成本含税 '+bF(p.cost)+' 万元，税后总利润 '+bF(p.n)+' 万元，净现金 '+bS(p.end)+' 万元。'
  const guard='原基础业务若不能按计划停开，首季税后 '+bS(D.risk.n)+' 万元、净现金 '+bS(D.risk.cash)+' 万元。先核未签岗位、已付押金和解约成本。'
  const gate='第 13 周核扣退利润、第二家门店的实付补单和到期回款。未达标停投、清库存，后续资金另批。'
- window.qMemo=[mPaths[mPath]+' · '+(k.future?'五年':'当前')+'计划，总营业额 '+mMoney(a.rev)+'，税后总利润 '+mMoney(a.n)+'。','首年营业额 '+mMoney(y.rev)+'，税后 '+mMoney(y.n)+'，净现金 '+mMoney(y.flow)+'。','后四年按第四季度常规订单续做，不计新增品牌和投资收入。',quick,detail,guard,gate].join('\n')
+ window.qMemo=['基础规划 · 五年对外净成交目标 142.69 亿元，全链税后目标 14.75 亿元。',mPaths[mPath]+' · '+(k.future?'五年':'首年')+'条件推演，净成交 '+bY(a.rev)+' 亿元，税后 '+bY(a.n)+' 亿元。','首年营业额 '+mMoney(y.rev)+'，税后 '+mMoney(y.n)+'，净现金 '+mMoney(y.flow)+'。','七项只做首季起盘。第 4 月后按独立外单、付费复订和周转审批逐步放量。首年建议周转上限 '+bF(y.committed,0)+' 万元。',quick,detail,guard,gate].join('\n')
  const memo=['钻汇 × 蔚然　/　V62 首期试营单','以整个生态活力优先的推演版','讨论稿 · 万元　/　待审批',window.qMemo,'','业务　｜　备款峰值　｜　营业额　｜　成本含税　｜　税后　｜　交付回款',...p.rs.map(v=>[v.name,bF(v.peak),bF(v.rev),bF(v.cost),bF(v.n),v.days+'天'].join('　｜　')),'','吱了派单。蔚然统筹拍剪投、获客、账号矩阵、公域维护与私域成交，元衡复核毛利和到账。','钻汇核现货、货权和主备工厂，数美接签样，钻汇云接补货。48 小时内共同核报价和可撤成本。','首年目标含扩量。五年计划含尚待签约的买手与门店，非承诺。'].join('\n')
- const total='<div class="boardB mFirst">'+mIntro(D)+'</div>'
+ const total='<div class="boardB mFirst">'+gCover(D)+'</div>'
  const wrap=v=>'<div class="boardB">'+v+'</div>'
  function present(id,content){
   const node=$(id)
@@ -10397,13 +10673,14 @@ function paintB(D){
     if(!btn)return
     const v=btn.dataset
     if(v.firstnote){txt('memoText',memo);$('notes').showModal();$('notes').scrollTop=0;return}
-    const key=['bline','btab','mpick','mpath','mad','mpage','policyq','closeq'].find(k=>v[k]!=null)
+    const key=['bline','btab','mpick','mpath','mad','mpage','gyear','policyq','closeq'].find(k=>v[k]!=null)
     if(!key)return
     const i=+v[key]
     bRestore(node,btn,key==='closeq'?'btab':key,key==='closeq'?bTab:i,key==='closeq')
     if(key==='policyq'){profitPickQ=i;show();return}
     if(key==='mpath'){mPath=i;show();return}
     if(key==='mad'){mAd=i;show();return}
+    if(key==='gyear')gYear=gYear===i?-1:i
     if(key==='mpick')mPick=mPick===i?-1:i
     if(key==='mpage')mPage=i
     if(key==='bline')bLine=bLine===i?-1:i
@@ -10416,8 +10693,8 @@ function paintB(D){
  for(const id of ['chair','home']){
   present(id+'EndQ',bCap('本次审议　/　首期 90 天',mPaths[mPath])+bTip(quick+detail)+bMore('七项业务预算与回款',book())+bMore('首期利润归属',bFine(D))+'<button type="button" class="mSave" data-firstnote="1">查看首期试营单　›</button>')
  }
- present('summaryB',total+wrap(bMore('五年经营路径与分年总账',mBrief(D))+mView(D)+bMore('首期业务预算与回款',book())+bMore('查看利润归属与合作验收',bFine(D))))
- present('cashB',wrap(bCap('首年周转安排',mPaths[mPath])+bRow('资金最紧','第 '+k.peakMonth+' 月需垫 '+bF(k.draw)+' 万元，含安全垫与分项备款，全年需 '+mMoney(k.peak)+'。'+(k.peak>D.normal.start?'比原额度多需 '+mMoney(k.peak-D.normal.start)+'。':'按期到账可在首期额度内周转。'))+bMore('逐月核对收付与应收',mGrid(['月份','实收','实付','月末应收'],k.rows.map(z=>[z.m+' 月',z.rec,z.pay,z.ar])))+bSafe(D)))
+ present('summaryB',total+wrap(gAnnual(D)+gMonthly(D)+gFunds(D)+bMore('首期业务预算与回款',book())+bMore('查看利润归属与合作验收',bFine(D))))
+ present('cashB',wrap(bCap('周转额度按订单逐批核准',mPaths[mPath])+bRow('首年安排','首季 '+gAdd(p.start)+' 万，按排期全年最高 '+gAdd(y.committed)+' 万。含 500 万安全垫，不含股东分红。')+'<div class="gBar"><a href="#gFunds62">查增批月份 ›</a><a href="#gStart62">看逐月收付 ›</a></div>'+bSafe(D)))
 }
 
 let lensED=2
@@ -10474,10 +10751,11 @@ function presentED(x,m){
  const planQ=r.firstQ=firstInfo62(x,m,r.light)
  const D=r.newB=bPlan(x,m,planQ,r.light)
  const home=(id)=>{
-   const mode=id==='chair',a=D.all,y=D.y1,span=D.mx.future?'五年':'首年'
-   return '<div class="ekED"><span>'+span+'经营计划　/　全盘合计</span><small>'+mPaths[mPath]+' · 条件推演</small></div>'+
-   '<div class="enED">'+[['jointValue62','总营业额',a.rev/1e4,'亿'],['jointValue62','税后总利润',a.n,'万'],['jointValue62','税后利润率',a.rev?100*a.n/a.rev:0,'%']].map(([a,b,v,t])=>'<a href="#'+a+'"><span>'+b+' / '+t+'</span><strong>'+f(v)+'</strong></a>').join('')+'</div>'+
-   '<a class="eyED" href="#jointValue62"><span><b>首年逐月推演</b>　营业额 '+bY(y.rev)+' 亿，税后 '+f(y.n)+' 万</span><i>›</i></a>'+
+   const mode=id==='chair',a=gTot,y=D.g.y1
+   return '<div class="ekED"><span>五年经营规划　/　全产业</span><small>目标测算 · 扣退去重</small></div>'+
+   '<div class="enED">'+[['gAnnual62','总营业额',a.s/1e4,'亿'],['gAnnual62','税后总利润',a.n/1e4,'亿'],['gAnnual62','税后利润率',100*a.n/a.s,'%']].map(([a,b,v,t])=>'<a href="#'+a+'"><span>'+b+' / '+t+'</span><strong>'+f(v)+'</strong></a>').join('')+'</div>'+
+   '<a class="eyED" href="#gStart62"><span><b>首年逐月推演</b>　首季七项起盘，按复订扩量</span><i>›</i></a>'+
+
    '<nav class="elED">'+link('trafficBox62','投流三档')+link('studioBox62','短剧六项')+link(mode?'decision62':'agree','首期预算')+'</nav>'
  }
  for(const id of ['chair','home'])write('review'+id+'ED',home(id))
@@ -10530,7 +10808,7 @@ function presentED(x,m){
    p('供货 55%、门店佣金 15%、履约 5%、授权 3%、售后损耗 3%、获客 5%、其他税费 2%。每十店配一人，每人每月 1.8 万元。每店每月工具和巡检 0.1 万元，进场样品一次付 1.5 万元。按税前正收益的 25% 估税。账期 15 天，备货 7 天。')+
    p('仅为首年缺单的补救测算。先验新店独立成交、签样复做和增量资金，再批下一组。未核定门店、产能或备款，按未新增列示。'):'')+
    p('若五年每年都少两成，仅 '+f(calc.s5*.8/1e4)+' 亿元。不得把未交付订单自动挪入后年。'))
-  write('guardED','<div class="ekED"><b>原排期压力测试</b><small>全量订单 · 年度敏感性</small></div><h3>交付八成，谁的现金最紧？</h3>'+
+  write('guardED','<div class="ekED"><b>基础规划压力测试</b><small>全量订单 · 年度敏感性</small></div><h3>交付八成，谁的现金最紧？</h3>'+
    p((test!==0||rollMode62!==1?'本页已换情景，以下在所选结果上再减两成。':'')+'当前首年净成交 '+f(calc.now/1e4)+' 亿元。各项净交付同步减两成，降至 '+f(calc.now*.8/1e4)+' 亿元。以下单独试算，不叠加到年度主表。')+
    '<div class="ebED">'+choices.map((v,i)=>'<button type="button" data-edlens="'+i+'" aria-pressed="'+(i===lensED)+'">'+v+'</button>').join('')+'</div>'+
    '<div aria-live="polite">'+cap(title,'万元')+
@@ -12314,11 +12592,11 @@ function bindPilot62(){
  const lead=find('#chair .dlead62>div'),intro=el('div','introED')
  $('stepschairED').after(intro)
  box(lead,':scope>nav,:scope>p:not(.visionFine62),:scope>.drule62','首季提请与汇报索引','试营授权、合作收益与组织分工',intro)
- group([$('leanChair62'),$('digestBoard62'),$('jbKpi62')],'原排期经营与资金依据','当前条件、实付后余与资金峰值')
+ group([$('leanChair62'),$('digestBoard62'),$('jbKpi62')],'基础规划的收益与资金','当前条件、实付后余与资金峰值')
  const homeIntro=el('div','introED')
  $('stepshomeED').after(homeIntro)
  group([find('#home .front62'),find('#home .frontAI62'),find('#home .wrHome'),$('shawanStory62')],'一对耳饰怎样带来下一季订单','从达播首发到跨店复订',homeIntro)
- group([$('leanHome62'),$('digestHome62')],'原排期经营收支','五账、三家公司与独立外单')
+ group([$('leanHome62'),$('digestHome62')],'基础规划经营收支','五账、三家公司与独立外单')
  const groupIn=(id,items,loc=null)=>{
    const a=loc||$(id),parts=[...a.children]
    for(const [i,j,h,k]of items)group(parts.slice(i,j+1),h,k)
@@ -12327,8 +12605,8 @@ function bindPilot62(){
  groupIn('chain62',[[4,4,'查看各类联合项目','能力组合、客户需求与示例']])
  groupIn('market62',[[4,4,'达播首发和两个测试方向','首发选款、复购和门店实销'],[5,7,'谁会买，为什么再买','顾客、品牌买手与复购场景'],[8,8,'跟一笔订单看交付','选款、改样、复订、续季']])
  groupIn('control62',[[5,5,'查看元衡如何调度','岗位智能体、预警与人工审批']])
- groupIn('roadmap62',[[2,2,'原业务库投入与验证指标','第一年至第五年']])
- groupIn('returns62',[[2,2,'原排期内容和投流','六项收入、三档增投'],[6,6,'原业务库分账对照','分年图表与测算条件'],[8,8,'原排期数字与资金来源','点选指标查依据']])
+ groupIn('roadmap62',[[2,2,'基础规划投入与验证指标','第一年至第五年']])
+ groupIn('returns62',[[2,2,'基础规划的短剧与投流','六项收入、三档增投'],[6,6,'基础规划分账对照','分年图表与测算条件'],[8,8,'基础规划数据与资金来源','点选指标查依据']])
  groupIn('decision62',[[4,4,'核对首季时间表与退出条件','13 周试营、验收与授权边界']])
  const bundles={
   why:[[1,1,'四类买家怎么合作','零售、采购、园区与品牌'],[2,2,'联合经营组织架构','六大能力 → 50 项业务 → 39 个项目'],[4,5,'从能力到项目分期','业务组合、主攻期与验收条件'],[6,8,'三批预算怎样投','运营、交付和下一批资金'],[9,9,'沙湾国际造物季','园区活动、商户服务与收益'],[10,13,'联合项目和门店加盟','按行业查看采购、交付与复订'],[14,14,'品牌与短剧经营','主理人、授权和衍生品'],[15,16,'怎样获客，如何验收','渠道与货盘、试销与复购'],[18,20,'经营权利和资源投入','审批、资金与实施次序']],
@@ -12379,7 +12657,7 @@ function bindPilot62(){
  const start=[...sl.children]
  const traffic=$('trafficBox62')
  const groups=(a,b,title,hint)=>group(start.slice(start.indexOf(a),start.indexOf(b)+1),title,hint)
- groups(find(':scope>.jbCap62',sl),$('assetSwitch62'),'原排期与设备安排','选共用、短租或购置')
+ groups(find(':scope>.jbCap62',sl),$('assetSwitch62'),'基础规划与设备安排','选共用、短租或购置')
  group([traffic],'流量加注的三档回报','看获客成本、增量利润和备款')
  groups($('activations62'),$('feeBridge62'),'各主体首年利润与现金','比较原排期、前移八成与晚收 15 天')
  const more=[...jv.children]
@@ -12421,9 +12699,9 @@ function bindPilot62(){
    const det=find('#scale .follow').closest('details.foldED')
    det.before(find('#scale .follow'));det.remove()
  }
- group([...jv.children].filter(z=>z.id!=='summaryB'),'原排期与各方收益细则','底账对照 · 含投流三档、八成压力和分账')
+ group([...jv.children].filter(z=>z.id!=='summaryB'),'基础规划与各方收益细则','底账对照 · 含投流三档、八成压力和分账')
  const panel=$('liquidity62')
- group([...panel.children].filter(z=>z.matches('.dintro62,.dmicro62,.dswitch62,.dsum62')),'原排期的用款与压力测试','查看原全量运营额度，首期七项另列')
+ group([...panel.children].filter(z=>z.matches('.dintro62,.dmicro62,.dswitch62,.dsum62')),'基础规划的用款与压力测试','查看原全量运营额度，首期七项另列')
  })()
 
 
