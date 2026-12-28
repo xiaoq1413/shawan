@@ -12427,6 +12427,7 @@ function bindPilot62(){
  })()
 
 
+ const first62=location.hash.slice(1)
  const asChair62=/(?:^|[?&])mode=chair(?:&|$)/.test(location.search)
  const sharedItems62=['reportAtlas62','reportViz62',...siblings.map(p=>p[0])]
  if(isSlide(first62))go(first62)

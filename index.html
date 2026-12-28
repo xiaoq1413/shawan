@@ -11309,7 +11309,7 @@ for(const id of ['shawanStory62','launchStory62']){
  const labelsOff=['沙湾全产业联合经营方案','园区经营','经营试算']
  let offKind=0
 let publicRoot=(typeof location!=='undefined'&&location.protocol.indexOf('http')===0)?location.origin+location.pathname:''
-const boardPublic62=publicRoot?publicRoot+'?view=shawan62r':''
+const boardPublic62=publicRoot?publicRoot+'?view=shawan62s':''
  window.duoShare62=want=>{publicRoot=boardPublic62+(want?'&mode=chair#chair':'');if($('wxAddress'))$('wxAddress').value=publicRoot;if($('wxCopy'))txt('wxCopy',want?'复制董事长汇报链接':'复制完整方案链接')}
  window.duoShare62(false)
  window.setReadingLink62=(k,id,chair,name)=>{
@@ -11341,7 +11341,7 @@ if(cleanShare)cleanShare.onclick=async()=>{
 let wxTemplate=null,wxPending=null
 function getTemplateWX(){
  if(wxTemplate)return Promise.resolve(wxTemplate)
- if(!wxPending)wxPending=fetch('./v62-offline.html?view=shawan62r',{credentials:'same-origin'}).then(res=>{if(!res.ok)throw new Error();return res.text()}).then(v=>{
+ if(!wxPending)wxPending=fetch('./v62-offline.html?view=shawan62s',{credentials:'same-origin'}).then(res=>{if(!res.ok)throw new Error();return res.text()}).then(v=>{
   if(!v.includes('<meta name="weiran-copy" content="">')||!v.includes('data:image/webp;base64,'))throw new Error()
   wxTemplate=v;return v
  }).finally(()=>{wxPending=null})
@@ -12526,6 +12526,7 @@ function bindPilot62(){
  })()
 
 
+ const first62=location.hash.slice(1)
  const asChair62=/(?:^|[?&])mode=chair(?:&|$)/.test(location.search)
  const sharedItems62=['reportAtlas62','reportViz62',...siblings.map(p=>p[0])]
  if(isSlide(first62))go(first62)
