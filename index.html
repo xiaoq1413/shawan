@@ -1823,7 +1823,7 @@ const stack69=()=>piece('元衡在沙湾　/　复用、适配和开发','先让
  ['品牌与门店','门店按店使用预约、核销、补货与售后。连锁品牌和外销客户可单独购买款库部署、双语选样或系统接口服务。'],
  ['合作与分账','元衡产品方负责基础软件与升级，蔚然拟承担行业配置、培训与陪跑，钻汇可协同园区商户试用。先议定许可、客户归属、服务责任和分成，按实际合同结算。']
  ])+'<p>首家试用解决具体问题，第二家用同一套配置再验证。交付一次性需求可先收服务费。具备分户隔离、可核用量和持续支持后，再收订阅费。对同一服务不重复收费。</p>','外部产品')+
- deep(14,'比较人工、工具成本和对外服务收益');
+ '<a class="more" href="#c14" data-tool-jump>比较人工、工具成本和对外服务收益</a>';
 
 const clips69=()=>piece('矩阵种草与直播切片','按客群剪出四类内容','以沙湾兰花两用扣为例。达人在直播间演示胸针怎样变成链坠。原片经授权后按用途剪出不同版本，让每条内容回答一个真实问题。')+
  rows([
@@ -2174,7 +2174,7 @@ function switchPlanT(i,ratio=null){
  const wanted=key;
  const keep=new Map();const here=document.querySelector(sel68);const top=here?.getBoundingClientRect().top||0;
  for(let [k,box] of [[key,root],...viewCache]){
-  if(!['start','c3','c4','c12','c13','c14','c15'].includes(k))continue;
+  if(!['start','c3','c4','c11','c12','c13','c14','c15'].includes(k))continue;
   keep.set(k,{fields:[...box.querySelectorAll('input[id],select[id]')].map(a=>[a.id,a.value,a.checked]),expanded:[...box.querySelectorAll('details')].map(a=>a.open),tabs:[...box.querySelectorAll('[data-tabgroup]')].map(a=>[a.dataset.tabgroup,a.querySelector('button[aria-pressed=true]')?.dataset.tab])});
  }
  tech=plansT[i];if(ratio!==null)reinvest68=ratio;recalcT();
@@ -2319,7 +2319,7 @@ ${fold('150 亿元，哪些依靠复订，哪些依靠并购',table72(['单位�
  ]),'订单与交割')}
 ${year73()}
 ${fold('二季度增收约 1,419 万元，结余为何只小幅增长',rows([
- ['把两个季度放在一起','按标准档，首季订单贡献 664.95 万元、支出 301.67 万元，激励与估税前余 363.28 万元。二季度订单贡献 693 万元、支出 330 万元，余 363 万元。两季计提方法有差异，先比较预留前的经营结果。'],
+ ['把两个季度放在一起','以标准档及原定再投入为例，首季订单贡献 664.95 万元、支出 301.67 万元，激励与估税前余 363.28 万元。二季度订单贡献 693 万元、支出 330 万元，余 363 万元。两季计提方法有差异，先比较预留前的经营结果。'],
  ['不同业务分开算','首季达播和走播按服务净收入入账，二季度起服务统一按 30% 贡献率估算。每月把直播结算和其他服务拆开，核实佣金、投放和履约后再报。国内供货若尚未达到 9%，按当期实际毛利安排扩量。'],
  ['第四季靠谁买','四季度自营目标 19,660 笔。若园区净增约 13.8 万人次，按 2% 成交只能贡献约 2,760 笔，另需约 16,900 笔。若自播排 100 场、每场 50 单，余下 11,900 单按 2.5% 转化倒推，要有 47.6 万次有效访问。按月核对授权内容、门店老客和复购来源，达不到就调整备货。']
  ])+deep(10,'核算首季供货能延续多少，二季度还要新开多少'),'核增量利润')}
@@ -2784,9 +2784,9 @@ function bind73(){
 }
 const curves74=()=>piece('一期同步启动','四条增长曲线，从同一批订单起步','海外买手希望珍珠项链更轻。我们请沙湾师傅试做两种珠扣，在广州门店试戴，把重量、成本和退换记录交给钻汇。按样交付后再谈季单。')+
  '<div class="curves74">'+[
- ['钻汇本部','老客户多买一类货','先找过去只向钻汇买成品、把配件交给别家的买手。以可换珠扣、耳饰或第二色争取加购。按原客户基准扣除正常补单。','新增净收益（不含降本）','130 万元以上','c7'],
+ ['钻汇本部','老客户多买一类货','先找过去只向钻汇买成品、把配件交给别家的买手。以可换珠扣、耳饰或第二色争取加购。按原客户基准扣除正常补单。','新增净收益（不含降本）','130 万元以上','c13'],
  ['蔚然经营','新款从试戴走到复订','达人试卖、门店复测、私域回访。每周拿扣退后的销售记录找买手，让能补货的款进入连锁采购清单。','首季看预留后结余','250 万元以上','c14'],
- ['园区经营','让选品日变成长单','商户拿出缺货清单，工厂报可用工时。我们把同规格的订单合批，分别签样付款，追踪工厂实收和商户复订。','含双方的园内收益','500 万元以上','c6'],
+ ['园区经营','让选品日变成长单','商户拿出缺货清单，工厂报可用工时。我们把同规格的订单合批，分别签样付款，追踪工厂实收和商户复订。','含双方的园内收益','500 万元以上','c13'],
  ['产业投资','从合作中选出好团队','一期按项目独立核算。让内容团队、备厂和渠道先交一轮实单，第二个客户也能复订，再讨论长期合作、参股或收购。','首季交付','候选名单与经营记录','c11']
  ].map(([k,h,p,l,v,to])=>'<article><span>'+k+'</span><h3>'+h+'</h3><p>'+p+'</p><a href="#'+to+'">'+l+'<b>'+v+'</b></a></article>').join('')+'</div>'+
  '<p class="fine">四条线分别核算。园内合计含钻汇与蔚然，资金与利润分列。首季不计预期股权回报。</p>';
@@ -3613,7 +3613,7 @@ function repeatStory77(){
  ['海外 600 万元','首季两批新品先追补货，另向接触过的展会买手和区域经销商寄轻量样。按 6 批各 100 万元折算，有寄样回执、上架日与预付才锁厂。'],
  ['国内 1,300 万元','18 家门店各 5 笔、每笔 10 万元，合计 900 万元。20 家网店各 4 批、每批 5 万元，合计 400 万元。同一集团合并登记。'],
  ['专款 800 万元','按 26 批各 30 万元和 20 万元补件折算，先约连锁会员季、企业礼赠和品牌联名。商用授权、样版和备厂可交付再确认。'],
- ['预留前利润不能被冲淡','首季约 363.28 万元，二季度约 363 万元。营收上升时，供货占比提高，二季度开支含 40 万再投入。逐单核服务贡献和供货占款，优先让能复订、现金回得快的客户多拿货。']
+ ['预留前利润不能被冲淡','以标准档及原定再投入为例，首季约 363.28 万元，二季度约 363 万元。营收上升时，供货占比提高，二季度开支含 40 万再投入。逐单核服务贡献和供货占款，优先让能复订、现金回得快的客户多拿货。']
  ]),'客户数量与单价')
 }
 function bindRe77(){
@@ -3977,7 +3977,16 @@ function readmemo(){openDialog('modal','首季经营纪要',`<div class="notetex
 function reminder(){if($('saveState'))$('saveState').textContent=keepMemo()?'已保存在此浏览器。':'当前为临时记录，离开前请导出。'}
 document.addEventListener('click',async ev=>{
  const t=ev.target.closest('button,a');if(!t){if(ev.target.matches('dialog')){const b=ev.target.getBoundingClientRect();if(ev.clientX<b.left||ev.clientX>b.right||ev.clientY<b.top||ev.clientY>b.bottom)closeAll()}return}
- if(t.matches('a[href^="#"]')){if(ev.ctrlKey||ev.metaKey||ev.shiftKey)return;ev.preventDefault();go(t.getAttribute('href').slice(1));return}
+ if(t.matches('a[href^="#"]')){if(ev.ctrlKey||ev.metaKey||ev.shiftKey)return;ev.preventDefault();go(t.getAttribute('href').slice(1));
+  if(t.hasAttribute('data-tool-jump')){
+   const box=$('effVol')?.closest('details');
+   if(box){
+    for(let outer=box;outer;outer=outer.parentElement?.closest('details'))outer.open=true;
+    const title=box.previousElementSibling||box;
+    window.scrollTo(0,Math.max(0,window.scrollY+title.getBoundingClientRect().top-$('header').offsetHeight-14))
+   }
+  }
+  return}
  if(t.hasAttribute('data-spend')){switchPlanT(tech.id,+t.dataset.spend);return}
  if(t.dataset.cmd==='clear68'){$('runs68').value=90;$('sales68').value=6;$('extra68').value=0;slider68();return}
  if(t.hasAttribute('data-plan-id')){switchPlanT(+t.dataset.planId);return}
