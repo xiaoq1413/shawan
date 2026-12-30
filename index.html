@@ -86,6 +86,7 @@
   .plat .pj li{font-size:10.8px;background:#f2f7fd;border:1px solid #cfe0f2;border-radius:4px;padding:0;color:#1c4e80}
   .plat .pj li.tbd{background:#fff;border-style:dashed;border-color:#a9c8e6;color:var(--muted)}
   .project-link{border:0;background:transparent;color:#1c4e80;font:inherit;padding:1px 5px;cursor:pointer;display:block;line-height:1.45}
+  .project-link{white-space:normal;text-align:left;max-width:100%;overflow-wrap:anywhere}
   .project-link:hover,.project-link:focus{color:var(--red);text-decoration:underline;outline:none}
   .support{margin-top:auto;padding-top:6px;border-top:1px dashed #cfe0f2;font-size:10.5px;line-height:1.45;color:#526a82}
   .support b{color:#1c4e80}
@@ -162,6 +163,8 @@
   .quick-nav{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}.quick-nav a{font-size:11px;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:#fffdfa;border-radius:999px;padding:4px 9px}
   .quick-nav a:hover{border-color:var(--red);color:var(--red)}.hit{outline:3px solid rgba(155,62,46,.38);outline-offset:3px;scroll-margin-top:20px}
   .trace{width:100%;font-size:10.8px;color:var(--red);background:#faebe7;border-radius:5px;padding:5px 8px;margin-top:7px}
+  .decision-strip{margin-top:8px;border:1px dashed var(--blue);border-radius:7px;background:#f6faff;padding:7px 9px;font-size:10.8px;line-height:1.55;color:#39424c}
+  .decision-strip b{color:var(--blue);margin-right:6px}
   @media(max-width:900px){.quick-tools{grid-template-columns:auto 1fr auto}.quick-tools span{grid-column:1/-1}}
   @media(max-width:650px){.quick-tools{grid-template-columns:1fr auto}.quick-tools label,.quick-tools span{grid-column:1/-1}.quick-nav{gap:5px}.quick-nav a{font-size:10.5px;padding:4px 8px}}
 
@@ -233,7 +236,7 @@
             </div>
             <div class="box co">
               <div class="bt">合作资源层<span class="badge keep">单列边界</span></div>
-              <div class="bd">钻汇沙湾园区资源 · 商户与工厂 · 供应链 · 国外市场 · 外部伙伴，按联合经营项目管理。</div>
+              <div class="bd">钻汇沙湾园区资源 · 商户与工厂 · 供应链 · 国外市场 · 外部伙伴，按联合经营项目管理。已构建的产品与工具进入层2项目池，不在资源层重复展开。</div>
             </div>
           </div>
           <div class="hqnote">总部考核三条主线 · 监督线唯一放行门禁 · 合作项目按协议核账</div>
@@ -309,6 +312,10 @@
               <span><b>产物 / 证据</b>产物 / 证据</span>
               <span><b>状态</b>候选 → 立项 → 实验 → 执行 → 复购 / 暂停</span>
               <span><b>下一步</b>明确动作与责任人</span>
+              <span><b>合作形态</b>直营 / 阿米巴 / 联营 / 投资 / 并购</span>
+              <span><b>项目架构</b>主体 · 负责人 · 主能力 · 协同能力</span>
+              <span><b>执行流程</b>需求 → 立项 → 试跑 → 验收 → 复购 / 放量</span>
+              <span><b>经营决策</b>保留 / 合并 / 加大投入 / 拓宽联营 / 砍掉 / 暂停</span>
               <span><b>来源</b>公域 / 到店 / 渠道 / 转介绍</span>
               <span><b>私域沉淀</b>人数与标签</span>
               <span><b>成交金额</b>按项目回写</span>
@@ -320,6 +327,7 @@
               <span class="key">月结单-年月-能力-序号</span><span class="key">产物</span><span class="key">证据</span>
             </div>
           </div>
+          <div class="decision-strip"><b>项目经营判断</b>先定项目架构与合作形态，再按执行流程试跑；依据经营损益、交付证据和复购结果，做出保留、合并、加大投入、拓宽联营、砍掉或暂停。</div>
         </div>
 
         <!-- 循环带 -->
@@ -365,6 +373,9 @@
         </div></div>
         <div class="pool-card"><b>产品与工具</b><div class="pool-items">
           <button type="button" class="project-link" data-project="说唐·在地" data-pool="产品与工具">说唐·在地</button>
+          <button type="button" class="project-link" data-project="吱了" data-pool="产品与工具">吱了</button>
+          <button type="button" class="project-link" data-project="蔚然伙伴小程序（原节点小程序）" data-pool="产品与工具">蔚然伙伴小程序（原节点小程序）</button>
+          <button type="button" class="project-link" data-project="映川" data-pool="产品与工具">映川</button>
           <button type="button" class="project-link" data-project="元衡" data-pool="产品与工具">元衡</button>
           <button type="button" class="project-link" data-project="元衡网络" data-pool="产品与工具">元衡网络</button>
         </div></div>
@@ -383,6 +394,10 @@
           <div><b>主能力域</b><span id="detailCapability">按需求指定一个主域</span></div>
           <div><b>支撑能力</b><span id="detailSupport">按项目需要调用</span></div>
           <div><b>负责人</b>待确认，一人一主岗</div>
+          <div><b>合作形态</b><span>直营 / 阿米巴 / 联营 / 投资 / 并购</span></div>
+          <div><b>项目架构</b><span>主体、负责人、主能力、协同能力</span></div>
+          <div><b>执行流程</b><span>需求 → 立项 → 试跑 → 验收 → 复购 / 放量</span></div>
+          <div><b>经营决策</b><span>保留 / 合并 / 加大投入 / 拓宽联营 / 砍掉 / 暂停</span></div>
           <div><b>下一步</b>补齐需求单与验收标准</div>
           <div><b>私域与证据</b>沉淀标签、交付证据与复购金额</div>
         </div>
@@ -442,7 +457,7 @@
   };
   const poolProjectLine={
     '三塔苑':'文化内容与产业','床单厂':'文化内容与产业','鹿野瓦屋':'文化内容与产业','苍山门':'文化内容与产业','南昌展':'文化内容与产业',
-    '钻汇沙湾 × 蔚然':'产业投资','东方博物馆':'文化内容与产业','说唐·在地':'文化内容与产业','元衡':'人工智能与数智化','元衡网络':'人工智能与数智化',
+    '钻汇沙湾 × 蔚然':'产业投资','东方博物馆':'文化内容与产业','说唐·在地':'文化内容与产业','吱了':'人工智能与数智化','蔚然伙伴小程序（原节点小程序）':'产业投资','映川':'人工智能与数智化','元衡':'人工智能与数智化','元衡网络':'人工智能与数智化',
     '兴悦都市广场':'产业投资','尼泊尔项目':'产业投资'
   };
   document.querySelectorAll('.project-link').forEach(el=>el.addEventListener('click',()=>{
