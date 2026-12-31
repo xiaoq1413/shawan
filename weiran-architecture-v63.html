@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蔚然集团｜经营架构执行版 版本6.3 · 执行增强版</title>
+<style>
+  :root{
+    --ink:#1c1b19; --muted:#756d65; --line:#e5d8c5;
+    --navy:#1c1b19; --blue:#526a82; --blue-bg:#edf1f4;
+    --red:#9b3e2e; --red-bg:#faebe7;
+    --amber:#a56c1f; --amber-bg:#fff2da;
+    --green:#9a7441; --green-bg:#f7f1e7;
+    --grey:#756d65; --grey-bg:#f2eee8;
+    --purple:#7a5b76; --purple-bg:#f4edf4;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#faf8f3;color:var(--ink);
+       font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;
+       -webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .page{max-width:1140px;margin:0 auto;padding:24px 24px 28px}
+  header h1{font-size:21px;margin:0 0 6px;letter-spacing:.4px}
+  header .meta{font-size:12px;color:var(--muted);line-height:1.65}
+  header .meta b{color:var(--ink)}
+  .canvas{margin-top:12px}
+
+  .gov{background:var(--navy);color:#fff;border-radius:10px;padding:12px 18px;
+       display:flex;justify-content:space-between;align-items:center;gap:16px}
+  .gov .t{font-size:16px;font-weight:700}
+  .gov .s{font-size:12px;opacity:.92;margin-top:3px}
+  .gov .tag{font-size:11.5px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+            border-radius:999px;padding:4px 10px;white-space:nowrap}
+
+  .body{display:grid;grid-template-columns:172px 1fr;gap:12px;margin-top:12px;align-items:stretch}
+  .sup{background:var(--red-bg);border:1.5px solid var(--red);border-radius:10px;
+       padding:11px 11px;display:flex;flex-direction:column;gap:7px}
+  .sup .h{font-size:13.5px;font-weight:700;color:var(--red);line-height:1.4}
+  .sup .h small{display:block;font-weight:400;font-size:11px;color:var(--muted);margin-top:2px}
+  .sup .item{background:#fff;border:1px solid #e6b6b2;border-radius:6px;padding:5px 8px;font-size:12px;line-height:1.45}
+  .sup .gate{background:#fff;border:1.5px solid var(--red);border-radius:6px;padding:7px 8px;font-size:11.5px;line-height:1.5}
+  .sup .gate b{color:var(--red);display:block;font-size:12px;margin-bottom:2px}
+  .sup .target{margin-top:auto;font-size:11.5px;color:var(--red);line-height:1.5;
+               border-top:1px dashed var(--red);padding-top:7px}
+  .sup .target b{display:block}
+
+  .main{display:flex;flex-direction:column}
+  .layer{border-radius:10px;padding:11px 13px;border:1.5px solid var(--line);background:#fff}
+  .layer .lh{display:flex;align-items:baseline;gap:8px;font-size:12px;color:var(--muted);margin-bottom:8px;flex-wrap:wrap}
+  .layer .lh b{font-size:13px;color:var(--ink);font-weight:700}
+  .layer .lh .no{font-size:11px;background:var(--grey-bg);border-radius:4px;padding:1px 6px;color:var(--muted)}
+
+  .hq{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .box{border-radius:8px;padding:9px 11px;border:1px solid var(--line);background:#fff}
+  .box .bt{font-size:13.5px;font-weight:700}
+  .box .bd{font-size:11.5px;color:var(--muted);line-height:1.55;margin-top:3px}
+  .box.legal{border-color:var(--navy);background:#f7f9fc}
+  .box.co{border-color:var(--blue);background:#f6faff}
+  .box .badge{display:inline-block;font-size:10.5px;border-radius:999px;padding:1px 8px;margin-left:6px;
+              vertical-align:2px;border:1px solid currentColor}
+  .badge.new{color:var(--amber)}
+  .badge.chg{color:var(--blue)}
+  .badge.keep{color:var(--grey)}
+  .badge.code{color:var(--navy)}
+  .hqnote{font-size:11.5px;color:var(--blue);margin-top:7px}
+
+  .band{border:1.5px dashed var(--amber);background:var(--amber-bg);border-radius:10px;
+        padding:9px 13px;margin:9px 0}
+  .band .bh{font-size:12.5px;font-weight:700;color:#7a4c06;margin-bottom:4px}
+  .band .bh .tag{font-size:10.5px;border:1px solid var(--amber);border-radius:999px;padding:1px 8px;
+                 margin-left:8px;font-weight:400;vertical-align:2px;background:#fff}
+  .band .bd{font-size:11.5px;color:#3f3420;line-height:1.6}
+  .band .flow{display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 4px}
+  .band .fl{background:#fff;border:1px solid #dbb47a;border-radius:5px;padding:2px 7px;font-size:11px;color:#6b4310}
+  .band .ar{color:#a86a10;font-size:11px;padding:0 1px}
+  .band.loop{border-color:#7d8a97;background:var(--grey-bg)}
+  .band.loop .bh{color:#44515e} .band.loop .bh .tag{border-color:#7d8a97;color:var(--grey)}
+  .band.loop .bd{color:#39424c}
+
+  .biz{background:var(--blue-bg);border-color:var(--blue)}
+  .biz .lh b{color:var(--blue)}
+  .plats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;align-items:stretch}
+  .plat{background:#fff;border:1px solid #a9c8e6;border-radius:8px;padding:8px 10px;display:flex;flex-direction:column;min-height:176px;height:100%;min-width:0;overflow-wrap:anywhere}
+  .plat .pt{font-size:13px;font-weight:700;color:var(--blue);line-height:1.35}
+  .plat .pt .n{font-size:11px;font-weight:400;color:var(--muted);margin-left:4px}
+  .plat .pd{font-size:11px;color:var(--muted);line-height:1.5;margin-top:3px}
+  .plat .pj{margin:5px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px}
+  .plat .pj li{font-size:10.8px;background:#f2f7fd;border:1px solid #cfe0f2;border-radius:4px;padding:0;color:#1c4e80}
+  .plat .pj li.tbd{background:#fff;border-style:dashed;border-color:#a9c8e6;color:var(--muted)}
+  .project-link{border:0;background:transparent;color:#1c4e80;font:inherit;padding:1px 5px;cursor:pointer;display:block;line-height:1.45}
+  .project-link{white-space:normal;text-align:left;max-width:100%;overflow-wrap:anywhere}
+  .project-link:hover,.project-link:focus{color:var(--red);text-decoration:underline;outline:none}
+  .support{margin-top:auto;padding-top:6px;border-top:1px dashed #cfe0f2;font-size:10.5px;line-height:1.45;color:#526a82}
+  .support b{color:#1c4e80}
+  .unit{margin-top:9px;background:#fff;border:1.5px dashed var(--blue);border-radius:8px;padding:8px 11px;
+        display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .unit .ut{font-size:12.8px;font-weight:700}
+  .unit .ud{font-size:11px;color:var(--muted);line-height:1.5}
+  .unit .keys{display:flex;gap:5px;flex-wrap:wrap}
+  .unit .key{font-size:10.8px;background:var(--blue-bg);border:1px solid #a9c8e6;border-radius:5px;padding:2px 6px;color:#1c4e80}
+
+  .cap{background:var(--green-bg);border-color:var(--green)}
+  .cap .lh b{color:var(--green)}
+  .chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;align-items:stretch}
+  .chip{background:#fff;border:1px solid #d8c3a2;border-radius:8px;padding:7px 9px;height:100%;min-height:82px;min-width:0;overflow-wrap:anywhere}
+  .chip .cn{font-size:12.3px;font-weight:700;color:#6b3027}
+  .chip .cd{font-size:10.8px;color:var(--muted);line-height:1.45;margin-top:2px}
+  .note-line{margin-top:7px;font-size:11px;color:#8b6330;line-height:1.55}
+  .themes{margin-top:8px;border-top:1px dashed #d8c3a2;padding-top:7px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .themes .tt{font-size:11.5px;color:#6b3027;font-weight:700}
+  .themes .tg{font-size:11px;background:var(--purple-bg);border:1px solid #b9aede;border-radius:999px;padding:2px 10px;color:var(--purple)}
+  .themes .tn{font-size:10.8px;color:var(--muted)}
+
+  .legend{margin-top:11px;display:flex;flex-wrap:wrap;gap:14px;font-size:11.2px;color:var(--muted);
+          border-top:1px solid var(--line);padding-top:9px}
+  .legend span{display:flex;align-items:center;gap:5px}
+  .sw{width:22px;height:0;border-top:2px solid var(--navy);display:inline-block}
+  .sw.dash{border-top:2px dashed var(--amber)}
+  .sw.red{border-top:0;width:11px;height:11px;background:var(--red-bg);border:1px solid var(--red);border-radius:2px}
+  .sw.th{border-top:0;width:22px;height:11px;background:var(--purple-bg);border:1px solid #b9aede;border-radius:999px}
+  .foot{margin-top:7px;font-size:11.2px;color:var(--muted);line-height:1.75}
+  .foot b{color:var(--ink)}
+
+  @page{size:A4 landscape;margin:7mm}
+  @media print{
+    body{background:#fff}
+    .page{max-width:none;padding:0}
+    header h1{font-size:17px}
+    .layer{padding:8px 10px}
+  }
+  @media (max-width:900px){
+    .body{grid-template-columns:1fr}
+    .hq,.plats,.chips{grid-template-columns:1fr}
+  }
+
+  .platform-rel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:0 0 9px;align-items:stretch}
+  .platform-rel span{display:block;background:#fff;border:1px solid #a9c8e6;border-radius:7px;padding:7px 9px;color:var(--muted);font-size:10.8px;line-height:1.5;min-height:58px;height:100%}
+  .platform-rel b{display:block;color:var(--blue);font-size:11.5px;margin-bottom:2px}
+  .pool{margin-top:10px;border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:10px 13px}
+  .pool .ph{font-size:12.5px;font-weight:700;color:var(--ink);margin-bottom:7px}
+  .pool-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+  .pool-card{border:1px solid var(--line);border-radius:7px;padding:7px 8px;background:#fffdfa;font-size:10.8px;line-height:1.5;color:var(--muted);min-height:96px;min-width:0;overflow-wrap:anywhere}
+  .pool-card b{display:block;color:var(--ink);font-size:11.5px;margin-bottom:2px}
+  .pool-items{display:flex;flex-wrap:wrap;gap:4px}
+  .pool-items .project-link{display:inline-block;border:1px solid var(--line);border-radius:4px;background:#fff;padding:1px 5px;color:var(--muted);font-size:10.5px}
+  .pool-items .project-link:hover,.pool-items .project-link:focus{color:var(--red);border-color:var(--red);text-decoration:none}
+  .pool-hint{font-size:10.5px;font-weight:400;color:var(--red);margin-left:7px}
+  .project-detail{margin-top:9px;border:1.5px solid var(--red);border-radius:8px;background:var(--red-bg);padding:9px 10px}
+  .project-detail[hidden]{display:none}
+  .project-detail .detail-title{font-size:12.8px;font-weight:700;color:var(--red);margin-bottom:6px}
+  .detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+  .detail-grid div{background:#fff;border:1px solid #e6b6b2;border-radius:5px;padding:5px 7px;font-size:10.8px;line-height:1.45;color:var(--muted)}
+  .detail-grid b{display:block;color:var(--ink);font-size:10.8px}
+  @media(max-width:650px){.detail-grid{grid-template-columns:1fr 1fr}}
+  .pool-note{margin-top:7px;font-size:10.8px;color:var(--muted);line-height:1.55}
+  .route{margin-top:10px;border-radius:8px;background:var(--ink);color:#f5ead8;padding:8px 11px;font-size:11.2px;line-height:1.55}
+  .route b{color:#fff2da;margin-right:8px}
+  @media (max-width:900px){.platform-rel,.pool-grid{grid-template-columns:1fr}}
+
+  .cap-skills{font-size:10.5px;color:var(--muted);line-height:1.45;margin-top:3px}
+  .cap-skills b{color:#6b3027}
+  .quick-tools{display:grid;grid-template-columns:auto minmax(220px,1fr) auto minmax(200px,auto);gap:8px;align-items:center;margin-top:12px;padding:9px 11px;background:#fff;border:1px solid var(--line);border-radius:9px}
+  .quick-tools label{font-size:12px;font-weight:700;color:var(--ink)}.quick-tools input{min-width:0;border:1px solid var(--line);border-radius:6px;padding:7px 9px;color:var(--ink);background:#fffdfa}
+  .quick-tools button{border:1px solid var(--red);background:var(--red);color:#fff;border-radius:6px;padding:7px 13px;font-size:12px}.quick-tools span{font-size:11px;color:var(--muted)}
+  .quick-nav{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}.quick-nav a{font-size:11px;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:#fffdfa;border-radius:999px;padding:4px 9px}
+  .quick-nav a:hover{border-color:var(--red);color:var(--red)}.hit{outline:3px solid rgba(155,62,46,.38);outline-offset:3px;scroll-margin-top:20px}
+  .trace{width:100%;font-size:10.8px;color:var(--red);background:#faebe7;border-radius:5px;padding:5px 8px;margin-top:7px}
+  .decision-strip{margin-top:8px;border:1px dashed var(--blue);border-radius:7px;background:#f6faff;padding:7px 9px;font-size:10.8px;line-height:1.55;color:#39424c}
+  .decision-strip b{color:var(--blue);margin-right:6px}
+  @media(max-width:900px){.quick-tools{grid-template-columns:auto 1fr auto}.quick-tools span{grid-column:1/-1}}
+  @media(max-width:650px){.quick-tools{grid-template-columns:1fr auto}.quick-tools label,.quick-tools span{grid-column:1/-1}.quick-nav{gap:5px}.quick-nav a{font-size:10.5px;padding:4px 8px}}
+
+  .unit-fields{width:100%;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin-top:7px}
+  .unit-fields span{display:block;background:#fffdfa;border:1px solid var(--line);border-radius:5px;padding:4px 6px;font-size:10.3px;line-height:1.45;color:var(--muted);min-width:0;overflow-wrap:anywhere}
+  .unit-fields b{display:block;color:var(--ink);font-size:10.8px}
+  .reverse-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:9px}
+  .reverse-card{border:1px solid var(--line);border-radius:7px;background:#fffdfa;padding:7px 8px;font-size:10.8px;line-height:1.55;color:var(--muted)}
+  .reverse-card b{display:block;color:var(--ink);font-size:11.5px;margin-bottom:2px}
+  .permission-strip{margin-top:8px;border:1px dashed var(--red);border-radius:7px;background:var(--red-bg);padding:7px 9px;font-size:10.8px;line-height:1.55;color:#713329}
+  .relation-note{margin:0 0 8px;padding:7px 9px;border:1px dashed #d8c3a2;border-radius:7px;background:#fffdfa;color:var(--muted);font-size:10.8px;line-height:1.55}
+  .relation-note b{color:var(--ink);margin-right:5px}
+  .priority-strip{margin-top:9px;border:1px dashed var(--amber);border-radius:8px;background:var(--amber-bg);padding:7px 9px;color:#6b4310;font-size:10.8px;line-height:1.55}
+  .priority-strip b{color:#7a4c06;margin-right:6px}
+  .ninety{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:10px}
+  .ninety-card{border:1px solid var(--line);border-radius:7px;background:#fffdfa;padding:7px 8px;font-size:10.8px;line-height:1.5;color:var(--muted)}
+  .ninety-card b{display:block;color:var(--ink);font-size:11.5px;margin-bottom:2px}
+  @media(max-width:900px){.ninety{grid-template-columns:1fr}}
+  @media(max-width:900px){.unit-fields{grid-template-columns:repeat(2,1fr)}.reverse-grid{grid-template-columns:1fr}}
+
+</style>
+
+<style id="project-registry-style">
+.project-registry{margin-top:10px;border:1.5px solid var(--line);border-radius:10px;background:#fff;padding:10px 13px}
+.registry-head{display:flex;gap:9px;align-items:baseline;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+.registry-head b{font-size:14px;color:var(--ink)}
+.registry-note{margin-top:5px;padding:6px 8px;border:1px dashed var(--amber);border-radius:6px;background:var(--amber-bg);font-size:10.8px;line-height:1.55;color:#6b4310}
+.registry-title{margin:10px 0 6px;padding-top:7px;border-top:1px solid var(--line);font-size:12px;font-weight:700;color:var(--red)}
+.project-card-grid-wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.project-card{border:1px solid var(--line);border-radius:7px;background:#fffdfa;min-width:0;overflow:hidden}
+.project-card summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:6px;align-items:center;padding:7px 8px;color:var(--ink);font-size:11.5px;font-weight:700}
+.project-card summary::-webkit-details-marker{display:none}
+.project-card summary:after{content:'＋';color:var(--red);font-size:14px;font-weight:400}
+.project-card[open] summary:after{content:'－'}
+.project-card summary em{font-style:normal;white-space:nowrap;font-size:10px;color:var(--blue);border:1px solid #a9c8e6;border-radius:999px;padding:1px 6px}
+.project-card-grid{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:0 7px 7px}
+.project-card-grid div{padding:5px 6px;border:1px solid #e5d8c5;border-radius:5px;font-size:10.3px;line-height:1.5;color:var(--muted);overflow-wrap:anywhere}
+.project-card-grid div.wide{grid-column:1/-1;background:#faebe7;border-color:#e6b6b2;color:#713329}
+.project-card-grid b{display:block;color:var(--ink);font-size:10.5px;margin-bottom:1px}
+@media(max-width:900px){.project-card-grid-wrap{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.project-card-grid-wrap{grid-template-columns:1fr}.registry-head{display:block}.registry-head span{display:block;margin-top:3px}}
+</style>
+
+<style id="execution-hub-style">
+.execution-hub{margin-top:10px;border:1.5px solid var(--line);border-radius:10px;background:#fff;padding:11px 13px}.hub-head{display:flex;gap:9px;align-items:baseline;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}.hub-head b{font-size:14px;color:var(--ink)}.hub-note{margin-top:6px;padding:7px 9px;border:1px dashed var(--amber);border-radius:6px;background:var(--amber-bg);font-size:10.8px;line-height:1.55;color:#6b4310}.hub-entries{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-top:9px}.hub-entry{min-width:0;text-align:left;border:1px solid #a9c8e6;border-radius:8px;background:#f6faff;padding:8px;cursor:pointer;color:var(--ink)}.hub-entry:hover,.hub-entry:focus,.hub-entry.active{border-color:var(--red);background:#faebe7;outline:2px solid var(--red);outline-offset:2px}.hub-entry b{display:block;font-size:12px;color:var(--blue)}.hub-entry span{display:block;font-size:10px;color:var(--red);margin-top:2px}.hub-entry small{display:block;font-size:10px;color:var(--muted);line-height:1.45;margin-top:3px}.hub-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:8px}.hub-action{min-height:34px;border:1px solid var(--line);border-radius:6px;background:#fffdfa;color:var(--ink);padding:6px 9px;font:inherit;font-size:11px;cursor:pointer}.hub-action.primary{background:var(--red);border-color:var(--red);color:#fff}.hub-action.danger{color:var(--red);border-color:#dca39b}.hub-action:disabled{opacity:.45;cursor:not-allowed}.hub-actions span{font-size:10px;color:var(--muted)}.hub-add-form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:8px;padding:9px;border:1px solid var(--line);border-radius:7px;background:#fffaf3}.hub-add-form label{display:block;color:var(--muted);font-size:10.5px}.hub-add-form input,.hub-add-form select{display:block;width:100%;margin-top:3px;padding:7px 8px;border:1px solid #cbbda8;border-radius:5px;background:#fff;color:var(--ink);font:inherit;font-size:11px}.hub-add-form .wide{grid-column:span 2}.hub-add-form .form-actions{grid-column:1/-1;display:flex;gap:6px}.hub-stage{margin-top:9px;border-top:1px solid var(--line);padding-top:8px}.hub-stage[hidden],.hub-basic[hidden],.hub-structure[hidden],.hub-sop[hidden],.hub-add-form[hidden]{display:none}.hub-stepbar{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:10.5px;color:var(--muted);margin-bottom:7px}.hub-stepbar span{border:1px solid var(--line);border-radius:999px;padding:2px 8px;background:#fffdfa}.hub-stepbar span.active{border-color:var(--red);color:var(--red);background:#faebe7}.hub-stepbar i{font-style:normal;color:var(--amber)}.hub-project-title{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:6px;font-size:12px}.hub-project-title span{font-size:10.5px;color:var(--muted)}.hub-project-scroller{display:flex;gap:7px;overflow-x:auto;padding:2px 2px 8px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}.hub-project{flex:0 0 176px;scroll-snap-align:start;border:1px solid var(--line);border-radius:7px;background:#fffdfa;padding:8px;text-align:left;cursor:pointer;color:var(--ink)}.hub-project:hover,.hub-project:focus,.hub-project.active{border-color:var(--red);background:#faebe7;outline:2px solid var(--red);outline-offset:2px}.hub-project b{display:block;font-size:11.5px;line-height:1.35}.hub-project small{display:block;font-size:10px;color:var(--blue);margin-top:3px}.hub-project small.sop-hint{color:var(--red);font-size:9.5px}.hub-basic{margin-top:6px;border:1px solid #e6b6b2;border-radius:7px;background:#faebe7;padding:9px}.hub-basic h4,.hub-structure h4,.hub-sop h4{margin:0 0 6px;color:var(--red);font-size:12px}.hub-info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.hub-info-grid div,.hub-module{background:#fff;border:1px solid #e6b6b2;border-radius:5px;padding:6px 7px;font-size:10.5px;line-height:1.55;color:var(--muted);overflow-wrap:anywhere}.hub-info-grid b,.hub-module b{display:block;color:var(--ink);font-size:10.5px;margin-bottom:2px}.hub-toggle{min-height:34px;width:100%;margin-top:7px;text-align:left;border:1px solid var(--blue);border-radius:7px;background:#f6faff;color:var(--blue);padding:8px 9px;font-size:11px;cursor:pointer}.hub-toggle:hover,.hub-toggle:focus{border-color:var(--red);color:var(--red);outline:2px solid var(--red);outline-offset:2px}.hub-structure,.hub-sop{margin-top:6px;border:1px solid #a9c8e6;border-radius:7px;background:#f6faff;padding:9px}.hub-module-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.hub-module{border-color:#cfe0f2;background:#fff}.sop-intro{padding:7px 8px;margin-bottom:7px;background:#fff;border:1px solid #cfe0f2;border-radius:6px;font-size:10.8px;line-height:1.6;color:var(--muted)}.sop-tools{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:7px}.sop-tools button{min-height:34px;border:1px solid var(--blue);background:#fff;color:var(--blue);border-radius:5px;padding:6px 8px;font:inherit;font-size:10.5px;cursor:pointer}.sop-list{display:grid;gap:7px}.sop-step{background:#fff;border:1px solid #cfe0f2;border-radius:7px;padding:8px}.sop-step-head{display:flex;justify-content:space-between;gap:8px;align-items:baseline}.sop-step-head b{color:var(--red);font-size:11.5px}.sop-step-head small{font-size:10px;color:var(--muted)}.sop-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-top:6px}.sop-field{padding:5px 6px;border:1px solid #e5e8ec;border-radius:5px;background:#fbfcfd;font-size:10.4px;line-height:1.5;color:var(--muted)}.sop-field b{display:block;color:var(--ink);font-size:10px}.copy-ok{color:#257548!important}@media(max-width:900px){.hub-entries{grid-template-columns:repeat(2,minmax(0,1fr))}.hub-info-grid{grid-template-columns:1fr 1fr}.hub-module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hub-add-form{grid-template-columns:1fr 1fr}}@media(max-width:650px){.hub-entries{grid-template-columns:1fr}.hub-project{flex-basis:160px}.hub-info-grid,.hub-module-grid,.sop-fields,.hub-add-form{grid-template-columns:1fr}.hub-add-form .wide{grid-column:auto}.hub-project-title{display:block}.hub-project-title span{display:block;margin-top:3px}}
+</style>
+<style id="integration-sop-style">.integration-panel{margin-top:10px;border:1.5px solid var(--line);border-radius:10px;background:#fff;padding:11px 13px}.integration-head{display:flex;gap:9px;align-items:baseline;flex-wrap:wrap;color:var(--muted);font-size:12px}.integration-head b{font-size:14px;color:var(--ink)}.integration-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:8px}.integration-card{border:1px solid #cfe0f2;border-radius:7px;background:#f6faff;padding:8px;font-size:10.8px;line-height:1.55;color:var(--muted)}.integration-card b{display:block;color:var(--blue);font-size:11.5px}.integration-card span{display:block;margin-top:3px}.integration-card em{display:block;margin-top:5px;color:var(--red);font-style:normal;font-size:10px}.integration-flow{margin-top:8px;padding:7px 8px;background:var(--amber-bg);border:1px dashed var(--amber);border-radius:6px;color:#6b4310;font-size:10.8px;line-height:1.55}.integration-keys{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}.integration-keys span{padding:3px 7px;border:1px solid var(--line);border-radius:999px;font-size:10px;color:var(--muted)}.integration-keys b{color:var(--ink);margin-right:3px}.sop-section-title{margin:9px 0 6px;color:var(--red);font-size:11.5px}.form-playbook-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.form-playbook{padding:7px 8px;border:1px solid #e6b6b2;border-radius:6px;background:#fff;font-size:10.5px;line-height:1.5;color:var(--muted)}.form-playbook b{display:block;color:var(--ink);font-size:10.8px}.special-module-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.special-module{padding:7px 8px;border:1px solid #cfe0f2;border-radius:6px;background:#fff;font-size:10.5px;line-height:1.5;color:var(--muted)}.special-module b{display:block;color:var(--blue);font-size:10.8px}.special-module span{display:block;margin-top:3px}@media(max-width:900px){.integration-grid{grid-template-columns:1fr 1fr}}@media(max-width:650px){.integration-grid,.form-playbook-grid,.special-module-list{grid-template-columns:1fr}}</style>
+<style id="touchpoint-style">.touchpoint-panel{margin-top:10px;border:1.5px solid var(--line);border-radius:10px;background:#fff;padding:11px 13px}.touchpoint-head{display:flex;gap:9px;align-items:baseline;flex-wrap:wrap;color:var(--muted);font-size:12px}.touchpoint-head b{font-size:14px;color:var(--ink)}.touchpoint-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:8px}.touchpoint-row{padding:7px 8px;border:1px solid var(--line);border-radius:6px;background:#fffdfa;font-size:10.5px;line-height:1.5;color:var(--muted)}.touchpoint-row b{display:block;color:var(--red);font-size:11px}.touchpoint-row span{display:block}.touchpoint-row em{display:block;margin-top:3px;color:var(--ink);font-style:normal}@media(max-width:650px){.touchpoint-grid{grid-template-columns:1fr}}</style>
+
+<style id="global-map-style">
+.global-map-panel{margin-top:10px;border:1.5px solid var(--blue);border-radius:10px;background:#fff;padding:11px 13px}
+.global-map-panel>summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;color:var(--muted);font-size:12px}
+.global-map-panel>summary::-webkit-details-marker{display:none}
+.global-map-panel>summary:after{content:'＋';margin-left:auto;color:var(--red);font-size:15px}
+.global-map-panel[open]>summary:after{content:'－'}
+.global-map-panel>summary b{font-size:14px;color:var(--ink)}
+.global-map-panel>summary span{font-size:10.5px;color:var(--blue)}
+.global-map-note{margin-top:7px;padding:7px 9px;border:1px dashed var(--amber);border-radius:7px;background:var(--amber-bg);font-size:10.8px;line-height:1.55;color:#6b4310}
+.global-map-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:8px}
+.global-map-card{border:1px solid #cfe0f2;border-radius:8px;background:#f6faff;min-width:0}
+.global-map-card>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:7px 8px;color:var(--blue);font-size:11.5px;font-weight:700}
+.global-map-card>summary::-webkit-details-marker{display:none}
+.global-map-card>summary:after{content:'＋';color:var(--red);font-size:13px;font-weight:400}
+.global-map-card[open]>summary:after{content:'－'}
+.global-map-card>summary small{font-size:9.5px;color:var(--muted);font-weight:400;white-space:nowrap}
+.global-map-body{padding:0 8px 8px;font-size:10.5px;line-height:1.55;color:var(--muted)}
+.global-map-body b{color:var(--ink)}
+.global-map-body .map-link{display:block;margin-top:5px;padding:5px 6px;border:1px solid #e5e8ec;border-radius:5px;background:#fff;color:#39424c}.map-actions{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}.map-actions a,.map-actions button{border:1px solid #c6d7e8;border-radius:999px;background:#fff;color:var(--blue);font:inherit;font-size:10px;padding:3px 7px;cursor:pointer;text-decoration:none}.map-actions a:hover,.map-actions button:hover,.map-actions a:focus,.map-actions button:focus{color:var(--red);border-color:var(--red);outline:none}
+.global-map-flow{margin-top:9px;display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:8px 9px;border:1px solid var(--line);border-radius:7px;background:#fffdfa;font-size:10.8px;color:#6b4310}
+.global-map-flow .node{padding:3px 7px;border:1px solid #d8c3a2;border-radius:999px;background:#fff;color:var(--ink)}
+.global-map-flow .arrow{color:var(--amber)}
+.global-map-touchpoints{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px;padding:7px 8px;border:1px dashed var(--amber);border-radius:6px;background:var(--amber-bg);font-size:10.5px;color:#6b4310}.global-map-touchpoints b{color:var(--red);margin-right:2px}.global-map-touchpoints span{padding:2px 6px;border:1px solid #dec89b;border-radius:999px;background:#fffaf0}
+.global-map-base{margin-top:8px;padding:7px 9px;border:1px dashed #7d8a97;border-radius:7px;background:var(--grey-bg);font-size:10.5px;line-height:1.55;color:#39424c}
+.global-map-base b{color:var(--ink)}
+@media(max-width:900px){.global-map-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:650px){.global-map-grid{grid-template-columns:1fr}.global-map-panel{padding:10px}.global-map-flow{line-height:1.8}}
+</style>
+<style id="interface-mini-style">.interface-mini{margin-top:7px;border:1px solid var(--line);border-radius:7px;overflow:hidden;font-size:10px;color:var(--muted)}.interface-mini>div{display:grid;grid-template-columns:1fr 1.5fr 1.5fr 1.4fr}.interface-mini>div>*{padding:5px 6px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}.interface-mini>div>*:last-child{border-right:0}.interface-mini>div:last-child>*{border-bottom:0}.interface-mini>div:first-child{background:var(--amber-bg);color:var(--ink);font-weight:700}@media(max-width:650px){.interface-mini{overflow-x:auto}.interface-mini>div{min-width:560px}}</style></head>
+<body>
+<div id="page" class="page">
+  <header>
+    <h1>蔚然集团｜经营架构执行版 版本6.3</h1>
+    <div class="meta">
+      个人三大终身商业方向：文化内容与产业 · 人工智能与数智化 · 产业投资　｜　私域客户循环 · 项目小单元统一卡 · 工具优先级 · 九十天节奏
+    </div>
+  </header>
+
+  <div class="quick-tools" aria-label="全局反查"><label for="globalSearch">全局反查</label><input id="globalSearch" placeholder="输入项目、负责人、能力、交付或证据"><button id="searchBtn" type="button">定位</button><span id="searchHint">定位第一处匹配</span></div><nav class="quick-nav" aria-label="架构导航"><a href="#topo">集团总图</a><a href="#globalMap">全域总图</a><a href="#execution">执行底座</a><a href="#capability">六大能力</a><a href="#pool">项目池与闭环</a><a href="#integration">官网×吱了</a><a href="#touchpoints">触点闭环</a></nav>
+  <div class="canvas">
+    <div class="gov" id="topo">
+      <div>
+        <div class="t">层0 · 个人战略中枢 / 股东治理层</div>
+        <div class="s">三大终身方向 · 红线 · 预算 · 任免 · 重大升级</div>
+      </div>
+      <div class="tag">治理层</div>
+    </div>
+
+    <div class="body">
+      <aside class="sup">
+        <div class="h">独立监督与门禁
+          <small>直报治理层 · 授权 · 财务 · 合规 · 付款 · 发布门禁</small>
+        </div>
+        <div class="item">审计（账 · 单 · 偏离）</div>
+        <div class="item">合规（授权 · 口径）</div>
+        <div class="item">付款审批（财务共享执行）</div>
+        <div class="item">真实发布门禁</div>
+        <div class="gate"><b>门禁就在这一岗（只此一处）</b>放行口令：验收单号 + 授权编号，两号齐才动</div>
+        <div class="target">
+          <b>实线直达 ↓</b>
+          小单元的「合同 · 付款 · 发布」动作
+        </div>
+      </aside>
+
+      <div class="main">
+        <!-- 层1 总部 -->
+        <div class="layer">
+          <div class="lh"><span class="no">层1</span><b>蔚然集团总控 · 运营中枢</b></div>
+          <div class="hq">
+            <div class="box legal">
+              <div class="bt">蔚然集团总控<span class="badge chg">统一经营品牌 · 主体按正式文件确认</span></div>
+              <div class="bd">统一经营规则 · 资源配置 · 共享服务 · 数据与智能底座。合同、开票、收款和主体边界按正式文件确认。</div>
+            </div>
+            <div class="box co">
+              <div class="bt">总经办<span class="badge chg">常设议事机构</span></div>
+              <div class="bd">战略拆解 · 资源配置 · 项目组合 · 跨主线裁决 · 放行抽验 · 风险升级 · <b>内设调度台（运营总线）</b></div>
+            </div>
+            <div class="box co">
+              <div class="bt">合作资源层<span class="badge keep">单列边界</span></div>
+              <div class="bd">钻汇沙湾园区资源 · 商户与工厂 · 供应链 · 国外市场 · 外部伙伴，按资源边界进入项目池，具体合作形态在项目卡确定。</div>
+            </div>
+          </div>
+          <div class="hqnote">总部考核三条主线 · 监督线唯一放行门禁 · 合作项目按协议核账</div>
+        </div>
+
+        <!-- 调度带 -->
+        <div class="band">
+          <div class="bh">调度带 · 元衡智能调度总线 <span class="tag">不占层 · 归总办调度台运营</span></div>
+          <div class="flow">
+            <span class="fl">需求单主键</span><span class="ar">→</span>
+            <span class="fl">任务分发</span><span class="ar">→</span>
+            <span class="fl">多智能体执行</span><span class="ar">→</span>
+            <span class="fl">工作台 / 吱了回收</span><span class="ar">→</span>
+            <span class="fl">证据验收（第二层验收 · 第三层抽验）</span><span class="ar">→</span>
+            <span class="fl">知识库回写</span><span class="ar">→</span>
+            <span class="fl">下一轮复用</span>
+          </div>
+          <div class="bd">需求单主键 · 需求单、任务包、过程证据、验收单、月结单、项目损益六件套留痕 · 超时转人 · 总线执行 · 门禁放行</div>
+        </div>
+
+        <!-- 层2 经营面 -->
+        <div class="layer biz" id="execution">
+          <div class="lh"><span class="no">层2</span><b>经营面 · 三条经营主线</b><span>背负经营损益 · 一人一主岗 · 小单元单一归属主线 · 项目按池动态管理</span></div>
+          <div class="platform-rel">
+            <span><b>文化内容与产业</b>客户 · 订单 · 交付 · 回款</span>
+            <span><b>人工智能与数智化（元衡）</b>知识库 · 智能体 · 工具</span>
+            <span><b>产业投资</b>投研 · 孵化 · 供应链 · 渠道 · 并购</span>
+          </div>
+          <div class="plats">
+            <div class="plat" data-line="文化内容与产业">
+              <div class="pt">文化内容与产业执行线 <span class="n">1个入口</span></div>
+              <div class="pd">知识产权开发与授权　·　品牌管理　·　商业运营与渠道</div>
+              <ul class="pj"><li><button type="button" class="project-link hub-entry-jump" data-entry="文化产业项目">文化产业项目入口</button></li></ul>
+              <div class="support"><b>主能力</b> 知识产权开发与授权　<b>支撑</b> 品牌管理 · 商业运营与渠道</div>
+            </div>
+            <div class="plat" data-line="人工智能与数智化">
+              <div class="pt">人工智能与数智化执行线（元衡） <span class="n">1个入口</span></div>
+              <div class="pd">人工智能与数智化　·　品牌管理　·　商业运营与渠道</div>
+              <ul class="pj"><li><button type="button" class="project-link hub-entry-jump" data-entry="人工智能与工具">人工智能与工具入口</button></li></ul>
+              <div class="support"><b>主能力</b> 人工智能与数智化　<b>支撑</b> 商业运营与渠道 · 品牌管理</div>
+            </div>
+            <div class="plat" data-line="产业投资">
+              <div class="pt">产业投资执行线 <span class="n">3个入口</span></div>
+              <div class="pd">产业投资与孵化　·　供应链与交付　·　商业运营与渠道</div>
+              <ul class="pj"><li><button type="button" class="project-link hub-entry-jump" data-entry="供应链与品牌">供应链与品牌入口</button></li><li><button type="button" class="project-link hub-entry-jump" data-entry="渠道与门店">渠道与门店入口</button></li><li><button type="button" class="project-link hub-entry-jump" data-entry="产业合作与全球市场">产业合作与全球市场入口</button></li></ul>
+              <div class="support"><b>主能力</b> 产业投资与孵化　<b>支撑</b> 供应链与交付 · 商业运营与渠道</div>
+            </div>
+          </div>
+          <div class="priority-strip"><b>人工智能工具优先级</b>全局检索 → 任务分发 → 内容切片 → 报价排期 → 私域跟进 → 门店 / 供应链台账 → 经营损益回写 → 对外产品化</div>
+          <div class="unit">
+            <div>
+              <div class="ut">项目小单元 · 最小核算单元</div>
+              <div class="ud">单一主线 · 一个主能力域 · 需求单 / 验收单 / 月结单 同号 · 产物证据可追溯</div>
+            </div>
+            <div class="trace">需求单 → 负责人 / 能力 → 交付 → 产物 / 证据 → 验收单 → 月结单 → 收款 / 成本</div>
+            <div class="unit-fields" aria-label="项目小单元固定字段">
+              <span><b>项目池</b>正式项目 / 联合经营 / 产品与工具 / 候选待核</span>
+              <span><b>需求单</b>需求与验收标准</span>
+              <span><b>负责人</b>一人一主岗</span>
+              <span><b>主能力域</b>一个主域</span>
+              <span><b>月结单</b>月结与成本</span>
+              <span><b>验收单</b>主线验收单</span>
+              <span><b>经营损益</b>收入、成本、回款</span>
+              <span><b>产物 / 证据</b>产物 / 证据</span>
+              <span><b>状态</b>候选 → 立项 → 实验 → 执行 → 复购 / 暂停</span>
+              <span><b>下一步</b>明确动作与责任人</span>
+              <span><b>合作形态</b>直营 / 阿米巴 / 联营 / 投资 / 并购</span>
+              <span><b>项目架构</b>主体 · 负责人 · 主能力 · 协同能力</span>
+              <span><b>执行流程</b>需求 → 立项 → 试跑 → 验收 → 复购 / 放量</span>
+              <span><b>经营决策</b>保留 / 合并 / 加大投入 / 拓宽联营 / 砍掉 / 暂停</span>
+              <span><b>来源</b>公域 / 到店 / 渠道 / 转介绍</span>
+              <span><b>私域沉淀</b>人数与标签</span>
+              <span><b>成交金额</b>按项目回写</span>
+              <span><b>复购金额</b>按月回写</span>
+            </div>
+            <div class="keys">
+              <span class="key">需求单-年月日-序号</span>
+              <span class="key">验收单-需求单-序号</span>
+              <span class="key">月结单-年月-能力-序号</span><span class="key">产物</span><span class="key">证据</span>
+            </div>
+          </div>
+          <div class="decision-strip"><b>项目经营判断</b>先定项目架构与合作形态，再按执行流程试跑；依据经营损益、交付证据和复购结果，做出保留、合并、加大投入、拓宽联营、砍掉或暂停。</div>
+        </div>
+
+        <!-- 循环带 -->
+        <div class="band loop">
+          <div class="bh">循环带 · 客户与学习 <span class="tag">横向机制 · 私域归商业运营与渠道</span></div>
+          <div class="bd">公域 / 到店 / 渠道 → 私域沉淀 → 标签分层 → 需求单 → 交付 → 证据 → 验收单 → 复购 / 转介绍 ｜ 外部学习 → 实验室 → 能力目录</div>
+        </div>
+
+        <!-- 层3 能力面 -->
+        <div class="layer cap" id="capability">
+          <div class="lh"><span class="no">层3</span><b>能力面 · 六大可交付能力</b><span>支撑三条主线 · 不独立背负经营损益 · 只记录工时、产能与结算项 · 每个项目只认一张经营损益表</span></div>
+          <div class="chips">
+            <div class="chip"><div class="cn">品牌管理能力域</div><div class="cap-skills"><b>负责</b> 定位 · 命名视觉 · 产品线 · 品牌标准 · 授权规则</div><div class="cd"><b>结算方式</b> 项目费 · 年度管理费 · 品牌授权费</div></div>
+            <div class="chip"><div class="cn">知识产权开发与授权能力域</div><div class="cap-skills"><b>负责</b> 世界观 · 版权 · 内容开发 · 衍生品 · 联名授权</div><div class="cd"><b>结算方式</b> 开发费 · 授权费 · 版税 · 联名分成</div></div>
+            <div class="chip"><div class="cn">商业运营与渠道能力域</div><div class="cap-skills"><b>负责</b> 公域获客 · 私域沉淀 · 直播电商 · 门店空间 · 国内外渠道 · 复购</div><div class="cd"><b>结算方式</b> 运营服务费 · 成交佣金 · 绩效分成</div></div>
+            <div class="chip"><div class="cn">供应链与交付能力域</div><div class="cap-skills"><b>负责</b> 选品 · 采购 · 工厂 · 打样 · 质检 · 仓配 · 履约 · 结算</div><div class="cd"><b>结算方式</b> 供货价差 · 采购服务费 · 履约服务费</div></div>
+            <div class="chip"><div class="cn">人工智能与数智化能力域</div><div class="cap-skills"><b>负责</b> 知识库 · 智能体 · 内容工具 · 报价排期 · 数据回写 · 自动化</div><div class="cd"><b>结算方式</b> 实施费 · 订阅费 · 工具使用费</div></div>
+            <div class="chip"><div class="cn">产业投资与孵化能力域</div><div class="cap-skills"><b>负责</b> 投研 · 团队孵化 · 基金协同 · 合资协同 · 并购整合 · 投后管理</div><div class="cd"><b>结算方式</b> 顾问费 · 管理费 · 投资收益 · 退出收益</div></div>
+          </div>
+          <div class="themes">
+            <span class="tt">主线标签（横向调用）</span>
+            <span class="tg">文化内容与产业</span><span class="tg">人工智能与数智化</span><span class="tg">产业投资</span>
+            <span class="tn">不占层 · 不背经营损益 · 涉持牌业务先法务确认</span>
+          </div>
+          <div class="note-line"><b>层级关系</b> 层2主线负责订单与项目损益，层3能力负责交付；项目可以调用多项能力，但只认一个主能力。<br>内部核算：工时只作成本与产能记录 · 外部按能力对应的结算方式执行 · 同一收入不重复计入多个能力域</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pool" id="pool">
+  <div class="ph">项目池分层 · 统一项目入口 <span class="pool-hint">先归入口，再下钻项目卡</span></div>
+  <div class="pool-grid">
+    <div class="pool-card" data-entry="文化产业项目"><b>文化产业项目</b><div class="pool-items">
+      <button type="button" class="project-link hub-entry-jump" data-entry="文化产业项目" data-project="鹿野瓦屋">鹿野瓦屋</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="文化产业项目" data-project="沙湾钻汇">沙湾钻汇</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="文化产业项目" data-project="番禺宾馆">番禺宾馆</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="文化产业项目" data-project="东方博物馆">东方博物馆</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="文化产业项目" data-project="人工智能漫剧">人工智能漫剧</button>
+    </div></div>
+    <div class="pool-card" data-entry="人工智能与工具"><b>人工智能与工具</b><div class="pool-items">
+      <button type="button" class="project-link hub-entry-jump" data-entry="人工智能与工具" data-project="吱了">吱了</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="人工智能与工具" data-project="蔚然伙伴">蔚然伙伴</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="人工智能与工具" data-project="元衡">元衡</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="人工智能与工具" data-project="映川">映川</button>
+    </div></div>
+    <div class="pool-card" data-entry="供应链与品牌"><b>供应链与品牌</b><div class="pool-items">
+      <button type="button" class="project-link hub-entry-jump" data-entry="供应链与品牌" data-project="供应链">供应链</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="供应链与品牌" data-project="品牌代运营">品牌代运营</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="供应链与品牌" data-project="集采与分销">集采与分销</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="供应链与品牌" data-project="礼赠定制">礼赠定制</button>
+    </div></div>
+    <div class="pool-card" data-entry="渠道与门店"><b>渠道与门店</b><div class="pool-items">
+      <button type="button" class="project-link hub-entry-jump" data-entry="渠道与门店" data-project="达人直播">达人直播</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="渠道与门店" data-project="私域客户循环">私域客户循环</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="渠道与门店" data-project="门店连锁与本地生活">门店连锁与本地生活</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="渠道与门店" data-project="跨境电商">跨境电商</button>
+    </div></div>
+    <div class="pool-card" data-entry="产业合作与全球市场"><b>产业合作与全球市场</b><div class="pool-items">
+      <button type="button" class="project-link hub-entry-jump" data-entry="产业合作与全球市场" data-project="海外订单">海外订单</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="产业合作与全球市场" data-project="品牌采购">品牌采购</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="产业合作与全球市场" data-project="投资孵化">投资孵化</button>
+      <button type="button" class="project-link hub-entry-jump" data-entry="产业合作与全球市场" data-project="收并购">收并购</button>
+    </div></div>
+  </div>
+  <div class="pool-note">层2主线 → 经营入口，入口只负责路由，不新增层级。每个项目只有一张项目卡。点开项目后可继续展开合作形态、项目结构、执行模块和完整执行清单，所有任务都回写吱了。</div>
+  <div class="route"><b>经营闭环</b>需求 → 匹配 → 报价 → 调度 → 交付 → 验收 → 回款 → 复购 / 复制 / 暂停</div>
+</div>
+
+<div class="project-hub execution-hub" id="projectRegistry">
+  <div class="hub-head"><b>项目执行入口</b><span>入口 → 项目 → 合作形态 → 项目结构 → 具体执行清单 → 吱了任务包</span></div>
+  <div class="hub-note">选入口 → 选项目 → 查看项目卡 → 展开项目结构 → 查看具体执行清单 → 生成吱了任务包。页面结构固定，项目池与执行入口按当前项目清单同步。新增和删除仅保存在本机浏览器，不会自动写入服务器。正式合同、股权、授权和付款以审批文件为准。</div>
+  <div class="hub-entries" id="hubEntries"></div>
+  <div class="hub-actions"><button type="button" class="hub-action primary" id="hubAddBtn">＋新增项目</button><button type="button" class="hub-action danger" id="hubDeleteBtn" disabled>删除当前项目</button><span id="hubActionHint">请选择入口和项目</span></div>
+  <form class="hub-add-form" id="hubAddForm" hidden>
+    <div><label>项目名称<input id="newProjectName" required placeholder="例如：新项目"></label></div>
+    <div><label>归属入口<select id="newProjectEntry"><option>文化产业项目</option><option>人工智能与工具</option><option>供应链与品牌</option><option>渠道与门店</option><option>产业合作与全球市场</option></select></label></div>
+    <div><label>合作形态<select id="newProjectForm"><option>直营</option><option>阿米巴</option><option>联营</option><option>投资</option><option>并购</option><option>合资联营</option></select></label></div>
+    <div class="wide"><label>项目结构<input id="newProjectArch" placeholder="主体 + 合作方 + 交付单元"></label></div>
+    <div><label>主能力<select id="newProjectPrimary"><option>品牌管理</option><option>知识产权开发与授权</option><option>商业运营与渠道</option><option>供应链与交付</option><option>人工智能与数智化</option><option>产业投资与孵化</option></select></label></div>
+    <div class="form-actions"><button type="submit" class="hub-action primary">保存项目</button><button type="button" class="hub-action" id="hubAddCancel">取消</button></div>
+  </form>
+  <div class="hub-stage" id="hubStage" hidden>
+    <div class="hub-stepbar"><span class="active">1 入口</span><i>→</i><span class="active">2 项目</span><i>→</i><span id="hubStepStructure">3 结构</span><i>→</i><span id="hubStepSop">4 执行清单</span></div>
+    <div class="hub-project-title"><b id="hubEntryTitle">请选择一个入口</b><span>左右滑动选择项目</span></div>
+    <div class="hub-project-scroller" id="hubProjectScroller"></div>
+    <div class="hub-basic" id="hubBasic" hidden></div>
+    <button type="button" class="hub-toggle" id="hubStructureToggle" hidden>3 · 查看项目结构与执行模块 ＋</button>
+    <div class="hub-structure" id="hubStructure" hidden></div>
+    <button type="button" class="hub-toggle" id="hubSopToggle" hidden>4 · 查看具体项目执行清单 ＋</button>
+    <div class="hub-sop" id="hubSop" hidden></div>
+  </div>
+</div>
+
+
+<details class="global-map-panel" id="globalMap" open>
+  <summary><b>全域经营总图</b><span>官网、吱了、元衡、说唐、蔚然伙伴、映川、项目池、私域、财务共用一条经营链，学习与复制贯穿其中</span></summary>
+  <div class="global-map-note"><b>总原则</b> 十个模块共用同一套项目主键、客户主键、证据、权限和财务口径，其中学习与复制是共享机制，不新增一级系统。页面是入口，吱了承接执行，元衡提供智能，项目池负责路由，财务确认结果，私域推动复购，学习结果回到下一轮经营。</div>
+  <div class="global-map-grid">
+    <details class="global-map-card">
+      <summary>官网 <small>品牌与合作入口</small></summary>
+      <div class="global-map-body"><b>进入</b> 公开项目、能力、案例与合作表单。<div class="map-link"><b>回写</b> 线索来源、项目页标识、需求和授权范围进入吱了。</div><div class="map-link"><b>边界</b> 只显示审核后的公开内容，不显示成本、权限和完整执行清单。</div><div class="map-actions"><a href="#integration">查看接口衔接</a></div></div>
+    </details>
+    <details class="global-map-card">
+      <summary>吱了 <small>执行与证据中枢</small></summary>
+      <div class="global-map-body"><b>承接</b> 需求单、任务、执行清单、证据、验收单、月结单和项目损益。<div class="map-link"><b>输出</b> 形成可验收、可结算、可复用的项目执行记录。</div><div class="map-link"><b>门禁</b> 合同、付款、发布、授权、投资和并购进入人工审批。</div><div class="map-actions"><a href="#integration">查看接口衔接</a><a href="#execution">进入执行底座</a></div></div>
+    </details>
+    <details class="global-map-card">
+      <summary>元衡 <small>智能与工具中枢</small></summary>
+      <div class="global-map-body"><b>读取</b> 项目、客户、内容、供应链、财务和学习数据。<div class="map-link"><b>输出</b> 路由、分析、提醒、脚本、报价、排期、复盘和工具建议。</div><div class="map-link"><b>原则</b> 内部先跑通，工具再产品化，关键动作保留人工门禁。</div><div class="map-actions"><button type="button" class="hub-entry-jump" data-entry="人工智能与工具" data-project="元衡">进入元衡工具项目</button></div></div>
+    </details>
+    <details class="global-map-card">
+      <summary>说唐·在地 <small>城市与体验交易入口</small></summary>
+      <div class="global-map-body"><b>承接</b> 城市、空间、活动、商品、预约、会员和企业端合作。<div class="map-link"><b>回写</b> 到店、报名、订单、支付、反馈和私域关系进入统一对象。</div><div class="map-link"><b>边界</b> 负责用户体验与交易，不承担集团控制和人工智能治理。</div><div class="map-actions"><button type="button" class="hub-entry-jump" data-entry="文化产业项目" data-project="说唐·在地">进入说唐项目</button></div></div>
+    </details>
+    <details class="global-map-card">
+      <summary>蔚然伙伴 <small>合作资源协同入口</small></summary>
+      <div class="global-map-body"><b>沉淀</b> 商户、工厂、达人、达人机构、品牌、渠道、供应商和投资伙伴。<div class="map-link"><b>协同</b> 伙伴能力、报价、合作形态、履约和结算进入项目卡。</div><div class="map-link"><b>边界</b> 合作意向经过审核，正式关系以协议和证据为准。</div><div class="map-actions"><button type="button" class="hub-entry-jump" data-entry="人工智能与工具" data-project="蔚然伙伴">进入伙伴项目</button></div></div>
+    </details>
+    <details class="global-map-card">
+      <summary>映川 <small>项目展示与转化入口</small></summary>
+      <div class="global-map-body"><b>展示</b> 项目故事、项目进展、合作成果和可复制案例。<div class="map-link"><b>转化</b> 把兴趣转成咨询、预约、采购、渠道或伙伴需求。</div><div class="map-link"><b>回写</b> 公开案例只消费已审核的项目和证据投影。</div><div class="map-actions"><a href="#pool">查看项目池</a></div></div>
+    </details>
+    <details class="global-map-card">
+      <summary>项目池 <small>项目路由与经营判断</small></summary>
+      <div class="global-map-body"><b>管理</b> 正式项目、候选项目、产品工具、联合经营和全球市场项目。<div class="map-link"><b>下钻</b> 每个项目进入一张项目卡，再展开结构、模块和专属执行清单。</div><div class="map-link"><b>判断</b> 保留、合并、加大投入、拓宽联营、砍掉或暂停。</div><div class="map-actions"><a href="#projectRegistry">进入项目执行区</a></div></div>
+    </details>
+    <details class="global-map-card">
+      <summary>私域 <small>客户与关系资产</small></summary>
+      <div class="global-map-body"><b>归属</b> 归商业运营与渠道能力，横向服务六大能力。<div class="map-link"><b>循环</b> 公域、到店、渠道、内容和活动进入客户标签、成交、复购和转介绍。</div><div class="map-link"><b>边界</b> 客户授权、可见范围和项目归因分开记录。</div><div class="map-actions"><button type="button" class="hub-entry-jump" data-entry="渠道与门店" data-project="私域客户循环">进入私域项目</button></div></div>
+    </details>
+    <details class="global-map-card">
+      <summary>财务 <small>经营真账与结算</small></summary>
+      <div class="global-map-body"><b>核算</b> 集团、能力、项目、小单元、渠道和伙伴贡献。<div class="map-link"><b>结算</b> 验收单、月结单、收付款、分佣、应收和现金流统一回写。</div><div class="map-link"><b>分账</b> 经营账、结算账和投资账分开，收入只确认一次。</div><div class="map-actions"><a href="#touchpoints">查看财务触点</a></div></div>
+    </details>
+    <details class="global-map-card">
+      <summary>学习与复制 <small>共享机制，不占一级系统</small></summary>
+      <div class="global-map-body"><b>输入</b> 项目证据、经营复盘、客户反馈和工具结果。<div class="map-link"><b>输出</b> 知识卡、模板、培训、工具需求和复制条件。</div><div class="map-link"><b>验收</b> 下一项目实际复用并产生可核验结果，再进入官网案例和能力目录。</div><div class="map-actions"><a href="#execution">查看执行底座</a></div></div>
+    </details>
+  </div>
+  <div class="global-map-flow" aria-label="全链路经营流"><span class="node">官网 / 说唐 / 映川 / 蔚然伙伴</span><span class="arrow">→</span><span class="node">吱了收集需求单</span><span class="arrow">→</span><span class="node">项目池路由</span><span class="arrow">→</span><span class="node">元衡辅助执行</span><span class="arrow">→</span><span class="node">吱了证据与验收单</span><span class="arrow">→</span><span class="node">财务确认项目损益</span><span class="arrow">→</span><span class="node">私域复购</span><span class="arrow">→</span><span class="node">学习与复制</span></div>
+  <div class="global-map-touchpoints"><b>经营触点</b><span>达人直播</span><span>自播 / 关键达人 / 普通达人</span><span>探店与矩阵种草</span><span>本地推与景区导流</span><span>门店与小程序</span><span>渠道供货与海外采购</span><span>国内→国内</span><span>国内→国外</span><span>国外→国外</span><span>国外→国内</span><span>私域复购与转介绍</span></div>
+  <div class="global-map-base"><b>共享底座</b> 统一对象编号 · 事件适配器 · 权限与同意 · 证据等级 · 版本管理 · 审计日志 · 系统层预留备份与回滚。以上内容属于共用底座，不额外增加新的一级系统。</div>
+</details>
+
+<section class="integration-panel" id="integration">
+  <div class="integration-head"><b>系统接口衔接</b><span>官网、说唐、吱了共用项目主键，其他模块按全域总图回写</span></div>
+  <div class="integration-grid">
+    <div class="integration-card"><b>官网 · 对外入口</b><span>展示三大方向、六大能力、六个文化项目、案例和合作入口，承接咨询、预约、采购和伙伴申请。</span><em>公开内容：能力、项目、案例、入口</em></div>
+    <div class="integration-card"><b>经营架构 · 路由与判断</b><span>统一层级、项目池、合作形态、主能力、负责人、经营决策和公开边界，点击项目进入经营卡。</span><em>管理内容：项目卡、边界、决策、状态</em></div>
+    <div class="integration-card"><b>吱了 · 执行与证据</b><span>接收官网线索，生成需求单、任务包、验收单、月结单和知识卡，负责派单、门禁、项目损益和回写。</span><em>执行内容：任务、证据、验收、结算、复用</em></div>
+  </div>
+  <div class="integration-flow"><b>统一链路</b> 官网表单/咨询 → 吱了线索卡 → 经营架构匹配入口与项目 → 吱了项目卡与执行清单 → 任务执行与证据 → 验收/月结/项目损益 → 审核后回写官网案例</div>
+  <div class="integration-keys"><span><b>统一项目主键</b> 项目主键</span><span><b>需求主键</b> 需求主键</span><span><b>验收主键</b> 验收主键</span><span><b>结算主键</b> 结算主键</span><span><b>版本号</b></span></div>
+  <div class="interface-mini"><div><b>模块</b><b>触发与输入</b><b>输出与回写</b><b>失败补偿</b></div><div><span>官网 / 说唐 / 映川</span><span>咨询、预约、订单、伙伴申请</span><span>线索卡、来源、项目页标识</span><span>人工补录并保留来源</span></div><div><span>蔚然伙伴</span><span>伙伴能力、报价、合作形态</span><span>伙伴卡、项目匹配、履约记录</span><span>待核伙伴不进入正式派单</span></div><div><span>元衡</span><span>项目、客户、内容、财务数据</span><span>路由、排期、工具结果、复盘建议</span><span>工具异常回人工流程</span></div><div><span>吱了 / 财务</span><span>任务、证据、验收、收付款</span><span>验收单、月结单、项目损益、知识卡</span><span>缺证据不放行，收入只确认一次</span></div><div><span>学习与复制</span><span>项目证据、复盘和客户反馈</span><span>知识卡、模板、培训和工具需求</span><span>资料缺失留内部并退回补件</span></div></div>
+</section>
+
+<section class="touchpoint-panel" id="touchpoints">
+  <div class="touchpoint-head"><b>经营触点闭环</b><span>每个触点都回答来源、承接、能力、交付、验收、回款、复购和回写</span></div>
+  <div class="touchpoint-grid">
+    <div class="touchpoint-row"><b>1 · 外部流量</b><span>官网、公众号、视频号、抖音、小红书、景区、酒店、商户、达人、采购商、伙伴</span><em>进入官网表单或小程序，保留来源、项目页标识和活动标识</em></div>
+    <div class="touchpoint-row"><b>2 · 线索承接</b><span>客服、渠道岗、私域岗</span><em>建客户卡，补需求、预算、时限、决策人和下一步</em></div>
+    <div class="touchpoint-row"><b>3 · 经营路由</b><span>总经办和项目负责人</span><em>匹配入口、项目池、合作形态、主能力、负责人和预算</em></div>
+    <div class="touchpoint-row"><b>4 · 项目执行</b><span>六大能力和合作伙伴</span><em>按项目专属执行清单拆任务，留存过程证据，监督线在合同、付款、发布和重大风险节点放行</em></div>
+    <div class="touchpoint-row"><b>5 · 交付结算</b><span>验收人、客户代表、财务</span><em>形成验收单、月结单、项目损益和应收账龄，收入只进一张主损益表</em></div>
+    <div class="touchpoint-row"><b>6 · 客户循环</b><span>私域客户循环</span><em>按来源、需求、金额、阶段和兴趣分层，推动复购、补货、转介绍和新订单</em></div>
+    <div class="touchpoint-row"><b>7 · 经营判断</b><span>总经办和项目负责人</span><em>依据毛利、现金、证据、复购和协同结果，保留、合并、加码、拓宽联营、砍掉或暂停</em></div>
+    <div class="touchpoint-row"><b>8 · 资产沉淀</b><span>吱了管理员和官网内容岗</span><em>项目变成案例、模板、报价基准、团队能力和工具需求，审核通过后回官网再获客</em></div>
+  </div>
+</section>
+
+<div class="ninety" aria-label="九十天执行节奏">
+      <div class="ninety-card"><b>前30天 · 统一底座</b>统一字段、私域入口、项目小单元卡和周回写。</div>
+      <div class="ninety-card"><b>31—60天 · 三线试跑</b>三条主线各跑一组真实项目，验证成交、交付和复购。</div>
+      <div class="ninety-card"><b>61—90天 · 稳定放量</b>把稳定流程封装成工具，进入复制、招商和对外产品化。</div>
+    </div>
+
+    <div class="reverse-grid" aria-label="三条反查链">
+      <div class="reverse-card"><b>从需求追结果</b>需求单 → 项目 → 项目小单元 → 交付 → 产物 / 证据 → 验收单 → 月结单 → 经营损益</div>
+      <div class="reverse-card"><b>从经营追来源</b>经营损益 → 项目 / 订单 → 需求单 → 负责人 → 交付与回款</div>
+      <div class="reverse-card"><b>从证据追放行</b>证据 → 验收单 → 责任人 / 项目 → 主体、授权、财务数字、证据权限</div>
+    </div>
+    <div class="permission-strip"><b>权限与门禁</b>查看 / 编辑 / 管理 · 发布、付款、承诺经监督线放行</div>
+
+    <div class="legend">
+      <span><i class="sw"></i>实线 = 考核 / 监督 / 放行权</span>
+      <span><i class="sw dash"></i>虚线带 = 机制（不占层级）</span>
+      <span><i class="sw red"></i>监督线（直报股东层，含门禁）</span>
+      <span><i class="sw th"></i>紫色圆角 = 横向主题标签（不考核）</span>
+    </div>
+    <div class="foot">
+      <b>图注：</b>三条主线 · 六大能力 · 一处门禁 · 项目小单元 · 私域客户循环 · 九十天节奏 · 钻汇沙湾联合经营
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  const input=document.getElementById('globalSearch'), button=document.getElementById('searchBtn'), hint=document.getElementById('searchHint');
+  if(!input||!button)return;
+  function locate(){
+    document.querySelectorAll('.hit').forEach(x=>x.classList.remove('hit'));
+    const q=input.value.trim().toLowerCase();
+    if(!q){hint.textContent='请输入项目、负责人、能力、交付或证据关键词';return}
+    const terms=q.split(/\s+/).filter(Boolean);
+    const candidates=[...document.querySelectorAll('.layer,.pool,.platform-rel,.plat,.chip,.pool-card,.unit,.unit-fields,.reverse-card,.permission-strip,.box,.band,.execution-hub,.global-map-card,.integration-card,.touchpoint-row,.project-card,.project-hub,.hub-entry,.hub-project,.hub-basic,.hub-structure,.hub-sop')];
+    const found=candidates.find(el=>terms.every(t=>(el.textContent||'').toLowerCase().includes(t)));
+    if(found){const detail=found.closest('details');if(detail)detail.open=true;found.classList.add('hit');found.scrollIntoView({behavior:'smooth',block:'center'});hint.textContent='已定位，可继续查看该层的负责人、交付和证据链'}
+    else hint.textContent='当前页面没有匹配项，可换项目名、能力名或编号搜索';
+  }
+  button.addEventListener('click',locate); input.addEventListener('keydown',e=>{if(e.key==='Enter')locate()});
+})();
+</script><script id="execution-hub-script">
+(function(){
+const baseProjects=[{"name": "鹿野瓦屋", "entry": "文化产业项目", "form": "联营", "pool": "正式项目", "arch": "蔚然运营单元 + 鹿野场地与在地伙伴", "primary": "商业运营与渠道", "support": "品牌管理、知识产权开发与授权、供应链与交付", "focus": "雅集、团客、住宿、内容拍摄与私域复购", "customer": "团客、会员、品牌方、内容团队", "deliverable": "可预约的住宿、雅集、课程、活动和内容场景", "decision": "保留并做成可复制的在地运营样板", "modules": ["项目负责人", "场地与房态", "活动与内容", "渠道与私域", "供应链与履约", "财务与结算"], "projectId": "PRJ-LY-001", "owner": "蔚然运营负责人", "stage": "在地样板试跑", "budget": "按场次与房态审批", "cycle": "首轮30天", "metrics": "入住/预约、活动到场、客单、复购率、项目毛利", "risk": "房态不实、活动取消、现场交付和结算偏差", "publicSlug": "luyewawu", "publicModule": "在地文化空间与团客体验", "publicCTA": "预约活动 / 团客合作", "yzlId": "PRJ-LY-001"}, {"name": "沙湾钻汇", "entry": "文化产业项目", "form": "合资联营", "pool": "联合经营", "arch": "蔚然负责运营、渠道、项目执行与回写；钻汇负责园区、商户、工厂、国外市场资源与现场协同", "primary": "商业运营与渠道", "support": "供应链与交付、品牌管理、知识产权开发与授权、产业投资与孵化", "focus": "园区流量、喜马拉雅文化珠宝、达人矩阵、渠道供货、海外订单与门店复制", "customer": "园区客流、达人与达人机构、采购商、品牌方、海外买手", "deliverable": "选品、直播、订货、门店、供应链、活动和授权项目", "decision": "保留，跑通即按订单、渠道和园区资源加速放量", "modules": ["项目负责人", "货盘与采购", "达人与公域", "园区与门店", "渠道与海外", "私域与复购", "财务与结算"], "projectId": "PRJ-SW-ZH-001", "owner": "蔚然合资运营负责人", "stage": "融合起盘与加速放量", "budget": "按订单、场次和渠道额度审批", "cycle": "首轮90天", "metrics": "客流、成交、订货、达人场次、商户工厂回款、项目毛利", "risk": "货权授权、库存押金、场次取消、账期和不重复记账", "publicSlug": "shawan-zh", "publicModule": "园区珠宝、文化产业与全球采购", "publicCTA": "入园合作 / 渠道订货 / 海外采购", "yzlId": "PRJ-SW-ZH-001"}, {"name": "番禺宾馆", "entry": "文化产业项目", "form": "联营", "pool": "正式项目", "arch": "蔚然运营单元 + 番禺宾馆场地与酒店团队", "primary": "商业运营与渠道", "support": "品牌管理、知识产权开发与授权、供应链与交付", "focus": "酒店客群、文化体验、会议团客、餐饮联动与在地消费", "customer": "住店客人、会议团客、景区游客、企业客户", "deliverable": "文化体验包、团客套餐、活动场次、商户联动和复购客户", "decision": "保留，先用酒店客流验证产品，再复制到同类场地", "modules": ["项目负责人", "酒店与场地", "体验产品", "团客渠道", "私域与复购", "履约与结算"], "projectId": "PRJ-PYG-001", "owner": "蔚然酒店项目负责人", "stage": "酒店客流产品试跑", "budget": "按场次、套餐与渠道审批", "cycle": "首轮30天", "metrics": "住店客流、套餐成交、核销率、客单、复购和项目毛利", "risk": "房态、场地、餐饮联动、服务投诉和退款", "publicSlug": "panyu-hotel", "publicModule": "酒店文化体验与团客运营", "publicCTA": "体验预约 / 团客合作", "yzlId": "PRJ-PYG-001"}, {"name": "东方博物馆", "entry": "文化产业项目", "form": "联营", "pool": "正式项目", "arch": "蔚然运营单元 + 东方博物馆、馆藏与番禺制造伙伴", "primary": "知识产权开发与授权", "support": "品牌管理、商业运营与渠道、供应链与交付", "focus": "馆藏内容、非遗文创、展览活动、品牌授权与国内外复制", "customer": "博物馆客群、学校、文旅渠道、品牌采购方、海外买手", "deliverable": "展览、课程、文创产品、知识产权授权和渠道采购包", "decision": "保留，先做可核验馆藏和首批产品，再做多城市复制", "modules": ["项目负责人", "馆藏与版权", "策展与活动", "文创开发", "渠道与采购", "验收与结算"], "projectId": "PRJ-DFM-001", "owner": "蔚然博物馆项目负责人", "stage": "馆藏核验与首批产品", "budget": "按展览、打样和授权审批", "cycle": "首轮60天", "metrics": "可核验馆藏、展览到场、文创成交、授权订单和项目毛利", "risk": "馆藏权属、版权边界、样品质量、展览安全和交付", "publicSlug": "dongfang-museum", "publicModule": "馆藏内容、展览与文创授权", "publicCTA": "展览合作 / 品牌采购 / 知识产权授权", "yzlId": "PRJ-DFM-001"}, {"name": "人工智能漫剧", "entry": "文化产业项目", "form": "阿米巴", "pool": "正式项目", "arch": "蔚然内容单元 + 编剧、制作、技术与发行伙伴", "primary": "知识产权开发与授权", "support": "人工智能与数智化、品牌管理、商业运营与渠道", "focus": "儒释道、喜马拉雅文化与文化知识产权的漫剧、短视频、衍生品和版权授权", "customer": "平台、品牌方、文旅项目、教育机构、衍生品渠道", "deliverable": "剧本、分镜、样片、连载内容、衍生品和版权授权包", "decision": "保留，样片验证后按内容、品牌和授权订单扩大产能", "modules": ["项目负责人", "版权与授权", "编剧与分镜", "人工智能制作工具", "发行与渠道", "授权与结算"], "projectId": "PRJ-AIMJ-001", "owner": "蔚然内容项目负责人", "stage": "样片验证与订单转化", "budget": "按样片、单集和授权审批", "cycle": "首轮45天", "metrics": "版权清晰度、样片完成、播放/询价、授权订单和项目毛利", "risk": "知识产权权属、内容审查、生成质量、人工复核和发行回款", "publicSlug": "ai-manju", "publicModule": "文化知识产权漫剧与衍生授权", "publicCTA": "内容合作 / 品牌联名 / 版权授权", "yzlId": "PRJ-AIMJ-001"}, {"name": "说唐·在地", "entry": "文化产业项目", "form": "直营", "pool": "正式项目", "arch": "说唐产品组 + 在地场地、非遗老师、团客与供应链伙伴", "primary": "商业运营与渠道", "support": "品牌管理、知识产权开发与授权、供应链与交付、人工智能与数智化", "focus": "城市文化体验、空间活动、商品预约、团客合作与私域复购", "customer": "在地游客、团客、民宿/场地、非遗老师、商户与采购方", "deliverable": "预约、活动、团客、商品、会员、企业端合作与复购订单", "decision": "保留，先做在地交易样板，再复制城市与合作节点", "modules": ["项目负责人", "页面与内容", "客户入口", "团客渠道", "渠道与私域", "履约与结算", "回写复用"], "projectId": "PRJ-ST-001", "owner": "说唐运营负责人", "stage": "在地交易入口试跑", "budget": "按产品、场次和渠道审批", "cycle": "首轮60天", "metrics": "预约、到店、订单、团客、复购和项目毛利", "risk": "场地、授权、预约、履约、退款和数据回写", "publicSlug": "shuotang-zd", "publicModule": "城市文化体验与企业端合作", "publicCTA": "预约体验 / 团客合作 / 商户入驻", "yzlId": "PRJ-ST-001"}, {"name": "吱了", "entry": "人工智能与工具", "form": "直营", "pool": "产品与工具", "arch": "蔚然人工智能产品组 + 集团知识资产", "primary": "人工智能与数智化", "support": "商业运营与渠道、品牌管理", "focus": "知识沉淀、任务派单、证据回写与项目复用", "customer": "集团内部项目与合作伙伴", "deliverable": "任务包、回写记录、知识卡和可复用流程", "decision": "直营保留，先服务内部，再按成熟模块对外产品化", "modules": ["产品负责人", "知识库", "任务分发", "证据回写", "权限与运维"], "projectId": "PRJ-ZL-001", "owner": "吱了产品负责人", "stage": "内部执行底座", "budget": "按产品迭代审批", "cycle": "按版本", "metrics": "任务闭环率、证据完整率、回写及时率、复用率", "risk": "权限、数据缺失、接口和回写中断", "publicSlug": "zhile", "publicModule": "项目执行与知识回写", "publicCTA": "内部协同入口", "yzlId": "PRJ-ZL-001"}, {"name": "蔚然伙伴", "entry": "人工智能与工具", "form": "直营", "pool": "产品与工具", "arch": "蔚然伙伴产品组 + 合作网络", "primary": "人工智能与数智化", "support": "商业运营与渠道、产业投资与孵化", "focus": "伙伴入驻、项目匹配、任务协作与结算", "customer": "项目方、供应商、渠道商、服务团队", "deliverable": "伙伴档案、匹配记录、任务单、验收单和结算单", "decision": "直营保留，先跑通内部伙伴协同", "modules": ["伙伴运营", "项目匹配", "任务协同", "验收结算", "数据回写"], "projectId": "PRJ-YHPT-001", "owner": "伙伴运营负责人", "stage": "伙伴协同试跑", "budget": "按项目协同审批", "cycle": "首轮30天", "metrics": "伙伴匹配率、任务完成率、验收率、结算周期", "risk": "伙伴资质、报价、交付质量和结算", "publicSlug": "partner", "publicModule": "伙伴协同与项目匹配", "publicCTA": "伙伴合作入口", "yzlId": "PRJ-YHPT-001"}, {"name": "元衡", "entry": "人工智能与工具", "form": "直营", "pool": "产品与工具", "arch": "元衡产品组 + 集团业务线", "primary": "人工智能与数智化", "support": "供应链与交付、商业运营与渠道", "focus": "报价、排期、内容、私域、门店和经营数据工具；工具与适配底座包括自动化运行、智能协作、元衡网络、知境与观澜、仿真与复盘", "customer": "内部项目与同类经营团队", "deliverable": "工具模块、报表、自动化任务和经营看板", "decision": "优先优化比人更省成本的工具模块", "modules": ["产品负责人", "数据模型", "业务工具", "工具与适配底座", "自动化交付", "产品化"], "projectId": "PRJ-YH-001", "owner": "元衡产品负责人", "stage": "内部工具优先", "budget": "按工具模块审批", "cycle": "按版本", "metrics": "节省工时、错误率、使用率、复用率和产品化收入", "risk": "需求漂移、开发延期和数据口径", "publicSlug": "yuanheng", "publicModule": "经营工具与自动化", "publicCTA": "工具合作入口", "yzlId": "PRJ-YH-001"}, {"name": "映川", "entry": "人工智能与工具", "form": "直营", "pool": "产品与工具", "arch": "映川产品组 + 文化与项目内容", "primary": "人工智能与数智化", "support": "知识产权开发与授权、品牌管理", "focus": "内容展示、项目呈现和客户转化", "customer": "文化项目、品牌方、渠道商和客户", "deliverable": "项目页面、内容组件、咨询入口和转化数据", "decision": "保留，和吱了、蔚然伙伴打通项目入口", "modules": ["产品负责人", "页面与内容", "客户入口", "数据分析", "回写复用"], "projectId": "PRJ-YC-001", "owner": "映川产品负责人", "stage": "项目呈现与转化", "budget": "按页面和内容模块审批", "cycle": "按版本", "metrics": "页面转化、咨询、预约、来源和复购", "risk": "内容失真、跳转中断和数据不回写", "publicSlug": "yingchuan", "publicModule": "项目展示与客户转化", "publicCTA": "项目展示入口", "yzlId": "PRJ-YC-001"}, {"name": "供应链", "entry": "供应链与品牌", "form": "联营", "pool": "联合经营", "arch": "蔚然供应链单元 + 商户、工厂与采购方", "primary": "供应链与交付", "support": "商业运营与渠道、品牌管理", "focus": "选品、打样、质检、仓配、履约和对账", "customer": "项目方、门店、达人、采购商和海外渠道", "deliverable": "货盘、报价单、样品、质检单、发货单和结算单", "decision": "保留，优先稳定复购货盘和可复制工厂", "modules": ["选品采购", "工厂管理", "质检验收", "仓配履约", "结算对账"], "projectId": "PRJ-010", "owner": "待指定项目负责人", "stage": "候选/待核", "budget": "按审批预算", "cycle": "按项目排期", "metrics": "成交、交付、回款、复购和项目毛利", "risk": "授权、成本、交付、验收和回款", "publicSlug": "project-010", "publicModule": "按项目卡审核后公开", "publicCTA": "合作咨询", "yzlId": "PRJ-010"}, {"name": "品牌代运营", "entry": "供应链与品牌", "form": "阿米巴", "pool": "正式项目", "arch": "蔚然品牌单元 + 商户品牌方", "primary": "品牌管理", "support": "知识产权开发与授权、商业运营与渠道、人工智能与数智化", "focus": "品牌定位、内容、渠道、私域和月度经营", "customer": "园区商户、工厂品牌和合作项目", "deliverable": "品牌诊断、视觉规范、内容计划、渠道排期和月结报告", "decision": "按复购和毛利决定加大投入或合并", "modules": ["品牌负责人", "定位与视觉", "内容排期", "渠道运营", "月结复盘"], "projectId": "PRJ-011", "owner": "待指定项目负责人", "stage": "候选/待核", "budget": "按审批预算", "cycle": "按项目排期", "metrics": "成交、交付、回款、复购和项目毛利", "risk": "授权、成本、交付、验收和回款", "publicSlug": "project-011", "publicModule": "按项目卡审核后公开", "publicCTA": "合作咨询", "yzlId": "PRJ-011"}, {"name": "集采与分销", "entry": "供应链与品牌", "form": "联营", "pool": "联合经营", "arch": "蔚然渠道单元 + 国内外采购商与分销商", "primary": "商业运营与渠道", "support": "供应链与交付、品牌管理", "focus": "企业采购、礼赠、渠道供货、分销与复购", "customer": "企业采购方、渠道商、连锁门店和海外买手", "deliverable": "采购需求、货盘匹配、报价、交付和回款", "decision": "保留，订单稳定后拓宽国内外渠道", "modules": ["采购开发", "货盘匹配", "报价签约", "交付结算", "复购维护"], "projectId": "PRJ-012", "owner": "待指定项目负责人", "stage": "候选/待核", "budget": "按审批预算", "cycle": "按项目排期", "metrics": "成交、交付、回款、复购和项目毛利", "risk": "授权、成本、交付、验收和回款", "publicSlug": "project-012", "publicModule": "按项目卡审核后公开", "publicCTA": "合作咨询", "yzlId": "PRJ-012"}, {"name": "礼赠定制", "entry": "供应链与品牌", "form": "联营", "pool": "联合经营", "arch": "蔚然供应链单元 + 企业采购方与工厂", "primary": "供应链与交付", "support": "品牌管理、商业运营与渠道", "focus": "企业礼赠、文化礼品、样品打样和批量交付", "customer": "企业、酒店、景区、博物馆和活动主办方", "deliverable": "需求单、样品、报价、批量交付和验收单", "decision": "保留，和集采与分销共用货盘", "modules": ["需求受理", "设计打样", "报价采购", "批量交付", "验收结算"], "projectId": "PRJ-013", "owner": "待指定项目负责人", "stage": "候选/待核", "budget": "按审批预算", "cycle": "按项目排期", "metrics": "成交、交付、回款、复购和项目毛利", "risk": "授权、成本、交付、验收和回款", "publicSlug": "project-013", "publicModule": "按项目卡审核后公开", "publicCTA": "合作咨询", "yzlId": "PRJ-013"}, {"name": "达人直播", "entry": "渠道与门店", "form": "联营", "pool": "联合经营", "arch": "蔚然运营单元 + 达人、达人机构与商户", "primary": "商业运营与渠道", "support": "供应链与交付、品牌管理、人工智能与数智化", "focus": "达播、自播、关键达人、普通达人、探店、直播切片、矩阵分发与娱播", "customer": "达人、达人机构、商户、品牌方和采购商", "deliverable": "选品表、排期表、直播场次、订单、回款和复播计划", "decision": "按单场贡献和复购扩大场次，成熟达人机构可转投资", "modules": ["达人开发", "选品排期", "直播执行", "订单回款", "复播复购"], "projectId": "PRJ-014", "owner": "待指定项目负责人", "stage": "候选/待核", "budget": "按审批预算", "cycle": "按项目排期", "metrics": "成交、交付、回款、复购和项目毛利", "risk": "授权、成本、交付、验收和回款", "publicSlug": "project-014", "publicModule": "按项目卡审核后公开", "publicCTA": "合作咨询", "yzlId": "PRJ-014"}, {"name": "私域客户循环", "entry": "渠道与门店", "form": "直营", "pool": "正式项目", "arch": "蔚然商业运营单元 + 吱了/元衡工具 + 各项目负责人", "primary": "商业运营与渠道", "support": "人工智能与数智化、品牌管理", "focus": "公域获客、加企微/小程序、标签分层、复购和转介绍", "customer": "所有项目客户、到店客、渠道商、采购商和伙伴", "deliverable": "客户档案、标签、跟进记录、需求单、复购单和转介绍记录", "decision": "作为所有项目必备模块，不单独重复核算收入", "modules": ["引流入口", "客户承接", "标签分层", "跟进成交", "复购转介绍"], "projectId": "PRJ-015", "owner": "待指定项目负责人", "stage": "候选/待核", "budget": "按审批预算", "cycle": "按项目排期", "metrics": "成交、交付、回款、复购和项目毛利", "risk": "授权、成本、交付、验收和回款", "publicSlug": "project-015", "publicModule": "按项目卡审核后公开", "publicCTA": "合作咨询", "yzlId": "PRJ-015"}, {"name": "门店连锁与本地生活", "entry": "渠道与门店", "form": "联营", "pool": "联合经营", "arch": "蔚然门店单元 + 场地、商户与本地渠道", "primary": "商业运营与渠道", "support": "供应链与交付、品牌管理", "focus": "试店、到店核销、店仓一体、线上组合拳与加盟复制", "customer": "商户、门店、景区、酒店和本地消费者", "deliverable": "门店模型、商品结构、收银系统/客户管理、活动排期和经营月报", "decision": "先复制盈利门店，再开放招商加盟", "modules": ["选址与筹备", "商品与供应链", "获客与核销", "员工与排班", "月结与复制"], "projectId": "PRJ-016", "owner": "待指定项目负责人", "stage": "候选/待核", "budget": "按审批预算", "cycle": "按项目排期", "metrics": "成交、交付、回款、复购和项目毛利", "risk": "授权、成本、交付、验收和回款", "publicSlug": "project-016", "publicModule": "按项目卡审核后公开", "publicCTA": "合作咨询", "yzlId": "PRJ-016"}, {"name": "跨境电商", "entry": "渠道与门店", "form": "联营", "pool": "联合经营", "arch": "蔚然海外单元 + 国内货盘与海外渠道", "primary": "商业运营与渠道", "support": "供应链与交付、品牌管理", "focus": "市场验证、合规选品、海外订单与复购", "customer": "海外买手、当地渠道、跨境平台和品牌方", "deliverable": "市场清单、合规文件、报价、订单、物流和回款", "decision": "先做有订单的市场，再复制国家和渠道", "modules": ["市场核验", "合规选品", "报价签约", "物流履约", "售后复购"], "projectId": "PRJ-017", "owner": "待指定项目负责人", "stage": "候选/待核", "budget": "按审批预算", "cycle": "按项目排期", "metrics": "成交、交付、回款、复购和项目毛利", "risk": "授权、成本、交付、验收和回款", "publicSlug": "project-017", "publicModule": "按项目卡审核后公开", "publicCTA": "合作咨询", "yzlId": "PRJ-017"}, {"name": "海外订单", "entry": "产业合作与全球市场", "form": "联营", "pool": "联合经营", "arch": "蔚然海外单元 + 钻汇海外市场与外部买手", "primary": "商业运营与渠道", "support": "供应链与交付、品牌管理、产业投资与孵化", "focus": "国外采购、海外渠道、品牌订单和国内供应链交付", "customer": "海外买手、品牌代表、渠道商与项目方", "deliverable": "需求单、样品、报价、合同、交付与回款", "decision": "按真实订单组织资源，不先铺无订单库存", "modules": ["买手开发", "需求确认", "样品与报价", "交付结算", "长期合作"], "projectId": "PRJ-018", "owner": "待指定项目负责人", "stage": "候选/待核", "budget": "按审批预算", "cycle": "按项目排期", "metrics": "成交、交付、回款、复购和项目毛利", "risk": "授权、成本、交付、验收和回款", "publicSlug": "project-018", "publicModule": "按项目卡审核后公开", "publicCTA": "合作咨询", "yzlId": "PRJ-018"}, {"name": "品牌采购", "entry": "产业合作与全球市场", "form": "联营", "pool": "联合经营", "arch": "蔚然品牌单元 + 国内外品牌方与采购团队", "primary": "品牌管理", "support": "供应链与交付、商业运营与渠道", "focus": "品牌采购、联名、授权、供应链和渠道落地", "customer": "品牌方、采购中心、连锁渠道与文旅机构", "deliverable": "采购清单、品牌方案、样品、合同和交付报告", "decision": "按品牌订单与渠道规模决定扩大合作", "modules": ["品牌筛选", "采购需求", "样品与授权", "批量交付", "复购扩展"], "projectId": "PRJ-019", "owner": "待指定项目负责人", "stage": "候选/待核", "budget": "按审批预算", "cycle": "按项目排期", "metrics": "成交、交付、回款、复购和项目毛利", "risk": "授权、成本、交付、验收和回款", "publicSlug": "project-019", "publicModule": "按项目卡审核后公开", "publicCTA": "合作咨询", "yzlId": "PRJ-019"}, {"name": "投资孵化", "entry": "产业合作与全球市场", "form": "投资", "pool": "候选 / 待核", "arch": "蔚然投资单元 + 优质团队、项目方与外部资金", "primary": "产业投资与孵化", "support": "商业运营与渠道、供应链与交付、人工智能与数智化", "focus": "阿米巴小步试跑、达人机构、艺术家与品牌团队储备、项目投资与投后协同", "customer": "优质团队、项目方、供应链与渠道伙伴", "deliverable": "投研卡、试跑预算、合作协议、投后任务和退出判断", "decision": "先小额试跑，达到门槛再加码或并购", "modules": ["项目筛选", "尽调与测算", "试跑投资", "投后协同", "退出复盘"], "projectId": "PRJ-020", "owner": "待指定项目负责人", "stage": "候选/待核", "budget": "按审批预算", "cycle": "按项目排期", "metrics": "成交、交付、回款、复购和项目毛利", "risk": "授权、成本、交付、验收和回款", "publicSlug": "project-020", "publicModule": "按项目卡审核后公开", "publicCTA": "合作咨询", "yzlId": "PRJ-020"}, {"name": "收并购", "entry": "产业合作与全球市场", "form": "并购", "pool": "候选 / 待核", "arch": "蔚然投资单元 + 外部基金与产业伙伴", "primary": "产业投资与孵化", "support": "品牌管理、供应链与交付、商业运营与渠道", "focus": "围绕渠道、供应链、品牌、技术和团队做产业整合", "customer": "标的企业、产业伙伴、基金与并购方", "deliverable": "标的清单、尽调报告、交易方案、整合计划和投后报表", "decision": "只并入能产生订单、能力或资源协同的标的", "modules": ["标的筛选", "尽调评估", "交易谈判", "整合落地", "投后经营"], "projectId": "PRJ-021", "owner": "待指定项目负责人", "stage": "候选/待核", "budget": "按审批预算", "cycle": "按项目排期", "metrics": "成交、交付、回款、复购和项目毛利", "risk": "授权、成本、交付、验收和回款", "publicSlug": "project-021", "publicModule": "按项目卡审核后公开", "publicCTA": "合作咨询", "yzlId": "PRJ-021"}];
+const entryMeta={"文化产业项目": {"desc": "鹿野、沙湾钻汇、番禺宾馆、东方博物馆、人工智能漫剧、说唐·在地", "hint": "文化内容、空间、博物馆、喜马拉雅文化与人工智能内容项目"}, "人工智能与工具": {"desc": "吱了、蔚然伙伴、元衡、映川", "hint": "知识、任务、工具、页面与数据回写"}, "供应链与品牌": {"desc": "供应链、品牌代运营、集采与分销、礼赠定制", "hint": "选品、品牌、采购、交付与复购，项目均有专属执行清单"}, "渠道与门店": {"desc": "达人直播、私域客户循环、门店连锁、跨境电商", "hint": "达人/自播/探店 → 私域 → 门店与渠道复制，项目均有专属执行清单"}, "产业合作与全球市场": {"desc": "海外订单、品牌采购、投资孵化、收并购", "hint": "国内外订单、一二级市场、基金与产业整合"}};
+const commonGates=[["0 项目准入", "入口负责人 + 项目负责人", "官网线索、渠道需求或内部提案，含客户和来源", "判断资格、需求、预算、时限和主线归属，生成准入卡并作继续、补件或暂缓决定", "准入卡、客户分级、继续/补件/暂缓结论", "需求、预算、时限、决策人齐全", "1个工作日；不产生不可逆支出", "信息不足退回补件，连续两次无法补齐转候选", "线索卡→需求单→准入结论"], ["1 负责人和合作形态", "总经办 + 项目负责人 + 合作方", "准入卡、资源边界和合作诉求", "确定唯一负责人、主能力、合作形态、协同方、公开边界和项目主键", "项目经营卡、责任矩阵、项目主键", "一主责、一主能力、一张损益表", "1个工作日；写入预算上限", "股权、授权或主体不清，暂停签约与付款", "项目卡、角色卡、权限卡"], ["2 资源与授权核验", "项目负责人 + 合规/财务/供应链岗", "货盘、版权、场地、人员、资质、报价和合作方资料", "核验来源、权属、数量、有效期、成本、责任和可公开范围", "资源清单、授权清单、风险清单", "关键资源有证据，缺项标待核", "1—3个工作日；只允许核验小额支出", "授权缺失、货权不明或资质不符立即退回", "核验清单、授权证据、风险标签"], ["3 产品包与经营测算", "主能力岗 + 财务 + 项目负责人", "需求、核验结果、客户画像和资源清单", "形成可报价产品包，写清规格、数量、成本、价格、交付、售后、复购和停止条件", "产品包、报价底稿、项目预算、指标表", "成本可测、交付可做、毛利和现金节点可解释", "1—3个工作日；预算、毛利底线、周转上限入卡", "毛利不足或现金风险过高，改方案或暂停", "产品包、预算表、指标卡"], ["4 合同、排期与任务包", "项目负责人 + 法务/合规 + 财务 + 执行小组", "产品包、合作条款、付款和验收条件", "完成合同/订单/授权，拆分任务、责任人、截止日、输入、输出和验收人", "合作文件、任务包、排期表、验收表", "审批编号齐全，主责和验收人明确", "1—2个工作日；未审批不签约、不付款、不发布", "条款无法确认，冻结执行并升级", "合同状态、任务包、验收节点"], ["5 执行与过程留证", "各模块主责 + 项目负责人", "任务包、样品/货品/脚本/场地/人员和排期", "按日或按场次执行，留存照片、视频、订单、物流、沟通和异常证据", "执行日报、过程证据、异常单、实际成本", "执行内容与清单一致，异常当日升级", "按排期每日回写；支出按预算审批", "延期、缺货、投诉或成本超标，暂停下一节点并复盘", "任务进度、证据、异常单、成本"], ["6 验收、结算与项目损益", "验收人 + 客户代表 + 财务 + 项目负责人", "交付物、合同标准、过程证据、采购/物流/收款流水", "逐项验收，处理整改，核对收入、成本、佣金、税费、应收和实收，形成月结", "验收单、整改单、结算单、项目损益表", "客户确认或合同替代验收完成，收入成本有凭据", "交付后3个工作日；按验收和回款释放后续支出", "验收失败或回款异常，暂停复购和放量", "验收单、月结单、项目损益、应收账龄"], ["7 复购、复制与经营判断", "项目负责人 + 总经办 + 主能力岗", "成交、交付、验收、回款、复购、客户反馈和损益", "判断保留、合并、加大投入、拓宽联营、砍掉或暂停，封装复制条件", "经营决策单、复购计划、复制清单或暂停单", "判断有数据、责任有承接、下一步有日期", "每周小复盘、每月正式复盘；加码重新审批", "连续两期无复购或亏损超线，进入暂停/合并评审", "经营决策、复购任务、复制模板"], ["8 归档和官网回写", "项目负责人 + 吱了管理员 + 官网内容岗", "项目卡、证据、验收、结算、复盘和公开授权", "沉淀案例、报价基准、执行清单版本和公开素材，只将审核通过的内容回写官网", "知识卡、执行清单版本、官网案例/服务页更新单", "内部资料完整，公开内容已脱敏并经审核", "复盘后2个工作日；发布按内容审批", "未授权或证据不全只保留内部", "知识卡、版本号、官网发布任务"]];
+const formPlaybooks={"直营": ["目标：蔚然直接承担订单、人员、预算和损益", "决策：总经办按预算和月结放行，项目负责人日常调度", "结算：收入、成本、回款进入项目损益表，岗位工时单列", "退出：连续两期低于毛利底线或无复购，合并、暂停或改为联营"], "阿米巴": ["目标：小团队独立核算，按规则承接项目并承担结果", "决策：设预算上限和里程碑，超过额度回总经办审批", "结算：按订单、验收和毛利结算，团队费用与项目收入分开", "退出：团队不达标、证据缺失或连续无订单，暂停或解散"], "联营": ["目标：双方投入资源，围绕订单和交付按协议合作", "决策：重大事项共识，日常由项目负责人调度", "结算：订单归属、成本、佣金、税费和分成按协议单独核账", "退出：资源不兑现、交付失败或结算争议，暂停新单并按协议处理"], "合资联营": ["目标：先融合业务跑通，再按订单和产业协同加速放量", "决策：治理事项按合资文件，经营事项由运营负责人调度", "结算：合资公司统一口径，双方资源贡献单列，严禁重复计收入", "退出：连续偏离预算、授权或治理边界，启动专项复盘"], "投资": ["目标：小额试跑、里程碑加码，储备团队和产业能力", "决策：投研卡、试跑预算、里程碑和投后任务逐级审批", "结算：投资款、服务费、管理费、收益和退出分开核算", "退出：里程碑不达标、风险上升或协同无效，暂停加码或退出"], "并购": ["目标：并入能带来订单、渠道、供应链、品牌、技术或团队协同的标的", "决策：筛选、尽调、交易、交割、整合、投后分阶段放行", "结算：交易对价、整合成本和并表经营单独核算", "退出：整合后连续两个周期未达协同目标，启动调整或退出"]};
+const specialPlaybooks={"鹿野瓦屋": [["房态与预约", "场地负责人 + 客服", "房态表、预约记录、活动档期和付款凭证", "核对可售房间与场次，建立预约、到场、改期和退款清单", "房态日报、预约表、收款/退款凭证", "房态、人数、金额和状态一致", "每日17:00更新，活动前24小时确认；成本：场地、保洁、材料、讲师、餐饮和客服", "房态冲突或临时取消，先补位或改期，再回写损失", "房态表、预约单、退款单、客服记录"], ["雅集/课程与团客产品", "内容负责人 + 老师/团客负责人", "客户画像、场地容量、师资、材料和时长", "按人数设计套餐、排期、价格、材料和服务标准", "产品页、排期表、物料清单和报价", "客户确认产品，材料和人员齐备", "首场前7天定案，前3天锁定人数；成本：讲师、材料、餐饮、场地和佣金", "人数不足改小场，材料或老师缺失不得开场", "产品包、排期任务、核销数据"], ["现场接待与服务交付", "现场负责人 + 场地团队", "签到表、动线、物料、讲解词和应急联系人", "签到、讲解、体验、拍摄、离场和客诉处理按清单执行", "签到记录、现场照片、客诉和处理记录", "人数、服务节点和客户反馈完成记录", "活动当日全程，结束后24小时复盘；成本：现场人工、服务、耗材、摄影和保险", "安全、投诉或超时立即暂停下一环节并升级", "现场任务、照片、异常单、验收单"], ["私域复购与转介绍", "私域负责人 + 项目负责人", "到场客户、来源、兴趣、消费和反馈标签", "24小时内加客户、分层跟进、发送复购产品和转介绍权益", "客户标签、跟进记录、复购订单和渠道归因", "每个客户有来源、标签和下一步", "到场24小时内首触达，7天内二次跟进；成本：客服、会员权益、内容和渠道激励", "客户未授权或投诉未处理，停止营销并转人工", "客户卡、跟进任务、复购单"]], "沙湾钻汇": [["园区客流与活动引流", "园区运营负责人 + 渠道负责人", "景区/酒店/商户/达人来源、预约、到园和活动排期", "按来源建预约码，安排接待、体验、选品和成交路径，记录到园与转化", "来源表、预约表、到园记录、成交归因", "到园人数、来源和成交能对应", "活动前7天排期，每日更新到园；成本：地推、活动、达人触达、接待物料和场地", "客流不足补渠道，客流超量启动分流和场次调整", "线索卡、预约任务、到园数据、转化表"], ["珠宝及非标货盘", "供应链负责人 + 商户/工厂负责人", "货品、证书、货权、样品、押金、价格和退换条件", "按类目建货盘，核证、打样、定价，标明可借货、需押金和不可售状态", "货盘表、证书/授权、质检单、借货单和价格表", "货权和质量证据齐全，价格和退换写清", "上架前完成，补货前复核；成本：样品、押金、质检、仓储和保险", "证书、货权或质量不清，禁止直播和订货", "货盘卡、质检任务、借货台账、异常单"], ["达人与公域场次", "达人负责人 + 内容/供应链负责人", "达人名单、类目、样品、佣金、场次和脚本", "一组达人按类目排一场，完成选品、脚本、直播、订单和复播判断", "排期表、直播证据、订单、退款、佣金和复播表", "场次、订单和回款可核对，复播有数据依据", "每周排期，单场结束24小时回写；成本：样品、场地、佣金、投流和售后准备", "成交低、退款高或货品异常，暂停复播并换品", "达人任务、场次证据、订单回写、复播决策"], ["渠道供货与海外采购", "渠道负责人 + 买手/采购负责人", "采购需求、规格、数量、预算、市场和交期", "匹配货盘，完成报价、样品、合同、交付、回款和复购计划", "需求单、报价单、样品确认、订单、物流和回款", "规格、数量、价格、交期和验收一致", "需求确认48小时内报价，按订单排期；成本：样品、国际物流、报关/合规和佣金", "无真实订单不压库存，账期异常暂停新发货", "采购需求、报价任务、订单、应收账龄"], ["商户工厂结算", "财务负责人 + 供应链负责人 + 商户/工厂", "订单归属、出货、质检、物流、佣金、退款和收款", "按订单拆分商户、工厂、平台、蔚然和合资口径，月结一次", "出货单、质检单、物流签收、分账表和月结单", "一笔订单只进一张主损益表，分账证据齐全", "每周对账，每月结算；成本：仓配、佣金、售后和资金占用", "订单归属不清或货款未到，冻结分账并升级", "订单主键、分账单、月结单、项目损益"]], "番禺宾馆": [["酒店客流与房态联动", "酒店项目负责人 + 酒店前台/销售", "入住、会议、房态、餐饮和文化体验入口", "把住店、会议和餐饮客流导入体验产品，设置预约和核销规则", "客流清单、套餐链接、预约和核销记录", "客流来源和体验成交可归因", "每日更新，周度复盘；成本：协调、物料、基础服务和渠道触达", "房态、场地或餐饮无法兑现，立即停止售卖并改期", "客流线索、预约单、核销数据"], ["文化体验包与团客套餐", "产品负责人 + 酒店销售 + 内容老师", "客群、时长、人数、场地、师资、材料和价格", "做个人、亲子、团客、会议四类套餐，明确人数、时长、价格和服务", "产品包、报价单、排期表、物料和服务清单", "酒店和客户双方确认套餐及服务边界", "首场前7天确认，前3天锁人数；成本：讲师、材料、餐饮、佣金和场地", "人数或资源不足，改套餐或改期，不超容量交付", "产品包、排期任务、报价和核销"], ["场次预约与现场服务", "现场负责人 + 酒店服务团队", "预约名单、签到、讲解、物料和现场安全要求", "按场次执行签到、引导、体验、拍摄和客诉处理，结束后核对核销", "签到表、现场证据、评价、异常和验收", "人数、服务节点和评价达标", "场次当日执行，24小时内验收；成本：客服、礼宾、服务人工、耗材和摄影", "投诉、安全或服务缺口未处理，不进入复购", "现场任务、照片、验收单、整改单"], ["餐饮住宿商户联动", "酒店销售 + 商户负责人 + 财务", "住宿、餐饮、体验、商户订单和分账规则", "按订单主键归集套餐收入，拆分服务责任和分账，不重复计收入", "联动订单、服务确认、分账表和月结单", "订单归属、服务和分账一致", "每周对账，月末结算；成本：分账、协调、售后和结算服务", "分账争议或服务缺口，先挂账再处理", "订单主键、分账单、月结项目损益"], ["回访复购与团客转介绍", "私域负责人 + 酒店销售", "客户手机号/企微授权、来源、评价和团客联系人", "24小时回访，按个人/企业/团客分层，发送复购和转介绍方案", "客户卡、回访记录、复购订单和转介绍归因", "每个客户有下一步，转介绍可归因", "到店24小时内回访，7天内二次跟进；成本：客服、会员权益、渠道激励和内容", "未授权营销或投诉未闭环，转人工处理", "客户卡、跟进任务、复购单"]], "东方博物馆": [["馆藏资料与权属", "馆方负责人 + 版权负责人", "藏品编号、来源、图片、资料、权属和可使用范围", "逐件登记，区分展示、拍摄、文创、授权和不可使用范围", "馆藏清单、权属证据、授权矩阵和待核项", "无权属证据的内容不得进入产品和官网", "首批项目立项后10个工作日内；成本：资料整理、拍摄、合规核验和档案管理", "权属不明或授权过期，立即下架并冻结开发", "馆藏卡、授权卡、风险单"], ["策展与展览", "策展负责人 + 馆方 + 场地团队", "主题、藏品、观众、空间、动线、预算和档期", "完成策展方案、展陈清单、活动排期、现场安全和验收标准", "策展案、展陈图、排期、预算和验收表", "馆方确认主题和内容，现场安全与动线通过", "首展前30天方案，前7天现场联检；成本：展陈、运输、设计、讲解、安保和活动", "档期、展品或安全不满足，暂停布展并调整", "策展任务、预算、现场验收"], ["文创打样与小批量", "文创负责人 + 设计师 + 工厂", "授权内容、产品方向、样品、成本、数量和渠道", "完成设计、打样、质检、定价和小批量生产，先做可复购商品", "样品、质检、成本表、价格表和首批订单", "授权、质量、成本和交付达标", "样品7—15天，首批按订单排产；成本：设计、打样、模具、质检和首批库存", "样品不合格或成本失控，退回重做或砍掉", "商品编码卡、打样任务、质检单、采购单"], ["品牌采购与知识产权授权", "商务负责人 + 版权负责人 + 财务", "采购需求、品牌资料、授权范围、数量、价格和付款条件", "确认授权边界，完成报价、合同、样品、交付和回款", "采购单、授权合同、样品确认、发货和回款", "授权范围、数量、价格、交期和验收一致", "需求48小时内响应，合同后排产；成本：样品、生产、物流和授权服务", "授权或付款条件不清，暂停交付", "需求单、合同、授权证据、应收账龄"], ["展览复盘与城市复制", "项目负责人 + 馆方 + 渠道负责人", "客流、成交、评价、复购、成本和合作反馈", "形成复盘报告，决定保留、调整、复制或暂停，输出城市复制包", "复盘报告、复制清单、案例素材和官网发布单", "复制条件可量化，公开内容已授权", "展览结束7天内完成；成本：复盘、二次开发和渠道拓展", "数据不完整或无复购，不对外复制", "复盘卡、知识卡、官网发布任务"]], "人工智能漫剧": [["知识产权权属与世界观", "内容负责人 + 版权负责人", "权利文件、人物设定、世界观、禁用边界和目标受众", "建立知识产权权利矩阵和角色圣经，锁定可改编、可衍生和不可使用内容", "权利矩阵、角色圣经、版本号和风险清单", "权利链清楚，角色和世界观通过评审", "样片前5个工作日完成；成本：资料整理、法务核验和授权管理", "权利不清、争议或内容边界不明，停止生成和发布", "知识产权卡、授权证据、风险标签"], ["剧本、分镜与样章", "编剧负责人 + 制片人 + 客户/权利人", "主题、角色圣经、平台规格、时长和受众", "完成大纲、单集剧本、分镜、样章和修改记录", "剧本、分镜、样章、评审意见和版本号", "内容逻辑、时长、人物和版权边界通过", "首轮7—10天，修改按版本排期；成本：编剧、分镜、审稿和版本管理", "评审未通过不进入制作，不带病上线", "剧本任务、版本、评审单"], ["人工智能生成与人工审片", "制作负责人 + 人工智能工具岗 + 人工审片岗", "剧本、分镜、素材、声音、工具和成本上限", "按镜头生成，人工检查人像、口型、字幕、版权、事实和画面连续性", "样片、审片表、修改清单、工具用量和成本", "人工审片完成，缺陷闭环，素材授权可追溯", "按镜头排期，样片48小时内初审；成本：算力、工时、素材、配音和审片", "质量不达标或工具成本超线，换工具/重做/暂停", "生成任务、审片表、版本证据、成本回写"], ["发行与数据复盘", "发行负责人 + 渠道负责人", "平台清单、发布规格、标题、封面、预算和授权", "发布、监测播放/完播/互动/询价，按数据调整内容和投放", "发布记录、数据表、询价线索和复盘结论", "发布无侵权，数据和线索可追踪", "发布后24小时初看，7天复盘；成本：投放、剪辑、运营和平台服务", "投诉、下架或数据异常，暂停投放并处理", "发布任务、数据回写、异常单"], ["衍生品与版权授权", "商务负责人 + 品牌/供应链负责人", "漫剧样片、授权范围、品牌需求、产品方向和报价", "把漫剧元素转成联名、手办、盲盒、服饰、展览或版权包，按订单授权", "授权包、样品、报价、合同、交付和回款", "产品、授权、交付和结算一致", "有明确订单再打样和生产；成本：设计、打样、模具、库存和授权服务", "无授权、无订单或成本失控，不投入批量生产", "授权卡、产品包、订单、月结和复购"], ["结算与资产沉淀", "项目负责人 + 财务 + 知识管理员", "合同、平台数据、制作成本、授权和回款", "核算单集/项目损益，归档素材、版本、数据、授权和模板，判断续作、授权或暂停", "项目损益、验收单、知识卡、执行清单版本和经营决策单", "收入、成本、回款、资产和公开边界齐全", "项目完成后3个工作日；成本归集和归档工时", "数据不全、回款异常或权利争议，暂停续作和官网发布", "项目损益、验收单、知识卡、官网发布任务"]]};
+function genericSpecialRows(p){const roles={'达人开发':'渠道负责人 + 达人负责人','选品排期':'渠道负责人 + 供应链负责人','直播执行':'直播负责人 + 场控/客服','订单回款':'财务负责人 + 渠道负责人','复播复购':'渠道负责人 + 私域负责人','引流入口':'渠道负责人 + 私域负责人','客户承接':'客服负责人 + 私域负责人','标签分层':'私域负责人 + 数据负责人','跟进成交':'私域负责人 + 项目负责人','复购转介绍':'私域负责人 + 渠道负责人','选址与筹备':'门店负责人 + 项目负责人','商品与供应链':'供应链负责人 + 门店负责人','获客与核销':'渠道负责人 + 门店负责人','员工与排班':'门店负责人','月结与复制':'财务负责人 + 门店负责人'};return (p.modules||[]).map(m=>{if(Array.isArray(m))return m;const module=String(m),role=roles[module]||p.owner||'项目负责人',action=moduleText(module,p);return [module,role,`${p.focus}；项目需求、${module}所需资料、资源和排期`,action,`${module}清单、过程证据和阶段结果`,`负责人确认，结果达到项目验收标准，方可进入下一模块`,`${p.cycle||'按项目排期'}；成本按项目预算`,`资源、授权、交付或验收异常时暂停本模块并升级`,`人力、工具、采购/货盘、场地/渠道、售后与验收按项目预算；项目主键、${module}任务、证据、验收和成本回写`];});}
+function normalizeSopRow(x,p){if(Array.isArray(x))return {stage:x[0],role:x[1],input:x[2],action:x[3],output:x[4],accept:x[5],time:x[6],budget:'按项目预算科目执行',exception:x[7],yzl:x[8]};if(x&&typeof x==='object')return {stage:x.stage||x.name||'执行模块',role:x.role||p.owner||'项目负责人',input:x.input||'项目需求与执行资料',action:x.action||moduleText(x.stage||x.name||'',p),output:x.output||'过程证据与阶段结果',accept:x.accept||'负责人确认并通过项目验收',time:x.time||p.cycle||'按项目排期',budget:x.budget||'按项目预算',exception:x.exception||'异常升级并记录',yzl:x.yzl||'项目主键、任务、证据、验收和成本回写'};return normalizeSopRow(genericSpecialRows({...p,modules:[String(x)]})[0],p);}
+function getSopRows(p){return {common:commonGates,form:formPlaybooks[p.form]||formPlaybooks['直营'],special:specialPlaybooks[p.name]||genericSpecialRows(p)};}
+const sopSteps=[["立项登记", "项目负责人", "项目名称、来源、客户、合作方、目标和预计周期", "建立项目卡，编号，指定负责人和主能力，标记项目池与合作形态", "项目卡字段齐全，负责人确认接单", "在吱了创建项目主卡，写入项目编号与状态"], ["需求与客户分级", "负责人、销售/渠道岗", "客户原始需求、预算、场景、时限和决策人", "完成客户分级，拆出成交目标、交付边界和验收标准", "客户、预算、时限、验收标准四项可追溯", "回写客户档案、标签、需求单和下一步时间"], ["资源与授权核验", "项目负责人、合规岗", "货盘、版权、场地、人员、供应商、资质和授权文件", "逐项核验来源、可用数量、有效期、价格和责任归属", "缺一项就标待核，不得对外承诺", "上传核验清单和授权证据，设置待补项"], ["方案与产品包", "项目负责人、主能力岗", "需求单、核验结果、客户画像和可调用资源", "形成一个可报价的产品包，写清内容、规格、数量、交付、售后和复购项", "客户能看懂，执行人能照做，成本可测", "回写产品包、版本号、成本表和交付清单"], ["报价与合作文件", "负责人、财务、法务/合规", "产品包、成本、毛利底线、付款条件和风险项", "完成报价、分成、账期、退款、违约、知识产权和结算口径", "审批编号齐全，未审批不签约不收款", "回写报价单、合同状态、授权编号和付款节点"], ["排期与任务拆解", "项目负责人、执行小组", "已确认合同、交付清单和截止时间", "把项目拆成任务、责任人、截止日、输入、输出和验收人", "每项任务只有一个主责，依赖关系清楚", "在吱了生成任务包、负责人、截止日和提醒"], ["获客与私域跟进", "渠道岗、私域岗", "公域内容、达人/渠道名单、到店线索和历史客户", "按渠道发布、承接、打标签、分层跟进，形成首次成交和复购机会", "来源可识别，跟进有记录，客户不丢失", "回写来源、标签、触达记录、需求单和转介绍人"], ["生产/现场/内容执行", "主责团队、供应商、场地/制作团队", "排期、样品、货品、脚本、场地和人员确认", "按日清单执行，关键节点拍照/留档，异常当天升级", "现场、内容、货品和数量与清单一致", "回写执行日报、异常单、照片/视频和实际成本"], ["质检与交付验收", "验收人、客户代表、财务", "交付物、合同标准、质检记录和现场证据", "逐项核验数量、质量、效果、时间和客户反馈，形成验收单", "客户确认或按合同完成替代验收，问题有整改期限", "回写验收单、整改单、客户签收和发布门禁状态"], ["结算与经营损益", "财务、负责人", "合同、验收单、采购单、物流单、收款/退款流水", "核对收入、成本、佣金、税费、应收和实收，形成月结单", "收入与成本有凭据，同一收入只入一张损益表", "回写月结单、应收账龄、毛利和现金余额"], ["复购与复制", "负责人、渠道岗、产品岗", "成交数据、客户反馈、复购线索和毛利结果", "判断保留、合并、加大投入、拓宽联营、砍掉或暂停，封装复制条件", "决策有数据，复制前先完成样板验收", "回写经营决策、复购单、复制清单和下一轮任务"], ["吱了回写与知识沉淀", "项目负责人、吱了管理员", "全流程任务、证据、验收、月结和复盘结论", "把项目变成可检索的案例、模板、报价基准和执行清单版本", "资料可查、责任可追、下次可直接复用", "完成项目归档、知识卡、执行清单版本和权限设置"]];
+const storageKey='weiran_v63_execution_projects_v2';
+const clone=x=>JSON.parse(JSON.stringify(x));
+let projects=clone(baseProjects);
+try{
+  const saved=JSON.parse(localStorage.getItem(storageKey)||'null');
+  if(Array.isArray(saved)&&saved.length){
+    const baseById=new Map(baseProjects.map(p=>[p.projectId,p]));
+    const merged=[];
+    saved.forEach(raw=>{
+      if(!raw||typeof raw!=='object')return;
+      const legacyEntry=raw.entry==='合资与海外'?'产业合作与全球市场':raw.entry;
+      const base=baseById.get(raw.projectId);
+      merged.push(base?{...base,...raw,name:base.name,entry:base.entry,pool:base.pool,projectId:base.projectId,yzlId:base.yzlId,publicSlug:base.publicSlug}:{...raw,entry:legacyEntry});
+    });
+    const known=new Set(merged.map(p=>p.projectId));
+    baseProjects.forEach(p=>{if(!known.has(p.projectId))merged.push(clone(p));});
+    projects=merged;
+  }
+}catch(e){}
+let currentEntry='',currentProject=null;
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+function save(){try{localStorage.setItem(storageKey,JSON.stringify(projects));}catch(e){}}
+function entryProjects(entry){return projects.filter(p=>p.entry===entry);}
+function renderEntries(){const box=$('hubEntries');box.innerHTML=Object.keys(entryMeta).map(entry=>{const n=entryProjects(entry).length;const m=entryMeta[entry];return `<button type="button" class="hub-entry ${currentEntry===entry?'active':''}" data-entry="${esc(entry)}"><b>${esc(entry)}</b><span>${n}个项目</span><small>${esc(m.desc)}<br>${esc(m.hint)}</small></button>`}).join('');box.querySelectorAll('.hub-entry').forEach(b=>b.addEventListener('click',()=>selectEntry(b.dataset.entry)));}
+function selectEntry(entry){currentEntry=entry;currentProject=null;renderEntries();renderStaticPool();$('hubStage').hidden=false;$('hubEntryTitle').textContent=entry;const arr=entryProjects(entry);$('hubProjectScroller').innerHTML=arr.length?arr.map(p=>{const sopCount=(specialPlaybooks[p.name]||p.modules||[]).length;return `<button type="button" class="hub-project" data-name="${esc(p.name)}"><b>${esc(p.name)}</b><small>${esc(p.form)} · ${esc(p.primary)}</small><small class="sop-hint">项目卡 · 结构 · 执行清单 ${sopCount}步</small></button>`}).join(''):`<div class="empty-project">当前入口暂无项目，请新增项目。</div>`;$('hubBasic').hidden=true;$('hubStructure').hidden=true;$('hubSop').hidden=true;$('hubStructureToggle').hidden=true;$('hubSopToggle').hidden=true;$('hubStructureToggle').textContent='3 · 查看项目结构与执行模块 ＋';$('hubSopToggle').textContent='4 · 查看具体项目执行清单 ＋';$('hubDeleteBtn').disabled=true; $('hubActionHint').textContent=arr.length?'请选择一个项目':'请新增项目';$('hubProjectScroller').querySelectorAll('.hub-project').forEach(b=>b.addEventListener('click',()=>selectProject(b.dataset.name)));}
+function getProject(name){return projects.find(p=>p.entry===currentEntry&&p.name===name);}
+function selectProject(name){currentProject=getProject(name);if(!currentProject)return;document.querySelectorAll('.hub-project').forEach(b=>b.classList.toggle('active',b.dataset.name===name));$('hubDeleteBtn').disabled=false;$('hubActionHint').textContent='当前项目：'+currentProject.name+' · 可展开结构与执行清单';renderBasic();$('hubStructureToggle').hidden=false;$('hubSopToggle').hidden=false;$('hubStructure').hidden=true;$('hubSop').hidden=true;$('hubStructureToggle').textContent='3 · 查看项目结构与执行模块 ＋';$('hubSopToggle').textContent='4 · 查看具体项目执行清单 ＋';}
+function renderBasic(){const p=currentProject;$('hubBasic').innerHTML=`<h4>${esc(p.name)} · 合作与经营卡</h4><div class="hub-info-grid"><div><b>项目主键</b>${esc(p.projectId)}</div><div><b>吱了共用主键</b>${esc(p.yzlId)}</div><div><b>归属入口</b>${esc(p.entry)}</div><div><b>项目池</b>${esc(p.pool||'待归类')}</div><div><b>项目阶段</b>${esc(p.stage)}</div><div><b>合作形态</b>${esc(p.form)}</div><div><b>项目结构</b>${esc(p.arch)}</div><div><b>负责人</b>${esc(p.owner)}</div><div><b>主能力</b>${esc(p.primary)}</div><div><b>协同能力</b>${esc(p.support)}</div><div><b>目标周期</b>${esc(p.cycle)}</div><div><b>预算口径</b>${esc(p.budget)}</div><div><b>验收人</b>${esc(p.acceptor||'负责人 + 客户代表')}</div><div><b>经营指标</b>${esc(p.metrics)}</div><div><b>主要风险</b>${esc(p.risk)}</div><div><b>本项目重点</b>${esc(p.focus)}</div><div><b>客户对象</b>${esc(p.customer)}</div><div><b>交付结果</b>${esc(p.deliverable)}</div><div><b>经营决策</b>${esc(p.decision)}</div><div><b>官网规划路径</b>待接入 / ${esc(p.publicSlug)}</div><div><b>官网公开模块</b>${esc(p.publicModule)}</div><div><b>官网转化入口</b>${esc(p.publicCTA)}</div><div><b>吱了回写状态</b>任务包可复制，按接口方案回写，正式接入后再自动化</div><div><b>私域归属</b>商业运营与渠道能力域；私域是横向机制，私域项目只做承接，复购收入归原项目，不重复计入</div><div><b>公开边界</b>官网只显示审核后的能力、项目和案例，不显示成本、权限和完整执行清单</div><div><b>下一步</b>先执行项目准入卡，确认负责人、预算、周期和验收人</div></div>`;$('hubBasic').hidden=false;}
+function renderStructure(){const p=currentProject; $('hubStructure').innerHTML=`<h4>${esc(p.name)} · 项目结构与执行模块</h4><div class="hub-module-grid">${(p.modules||[]).map((m,i)=>`<div class="hub-module"><b>${i+1} · ${esc(m)}</b>${esc(moduleText(m,p))}</div>`).join('')}</div><div class="structure-rule"><b>项目判断</b> 项目只设一个主负责人、一个主能力域和一张经营损益表。协同能力可以调用，收入不重复计入。</div>`;$('hubStructure').hidden=false;$('hubStructureToggle').textContent='3 · 收起项目结构与执行模块 −';}
+function moduleText(m,p){const extra={'供应链与履约':'统筹供应商、库存、仓配、履约和异常闭环','内容排期':'按平台、主题、频次、素材和转化目标排期','回写复用':'将项目证据、案例、模板和结果回写知识库并用于下一轮复用','团客渠道':'开发旅行社、酒店、景区和企业团客，完成报价、预约、核销和复购','定位与视觉':'完成品牌定位、命名、视觉规范和使用标准','履约与结算':'按交付清单完成履约、验收、对账和结算','授权与结算':'核验授权范围、签署文件、跟踪使用和完成结算','月结复盘':'每月核对收入、成本、回款、复购和下一步决策','渠道与私域':'连接公域、达人、门店、渠道和私域，记录来源、跟进与复购','渠道与采购':'开发采购商、渠道商和买手，完成需求确认、报价、交付和回款','渠道运营':'按渠道制定内容、排期、投放、成交和复购计划','财务与结算':'核对收入、成本、佣金、应收、实收和项目损益','验收与结算':'按验收标准确认交付，形成验收单和月结单','验收结算':'完成交付验收、分账、对账、回款和归档'};const map={'项目负责人':'接收需求、组织资源、对结果负责','版权与授权':'核验来源、授权边界、版本与使用期限','品牌负责人':'统一定位、视觉、口径和授权规则','品牌定位':'完成定位、命名、视觉和产品线标准','内容与产品':'把资源做成可售卖、可交付的产品包','活动与内容':'排期、脚本、现场、记录和复盘','场地与房态':'确认场地、档期、房态、容量和现场标准','酒店与场地':'对接酒店客流、房态、会议和餐饮资源','体验产品':'设计时长、材料、价格、服务和核销方式','馆藏与版权':'核验馆藏资料、权属、可展示和可授权范围','策展与活动':'形成展览、课程、活动和观众动线','文创开发':'打样、定价、生产、质检和补货','编剧与分镜':'完成剧本、角色、分镜、样片和修改记录','人工智能制作工具':'安排工具、生成、人工复核、版本和成本','发行与渠道':'确定平台、排期、投放、授权和数据回收','货盘与采购':'确认货源、样品、价格、数量、押金和退换','达人与公域':'排达人、平台、场次、佣金和直播证据','园区与门店':'排场地、商户、门店、客流和现场活动','渠道与海外':'确认买手、采购、订单、语言、合规和物流','私域与复购':'承接客户、标签、跟进、复购和转介绍','选品采购':'按需求选品、打样、比价和下单','工厂管理':'确认产能、工期、质量、交期和异常处理','质检验收':'按标准抽检、留证、整改和放行','仓配履约':'库存、打包、发货、签收、退换和对账','结算对账':'核收入、成本、佣金、应收和实收','知识库':'归集资料、清洗、版本和权限','任务分发':'把需求拆成责任人、节点和验收条件','证据回写':'收集产物、证据、验收和复盘','权限与运维':'账号、权限、备份、异常和支持','伙伴运营':'伙伴档案、状态、能力、报价和评价','项目匹配':'按需求匹配伙伴并留痕','任务协同':'派单、进度、协作、验收和结算','数据回写':'统一字段、统计、看板和复用','产品负责人':'定义边界、版本、成本、验收和发布','数据模型':'定义主键、指标、口径和接口','业务工具':'解决报价、排期、内容、客户或财务问题','自动化交付':'联调、上线、监控和故障处理','产品化':'封装功能、定价、销售和服务','页面与内容':'项目展示、内容更新、入口和转化','客户入口':'表单、咨询、预约、支付和回写','数据分析':'来源、转化、复购、成本和毛利','复用复购':'把案例和模板放回知识库','需求受理':'确认规格、数量、时间、预算和验收','设计打样':'提供样品、修改、确认和留档','报价采购':'按审批价采购，留存订单和付款证据','批量交付':'按批次发货、签收、异常和补发','采购开发':'维护采购方、需求、周期和预算','货盘匹配':'根据需求匹配货盘并核价','报价签约':'报价、合同、授权、账期和付款节点','交付结算':'按验收单结算，跟踪应收和复购','复购维护':'定期回访、补货和新需求','达人开发':'筛选达人、达人机构、平台和类目','选品排期':'安排品类、样品、脚本、场次和佣金','直播执行':'开播、挂链、订单、售后和数据','订单回款':'核对订单、退款、佣金和到账','复播复购':'按数据排复播和新类目','引流入口':'统一公域、二维码、小程序和到店入口','客户承接':'首响、建档、加企微、预约和分配','标签分层':'按来源、需求、金额、阶段和兴趣打标签','跟进成交':'跟进、报价、需求单、成交和回款','复购转介绍':'复购提醒、会员权益、转介绍和归因','选址与筹备':'选址、租约、装修、证照、商品和人员','商品与供应链':'SKU、采购、库存、价格、收银系统和补货','获客与核销':'本地推、活动、团购、预约、核销和评价','员工与排班':'岗位、培训、排班、绩效和交接','月结与复制':'门店损益、复盘、标准化和加盟','市场核验':'国家、平台、客户、竞争和合规核验','合规选品':'产品、标签、认证、税务和禁限售核验','物流履约':'物流、清关、签收、售后和回款','售后复购':'投诉处理、复购报价和渠道维护','买手开发':'区域、品类、买手、需求和联系方式','需求确认':'规格、数量、交期、价格、付款和验收','样品与报价':'样品、报价、授权和交期','长期合作':'复购、框架协议和年度计划','品牌筛选':'定位、调性、客群、渠道和合作条件','采购需求':'采购清单、预算、数量、交期和验收','样品与授权':'样品、版权、品牌授权和使用范围','批量交付':'批次、数量、质检、物流和签收','复购扩展':'补货、联名、渠道扩展和年度计划','项目筛选':'团队、订单、能力、资源、风险和退出条件','尽调与测算':'主体、合同、财务、客户、供应链和回报测算','试跑投资':'小额预算、节点、里程碑和资金使用','投后协同':'渠道、供应链、工具、客户和复盘','退出复盘':'达标加码，不达标暂停、合并或退出','标的筛选':'订单、团队、渠道、供应链、技术和协同价值','尽调评估':'业务、财务、法务、税务、知识产权和风险','交易谈判':'估值、支付、交割、承诺和退出条款','整合落地':'人员、客户、系统、供应链和经营目标','投后经营':'月度损益、协同订单、风险和退出判断'};return map[m]||extra[m]||('按项目卡执行“'+m+'”，完成记录、验收和回写');}
+function rowCard(x,i,p){const r=normalizeSopRow(x,p);return `<article class="sop-step"><div class="sop-step-head"><b>${i+1}. ${esc(r.stage)}</b><small>${esc(r.role)}</small></div><div class="sop-fields"><div class="sop-field"><b>输入</b>${esc(r.input)}</div><div class="sop-field"><b>执行动作</b>${esc(r.action)}</div><div class="sop-field"><b>输出证据</b>${esc(r.output)}</div><div class="sop-field"><b>验收门槛</b>${esc(r.accept)}</div><div class="sop-field"><b>时限与成本/预算</b>${esc(r.time)} · ${esc(r.budget)}</div><div class="sop-field"><b>异常处理</b>${esc(r.exception)}</div><div class="sop-field"><b>吱了回写</b>${esc(r.yzl)}</div><div class="sop-field"><b>本项目落点</b>${esc(p.name)} · ${esc(p.focus)}</div></div></article>`}
+function renderSop(){const p=currentProject,rows=getSopRows(p),commonCards=rows.common.map((x,i)=>rowCard(x,i,p)).join(''),formCards=rows.form.map(x=>{const parts=String(x).split('：');const title=parts.shift()||String(x);return `<div class="form-playbook"><b>${esc(title)}</b>${esc(parts.join('：'))}</div>`}).join(''),specialCards=rows.special.map((x,i)=>rowCard(x,i,p)).join('');$('hubSop').innerHTML=`<h4>${esc(p.name)} · 项目专属执行清单</h4><div class="sop-intro"><b>项目主键</b> ${esc(p.projectId)}　<b>合作形态</b> ${esc(p.form)}　<b>负责人</b> ${esc(p.owner)}<br><b>执行目标</b> ${esc(p.deliverable)}。<br><b>使用方式</b> 先过共同门禁，再执行合作形态卡和本项目专属模块。每个模块都必须回写任务、证据、验收和成本。<br><b>停线条件</b> 授权不清、预算超线、交付证据缺失、验收未通过或连续两期无复购时，暂停放量并提交经营判断。</div><div class="sop-tools"><button type="button" id="copySopBtn">复制完整执行清单</button><button type="button" id="copyTaskBtn">生成吱了任务包</button></div><h5 class="sop-section-title">一、共同门禁与经营主流程</h5><div class="sop-list">${commonCards}</div><h5 class="sop-section-title">二、${esc(p.form)}合作形态卡</h5><div class="form-playbook-grid">${formCards}</div><h5 class="sop-section-title">三、${esc(p.name)}专属执行模块</h5><div class="special-module-list">${specialCards}</div>`;$('hubSop').hidden=false;$('hubSopToggle').textContent='4 · 收起具体项目执行清单 −';$('copySopBtn').addEventListener('click',()=>copyText(buildSopText(p),'执行清单已复制'));$('copyTaskBtn').addEventListener('click',()=>copyText(buildTaskText(p),'吱了任务包已复制'));}
+function buildSopText(p){const rows=getSopRows(p);let out=[`项目：${p.name}`,`项目主键：${p.projectId}`,`吱了项目主键：${p.yzlId}`,`入口：${p.entry}`,`项目池：${p.pool||'待归类'}`,`合作形态：${p.form}`,`项目结构：${p.arch}`,`主能力：${p.primary}`,`协同能力：${p.support}`,`负责人：${p.owner}`,`阶段：${p.stage}`,`周期：${p.cycle}`,`预算：${p.budget}`,`客户对象：${p.customer}`,`项目重点：${p.focus}`,`交付结果：${p.deliverable}`,`经营指标：${p.metrics}`,`主要风险：${p.risk}`,`经营决策：${p.decision}`,`官网规划路径：待接入 / ${p.publicSlug}`,`官网公开模块：${p.publicModule}`,`官网转化入口：${p.publicCTA}`,'','一、共同门禁与经营主流程'];rows.common.forEach((x,i)=>out.push(`\n${i+1}. ${x[0]}\n角色：${x[1]}\n输入：${x[2]}\n动作：${x[3]}\n输出证据：${x[4]}\n验收门槛：${x[5]}\n时限与预算：${x[6]}；按项目预算\n异常处理：${x[7]}\n吱了回写：${x[8]}`));out.push('\n二、合作形态卡');rows.form.forEach(x=>out.push(x));out.push('\n三、项目专属执行模块');rows.special.map(x=>normalizeSopRow(x,p)).forEach((x,i)=>out.push(`\n${i+1}. ${x.stage}\n责任人：${x.role}\n输入：${x.input}\n动作：${x.action}\n输出：${x.output}\n验收：${x.accept}\n时限与成本：${x.time}；${x.budget}\n异常：${x.exception}\n吱了字段：${x.yzl}`));return out.join('\n');}
+function buildTaskText(p){const rows=getSopRows(p);return [`吱了项目任务包`,`项目：${p.name}`,`项目主键：${p.projectId}`,`吱了项目主键：${p.yzlId}`,`项目池：${p.pool||'待归类'}`,`官网规划路径：待接入 / ${p.publicSlug}`,`官网公开模块：${p.publicModule}`,`官网转化入口：${p.publicCTA}`,`归属入口：${p.entry}`,`合作形态：${p.form}`,`项目结构：${p.arch}`,`主能力：${p.primary}`,`协同能力：${p.support}`,`负责人：${p.owner}`,`阶段：${p.stage}`,`周期：${p.cycle}`,`预算：${p.budget}`,`客户对象：${p.customer}`,`项目重点：${p.focus}`,`交付结果：${p.deliverable}`,`验收人：${p.acceptor||'负责人 + 客户代表'}`,`经营指标：${p.metrics}`,`风险：${p.risk}`,`经营决策：${p.decision}`,`项目专属模块：${(p.modules||[]).join('、')}`,`执行清单字段：责任人、输入、动作、输出、验收、时限、成本、异常、吱了回写`,`状态：候选 → 准入 → 立项 → 试跑 → 执行 → 验收 → 结算 → 复购/复制/暂停`,`任务要求：先完成共同门禁，再执行合作形态卡和项目专属模块`,`共同门禁：\n${rows.common.map(x=>x.join('｜')).join('\n')}`,`合作形态卡：\n${rows.form.join('\n')}`,`验收：需求单、任务包、验收单、月结单和知识卡使用同一项目主键`,`回写：每个节点回写吱了，审核通过的案例再回官网`,`下一步：先执行项目准入，确认负责人、预算、周期和验收标准`,...rows.special.map(x=>{const r=normalizeSopRow(x,p);return `模块：${r.stage}\n责任人：${r.role}\n输入：${r.input}\n动作：${r.action}\n输出：${r.output}\n验收：${r.accept}\n时限与成本：${r.time}；${r.budget}\n异常：${r.exception}\n吱了回写：${r.yzl}`})].join('\n');}
+function copyText(text,msg){if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(text).then(()=>setCopy(msg)).catch(()=>fallback(text,msg));else fallback(text,msg);}
+function fallback(text,msg){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();let ok=false;try{ok=document.execCommand('copy');}catch(e){}ta.remove();setCopy(ok?msg:'复制失败，请手动选择文本');}
+function setCopy(msg){const h=$('hubActionHint');h.textContent=msg;h.classList.add('copy-ok');setTimeout(()=>h.classList.remove('copy-ok'),1600);}
+$('hubStructureToggle').addEventListener('click',()=>{if($('hubStructure').hidden){renderStructure();}else{$('hubStructure').hidden=true;$('hubStructureToggle').textContent='3 · 查看项目结构与执行模块 ＋';}});
+$('hubSopToggle').addEventListener('click',()=>{if($('hubSop').hidden){renderSop();}else{$('hubSop').hidden=true;$('hubSopToggle').textContent='4 · 查看具体项目执行清单 ＋';}});
+$('hubAddBtn').addEventListener('click',()=>{$('hubAddForm').hidden=!$('hubAddForm').hidden;});$('hubAddCancel').addEventListener('click',()=>{$('hubAddForm').hidden=true;});
+$('hubAddForm').addEventListener('submit',e=>{e.preventDefault();const name=$('newProjectName').value.trim();if(!name)return;const entry=$('newProjectEntry').value;if(projects.some(p=>p.entry===entry&&p.name===name)){setCopy('同一入口已有同名项目');return;}const stamp=Date.now();const p={name,entry,form:$('newProjectForm').value,pool:'候选 / 待核',arch:$('newProjectArch').value.trim()||'蔚然项目单元 + 合作伙伴',primary:$('newProjectPrimary').value,support:'按项目需要调用其他能力',focus:'待填写项目重点',customer:'待填写客户对象',deliverable:'待填写交付结果',decision:'先试跑，按经营损益和验收证据判断',projectId:'PRJ-NEW-'+stamp,owner:'待指定项目负责人',stage:'候选/待核',budget:'按审批预算',cycle:'按项目排期',acceptor:'负责人 + 客户代表',metrics:'成交、交付、回款、复购和项目毛利',risk:'授权、成本、交付、验收和回款',publicSlug:'project-'+stamp,publicModule:'按项目卡审核后公开',publicCTA:'合作咨询',yzlId:'PRJ-NEW-'+stamp,modules:['项目负责人','需求与方案','资源与交付','渠道与私域','验收与结算']};projects.push(p);save();$('hubAddForm').reset();$('hubAddForm').hidden=true;selectEntry(entry);selectProject(name);setCopy('项目已新增');});
+$('hubDeleteBtn').addEventListener('click',()=>{if(!currentProject)return;if(!confirm(`确定删除项目“${currentProject.name}”？删除只影响本页面项目清单。`))return;projects=projects.filter(p=>p!==currentProject);save();const e=currentEntry;selectEntry(e);setCopy('项目已删除');});
+function jumpToProject(b){selectEntry(b.dataset.entry);setTimeout(()=>{if(b.dataset.project)selectProject(b.dataset.project);$('projectRegistry').scrollIntoView({behavior:'smooth',block:'start'});},20);}
+function bindPoolJumps(){document.querySelectorAll('.pool-card .hub-entry-jump').forEach(b=>{if(b.dataset.bound)return;b.dataset.bound='1';b.addEventListener('click',()=>jumpToProject(b));});}
+function bindGlobalJumps(){document.querySelectorAll('.hub-entry-jump').forEach(b=>{if(b.closest('.pool-card')||b.dataset.bound)return;b.dataset.bound='1';b.addEventListener('click',()=>jumpToProject(b));});}
+function renderStaticPool(){document.querySelectorAll('.pool-card[data-entry]').forEach(card=>{const entry=card.dataset.entry,box=card.querySelector('.pool-items'),arr=entryProjects(entry);if(!box)return;box.innerHTML=arr.length?arr.map(p=>`<button type="button" class="project-link hub-entry-jump" data-entry="${esc(entry)}" data-project="${esc(p.name)}">${esc(p.name)}</button>`).join(''):'<span class="empty-project">暂无项目</span>';});bindPoolJumps();}
+renderEntries();renderStaticPool();bindGlobalJumps();selectEntry('文化产业项目');
+})();
+</script></body>
+</html>
